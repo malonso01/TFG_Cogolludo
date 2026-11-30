@@ -1,0 +1,1422 @@
+﻿codigo_ine;municipio;provincia;comunidad_autonoma;latitud;longitud;habitantes;distancia_madrid_km;distancia_cogolludo_km;num_monumentos;num_conjuntos;renta_neta_media_persona;renta_imputada
+05267;Zapardiel de la Ribera;Ávila;Castilla y León;40.355555555556;-5.3286111111111;90;137.81;200.09;0;0;14553;False
+05017;Aveinte;Ávila;Castilla y León;40.782222222222;-4.8375;67;104.0;148.21;0;0;16183;False
+05018;Avellaneda;Ávila;Castilla y León;40.388611111111;-5.3880555555556;23;142.67;203.63;0;0;14814;False
+05019;Ávila;Ávila;Castilla y León;40.654347222222;-4.6962222222222;59107;87.95;139.18;37;1;16059;False
+05022;El Barraco;Ávila;Castilla y León;40.475277777778;-4.6419444444444;2086;79.68;141.05;0;0;13017;False
+05023;Barromán;Ávila;Castilla y León;41.065;-4.9313888888889;174;126.07;155.18;0;0;15503;False
+05025;Becedillas;Ávila;Castilla y León;40.537222222222;-5.325;70;137.8;193.84;0;0;14814;False
+05026;Bercial de Zapardiel;Ávila;Castilla y León;41.046388888889;-4.9691666666667;166;127.56;158.21;0;0;14821;False
+05027;Las Berlanas;Ávila;Castilla y León;40.803055555556;-4.7605555555556;323;99.02;141.48;0;0;16812;False
+05029;Bernuy-Zapardiel;Ávila;Castilla y León;40.976111111111;-4.9438888888889;79;121.66;155.82;0;0;16183;False
+05030;Berrocalejo de Aragona;Ávila;Castilla y León;40.694166666667;-4.5969444444444;55;81.53;130.0;0;0;15983;False
+05033;Blascomillán;Ávila;Castilla y León;40.801388888889;-5.0886111111111;169;124.49;168.94;0;0;11832;False
+05034;Blasconuño de Matacabras;Ávila;Castilla y León;41.123333333333;-4.9902777777778;14;133.84;160.7;0;0;16183;False
+05035;Blascosancho;Ávila;Castilla y León;40.87744;-4.63743;85;93.97;130.38;0;0;16183;False
+05036;El Bohodón;Ávila;Castilla y León;40.91728;-4.73102;104;102.99;138.01;0;0;15051;False
+05037;Bohoyo;Ávila;Castilla y León;40.315;-5.4411111111111;205;147.65;210.59;0;0;13642;False
+05038;Bonilla de la Sierra;Ávila;Castilla y León;40.528888888889;-5.2641666666667;139;132.6;189.1;2;1;14329;False
+05039;Brabos;Ávila;Castilla y León;40.778333333333;-4.9377777777778;34;111.69;156.63;0;0;15983;False
+05040;Bularros;Ávila;Castilla y León;40.725996614523;-4.8665740781143;55;104.07;151.58;0;0;15983;False
+05041;Burgohondo;Ávila;Castilla y León;40.413611111111;-4.7863888888889;1269;91.68;154.97;1;0;12397;False
+05042;Cabezas de Alambre;Ávila;Castilla y León;40.940277777778;-4.8425;152;112.3;147.31;0;0;17494;False
+05043;Cabezas del Pozo;Ávila;Castilla y León;41.000627777778;-4.9521;80;123.65;156.56;0;0;16183;False
+05044;Cabezas del Villar;Ávila;Castilla y León;40.715277777778;-5.2083333333333;217;131.37;180.19;2;0;14178;False
+05045;Cabizuela;Ávila;Castilla y León;40.901111111111;-4.8002777777778;89;107.04;143.9;0;0;16183;False
+05005;Albornos;Ávila;Castilla y León;40.83795;-4.88129;170;109.87;151.17;0;0;16000;False
+05046;Canales;Ávila;Castilla y León;41.002797222222;-4.8997694444444;42;120.05;152.17;0;0;16183;False
+05047;Candeleda;Ávila;Castilla y León;40.1557248;-5.2409617;5003;133.6;202.02;1;0;12289;False
+05048;Cantiveros;Ávila;Castilla y León;40.952777777778;-4.9544444444444;102;121.14;156.7;0;0;16043;False
+05049;Cardeñosa;Ávila;Castilla y León;40.741666666667;-4.7452777777778;430;95.1;141.22;0;0;16441;False
+05052;Casas del Puerto;Ávila;Castilla y León;40.52499;-5.16808;80;124.47;181.38;0;0;14814;False
+05053;Casasola;Ávila;Castilla y León;40.668888888889;-4.8266666666667;67;98.96;149.52;0;0;15983;False
+05054;Casavieja;Ávila;Castilla y León;40.281111111111;-4.7666666666667;1362;91.35;159.84;0;0;11774;False
+05055;Casillas;Ávila;Castilla y León;40.324166666667;-4.5725;673;74.34;143.1;0;0;12242;False
+05056;Castellanos de Zapardiel;Ávila;Castilla y León;41.085277777778;-4.9097222222222;106;125.88;153.56;0;0;17258;False
+05057;Cebreros;Ávila;Castilla y León;40.455;-4.4647222222222;3345;64.56;128.27;1;0;11888;False
+05058;Cepeda la Mora;Ávila;Castilla y León;40.457777777778;-5.0483333333333;63;113.91;173.93;0;0;14553;False
+05059;Cillán;Ávila;Castilla y León;40.705;-4.9780555555556;84;112.33;161.24;0;0;15983;False
+05060;Cisla;Ávila;Castilla y León;40.964722222222;-5.0122222222222;107;126.04;161.55;1;0;13803;False
+05061;La Colilla;Ávila;Castilla y León;40.646111111111;-4.7658333333333;375;93.33;145.1;0;0;14009;False
+05062;Collado de Contreras;Ávila;Castilla y León;40.886666666667;-4.9277777777778;147;115.74;154.68;0;0;17230;False
+05063;Collado del Mirón;Ávila;Castilla y León;40.552777777778;-5.3538888888889;18;140.39;195.79;0;0;14814;False
+05064;Constanzana;Ávila;Castilla y León;40.93821;-4.87515;104;114.55;150.06;0;0;16354;False
+05065;Crespos;Ávila;Castilla y León;40.8709;-4.9702;463;118.19;158.35;0;0;15926;False
+05066;Cuevas del Valle;Ávila;Castilla y León;40.293611111111;-5.0088888888889;506;111.46;177.62;0;0;13314;False
+05067;Chamartín;Ávila;Castilla y León;40.701111111111;-4.9580555555556;61;110.59;159.66;0;0;15983;False
+05069;Donjimeno;Ávila;Castilla y León;40.959722222222;-4.8452777777778;69;113.63;147.53;0;0;16183;False
+05070;Donvidas;Ávila;Castilla y León;41.089166666667;-4.8077777777778;31;119.33;145.09;0;0;16183;False
+05072;Espinosa de los Caballeros;Ávila;Castilla y León;41.008944061553;-4.6533787816278;104;103.65;131.54;0;0;16183;False
+05073;Flores de Ávila;Ávila;Castilla y León;40.933333333333;-5.0788888888889;262;129.42;167.18;0;0;14353;False
+05074;Fontiveros;Ávila;Castilla y León;40.9295;-4.9646;715;120.66;157.59;1;0;15433;False
+05076;El Fresno;Ávila;Castilla y León;40.613611111111;-4.7575;579;91.74;145.33;0;0;13877;False
+05077;Fuente el Saúz;Ávila;Castilla y León;40.9775;-4.9088888888889;146;119.21;152.88;1;0;12591;False
+05078;Fuentes de Año;Ávila;Castilla y León;41.0171;-4.8987;90;120.83;152.14;0;0;16183;False
+05079;Gallegos de Altamiros;Ávila;Castilla y León;40.7097;-4.8988;61;106.09;154.58;0;0;15983;False
+05080;Gallegos de Sobrinos;Ávila;Castilla y León;40.716388888889;-5.1119444444444;42;123.54;172.15;0;0;15983;False
+05081;Garganta del Villar;Ávila;Castilla y León;40.448888888889;-5.1041666666667;37;118.6;178.72;0;0;14553;False
+05082;Gavilanes;Ávila;Castilla y León;40.2775;-4.8511111111111;523;98.48;166.37;0;0;12862;False
+05083;Gemuño;Ávila;Castilla y León;40.593055555556;-4.7822222222222;147;93.28;147.96;0;0;15647;False
+05086;Gimialcón;Ávila;Castilla y León;40.8775;-5.1222222222222;73;130.19;171.06;0;0;16183;False
+05087;Gotarrendura;Ávila;Castilla y León;40.826666666667;-4.7391666666667;173;98.57;139.4;0;0;14887;False
+05088;Grandes y San Martín;Ávila;Castilla y León;40.755833333333;-4.9555555555556;34;112.24;158.46;0;0;15983;False
+05089;Guisando;Ávila;Castilla y León;40.221666666667;-5.1397222222222;458;123.68;191.07;0;1;14706;False
+05090;Gutierre-Muñoz;Ávila;Castilla y León;40.983333333333;-4.6386111111111;63;100.9;130.21;0;0;16183;False
+05092;Hernansancho;Ávila;Castilla y León;40.85753;-4.73045;140;99.55;138.35;0;0;14049;False
+05093;Herradón de Pinares;Ávila;Castilla y León;40.563333333333;-4.5583333333333;526;74.1;130.95;0;0;13081;False
+05094;Herreros de Suso;Ávila;Castilla y León;40.801944444444;-5.0383333333333;141;120.54;164.72;0;0;15438;False
+05095;Higuera de las Dueñas;Ávila;Castilla y León;40.239722222222;-4.6016666666667;250;78.64;150.03;0;0;12863;False
+05096;La Hija de Dios;Ávila;Castilla y León;40.5299;-4.9676;79;107.66;164.97;0;0;15983;False
+05097;La Horcajada;Ávila;Castilla y León;40.4365;-5.4663;434;149.23;208.35;0;0;13118;False
+05099;Horcajo de las Torres;Ávila;Castilla y León;41.065;-5.0908333333333;425;137.31;168.52;0;0;14532;False
+05100;El Hornillo;Ávila;Castilla y León;40.249722222222;-5.1041666666667;263;120.17;187.01;0;0;16977;False
+05101;Hoyocasero;Ávila;Castilla y León;40.398888888889;-4.9758333333333;294;107.75;170.43;0;0;16293;False
+05102;El Hoyo de Pinares;Ávila;Castilla y León;40.50704;-4.39821;2179;59.62;120.72;1;0;11113;False
+05103;Hoyorredondo;Ávila;Castilla y León;40.462222222222;-5.41;57;144.51;202.97;0;0;14814;False
+05104;Hoyos del Collado;Ávila;Castilla y León;40.359444444444;-5.2011111111111;28;127.0;189.81;0;0;14553;False
+05105;Hoyos del Espino;Ávila;Castilla y León;40.356588;-5.174141;350;124.74;187.79;0;0;16301;False
+05106;Hoyos de Miguel Muñoz;Ávila;Castilla y León;40.392241666667;-5.0671388888889;24;115.5;177.91;0;0;14553;False
+05107;Hurtumpascual;Ávila;Castilla y León;40.692222222222;-5.1125;41;122.91;172.65;0;0;15983;False
+05109;Langa;Ávila;Castilla y León;41.007777777778;-4.8594444444444;441;117.51;148.81;0;0;14438;False
+05110;Lanzahíta;Ávila;Castilla y León;40.203888888889;-4.9372222222222;771;107.26;176.65;0;0;11980;False
+05114;Madrigal de las Altas Torres;Ávila;Castilla y León;41.089444444444;-4.9988888888889;1281;132.28;161.04;6;1;12704;False
+05115;Maello;Ávila;Castilla y León;40.811111111111;-4.5088888888889;713;80.89;120.36;0;0;15602;False
+05116;Malpartida de Corneja;Ávila;Castilla y León;40.521111111111;-5.3511111111111;89;139.85;196.43;0;0;14814;False
+05117;Mamblas;Ávila;Castilla y León;41.019444444444;-5.0111111111111;191;128.97;161.57;0;0;14082;False
+05118;Mancera de Arriba;Ávila;Castilla y León;40.791111111111;-5.1472222222222;66;128.79;173.97;0;0;15983;False
+05119;Manjabálago y Ortigosa de Rioalmar;Ávila;Castilla y León;40.664444444444;-5.0761111111111;22;119.21;170.21;0;0;15983;False
+05120;Marlín;Ávila;Castilla y León;40.711388888889;-4.8297222222222;29;100.61;148.82;0;0;15983;False
+05121;Martiherrero;Ávila;Castilla y León;40.674058263419;-4.7811380278369;372;95.44;145.64;0;0;15041;False
+05122;Martínez;Ávila;Castilla y León;40.630833333333;-5.3483333333333;109;141.04;193.46;0;0;13728;False
+05123;Mediana de Voltoya;Ávila;Castilla y León;40.700555555556;-4.5638888888889;117;79.23;127.13;0;0;18114;False
+05125;Mengamuñoz;Ávila;Castilla y León;40.5;-5.0;60;110.08;168.57;0;0;15983;False
+05126;Mesegar de Corneja;Ávila;Castilla y León;40.502777777778;-5.3016666666667;62;135.55;192.92;0;0;14814;False
+05127;Mijares;Ávila;Castilla y León;40.2975;-4.8366666666667;718;96.93;164.27;0;0;12831;False
+05128;Mingorría;Ávila;Castilla y León;40.750833333333;-4.6652777777778;422;89.3;134.4;0;0;16154;False
+05129;El Mirón;Ávila;Castilla y León;40.531944444444;-5.4052777777778;93;144.51;200.56;1;0;14814;False
+05130;Mironcillo;Ávila;Castilla y León;40.555;-4.8255555555556;110;96.13;152.67;0;0;15536;False
+05131;Mirueña de los Infanzones;Ávila;Castilla y León;40.7375;-5.0908333333333;86;122.47;170.03;0;0;15983;False
+05132;Mombeltrán;Ávila;Castilla y León;40.26;-5.0177777777778;922;112.75;179.9;3;0;13203;False
+05133;Monsalupe;Ávila;Castilla y León;40.768611111111;-4.7811111111111;64;99.04;143.72;1;0;16183;False
+05134;Moraleja de Matacabras;Ávila;Castilla y León;41.107222222222;-4.9575;55;130.56;157.78;0;0;16183;False
+05135;Muñana;Ávila;Castilla y León;40.59042;-5.01447;499;112.51;166.96;0;0;14929;False
+05136;Muñico;Ávila;Castilla y León;40.704722222222;-5.0266666666667;77;116.27;165.28;0;0;15983;False
+05138;Muñogalindo;Ávila;Castilla y León;40.6025;-4.895;299;102.82;156.86;0;0;16591;False
+05139;Muñogrande;Ávila;Castilla y León;40.821111111111;-4.9219444444444;76;112.23;154.76;0;0;15983;False
+05140;Muñomer del Peco;Ávila;Castilla y León;40.858611111111;-4.8802777777778;113;110.78;150.9;0;0;14441;False
+05141;Muñopepe;Ávila;Castilla y León;40.635555555556;-4.8180555555556;95;97.29;149.66;0;0;15983;False
+05142;Muñosancho;Ávila;Castilla y León;40.921944444444;-5.0358333333333;87;125.62;163.59;0;0;16183;False
+05143;Muñotello;Ávila;Castilla y León;40.543055555556;-5.0408333333333;50;113.98;170.49;0;0;15983;False
+05145;Narrillos del Rebollar;Ávila;Castilla y León;40.664444444444;-4.9647222222222;34;110.07;161.0;0;0;15983;False
+05147;Narros del Castillo;Ávila;Castilla y León;40.858611111111;-5.0586111111111;151;124.44;165.86;0;0;14911;False
+05148;Narros del Puerto;Ávila;Castilla y León;40.541666666667;-4.9919444444444;26;109.85;166.56;0;0;15983;False
+05149;Narros de Saldueña;Ávila;Castilla y León;40.875277777778;-4.8694444444444;102;110.79;149.86;1;0;15339;False
+05151;Navacepedilla de Corneja;Ávila;Castilla y León;40.4858066;-5.1843419;99;125.53;183.92;0;0;16396;False
+05152;Nava de Arévalo;Ávila;Castilla y León;40.978333333333;-4.7758333333333;647;109.86;141.71;0;0;16912;False
+05154;Navadijos;Ávila;Castilla y León;40.425833333333;-5.0836111111111;29;116.83;177.92;0;0;14553;False
+05155;Navaescurial;Ávila;Castilla y León;40.471944444444;-5.2777777777778;54;133.36;191.93;0;0;14814;False
+05156;Navahondilla;Ávila;Castilla y León;40.325277777778;-4.4944444444444;359;67.78;137.31;0;0;14380;False
+05157;Navalacruz;Ávila;Castilla y León;40.440277777778;-4.9325;192;104.06;165.36;0;0;19354;False
+05158;Navalmoral;Ávila;Castilla y León;40.459722222222;-4.7686111111111;445;90.27;151.63;0;0;13049;False
+05160;Navalosa;Ávila;Castilla y León;40.401388888889;-4.9313888888889;314;103.98;166.83;0;0;14638;False
+05161;Navalperal de Pinares;Ávila;Castilla y León;40.594444444444;-4.4108333333333;840;62.98;118.05;0;0;11592;False
+05162;Navalperal de Tormes;Ávila;Castilla y León;40.352777777778;-5.3005555555556;73;135.45;197.96;0;0;14553;False
+05163;Navaluenga;Ávila;Castilla y León;40.411111111111;-4.7077777777778;2135;85.03;148.98;0;0;13143;False
+05164;Navaquesera;Ávila;Castilla y León;40.425;-4.9086111111111;38;102.02;164.07;0;0;14553;False
+05165;Navarredonda de Gredos;Ávila;Castilla y León;40.3625;-5.1336111111111;451;121.27;184.35;0;0;16337;False
+05166;Navarredondilla;Ávila;Castilla y León;40.453611111111;-4.8213888888889;146;94.7;156.04;0;0;14722;False
+05167;Navarrevisca;Ávila;Castilla y León;40.364166666667;-4.895;281;101.08;165.6;0;0;16623;False
+05168;Las Navas del Marqués;Ávila;Castilla y León;40.6038003;-4.3278957;5670;56.73;111.12;2;0;11777;False
+05169;Navatalgordo;Ávila;Castilla y León;40.4164;-4.8715;230;98.88;161.51;0;0;13276;False
+05010;La Aldehuela;Ávila;Castilla y León;40.410833333333;-5.4091666666667;141;144.4;204.57;0;0;13149;False
+05172;Niharra;Ávila;Castilla y León;40.58945;-4.83895;167;97.9;152.67;0;0;14869;False
+05173;Ojos-Albos;Ávila;Castilla y León;40.706666666667;-4.5163888888889;89;75.85;123.07;0;0;15983;False
+05174;Orbita;Ávila;Castilla y León;40.998611111111;-4.6475;70;102.54;131.0;0;0;16183;False
+05175;El Oso;Ávila;Castilla y León;40.841666666667;-4.7705555555556;125;101.68;141.86;0;0;15162;False
+05176;Padiernos;Ávila;Castilla y León;40.621666666667;-4.8455555555556;277;99.18;152.29;0;0;15449;False
+05177;Pajares de Adaja;Ávila;Castilla y León;40.923611111111;-4.6405555555556;123;97.06;130.39;0;0;15798;False
+05178;Palacios de Goda;Ávila;Castilla y León;41.117222222222;-4.7841666666667;396;119.78;143.47;1;0;15102;False
+05179;Papatrigo;Ávila;Castilla y León;40.867222222222;-4.8319444444444;215;107.57;146.77;0;0;13314;False
+05180;El Parral;Ávila;Castilla y León;40.800555555556;-4.9808333333333;64;115.96;159.93;0;0;15983;False
+05008;Aldeaseca;Ávila;Castilla y León;41.049444444444;-4.8175;211;117.29;145.54;0;0;14037;False
+05007;Aldeanueva de Santa Cruz;Ávila;Castilla y León;40.381666666667;-5.4194444444444;100;145.36;206.4;1;0;12636;False
+05002;La Adrada;Ávila;Castilla y León;40.299166666667;-4.635;2853;80.01;149.08;1;0;11902;False
+05001;Adanero;Ávila;Castilla y León;40.945833333333;-4.6066666666667;207;96.22;127.5;1;0;14618;False
+05181;Pascualcobo;Ávila;Castilla y León;40.656944444444;-5.2769444444444;38;135.62;187.0;0;0;15983;False
+05182;Pedro Bernardo;Ávila;Castilla y León;40.24214;-4.90963;743;104.07;172.59;0;0;13451;False
+05183;Pedro-Rodríguez;Ávila;Castilla y León;40.936944444444;-4.785;131;107.99;142.49;0;0;14735;False
+05184;Peguerinos;Ávila;Castilla y León;40.627222222222;-4.2327777777778;283;50.48;102.69;0;0;15735;False
+05185;Peñalba de Ávila;Ávila;Castilla y León;40.771944444444;-4.7461111111111;104;96.48;140.75;0;0;13838;False
+05186;Piedrahíta;Ávila;Castilla y León;40.4634851;-5.3275956;1637;137.54;196.24;3;1;14991;False
+05187;Piedralaves;Ávila;Castilla y León;40.317222222222;-4.6980555555556;2183;84.98;152.81;0;0;11564;False
+05188;Poveda;Ávila;Castilla y León;40.566944444444;-5.0797222222222;30;117.57;172.95;0;0;15983;False
+05189;Poyales del Hoyo;Ávila;Castilla y León;40.171666666667;-5.1569444444444;498;126.25;194.84;0;0;11704;False
+05190;Pozanco;Ávila;Castilla y León;40.801388888889;-4.6672222222222;57;91.9;133.71;0;0;16183;False
+05191;Pradosegar;Ávila;Castilla y León;40.550833333333;-5.0711111111111;109;116.62;172.72;0;0;14669;False
+05193;Rasueros;Ávila;Castilla y León;41.023055555556;-5.0744444444444;150;133.76;166.9;0;0;15336;False
+05194;Riocabado;Ávila;Castilla y León;40.84271;-4.8005;129;103.98;144.36;0;0;16379;False
+05195;Riofrío;Ávila;Castilla y León;40.547222222222;-4.7772222222222;188;91.96;149.04;0;0;16508;False
+05196;Rivilla de Barajas;Ávila;Castilla y León;40.901944444444;-4.9880555555556;59;121.03;159.66;1;0;16183;False
+05197;Salobral;Ávila;Castilla y León;40.611666666667;-4.8111111111111;109;96.1;149.75;0;0;15446;False
+05198;Salvadiós;Ávila;Castilla y León;40.876944444444;-5.0963888888889;67;128.16;168.9;0;0;16183;False
+05200;San Bartolomé de Corneja;Ávila;Castilla y León;40.492777777778;-5.3852777777778;32;142.54;200.03;0;0;14814;False
+05201;San Bartolomé de Pinares;Ávila;Castilla y León;40.5425;-4.5425;479;72.32;130.49;0;0;14387;False
+05204;Sanchidrián;Ávila;Castilla y León;40.891944444444;-4.5813888888889;720;90.96;125.58;0;0;13494;False
+05205;Sanchorreja;Ávila;Castilla y León;40.664722222222;-4.9152777777778;77;106.04;156.92;0;0;15983;False
+05206;San Esteban de los Patos;Ávila;Castilla y León;40.745833333333;-4.625;19;85.99;131.16;0;0;15983;False
+05207;San Esteban del Valle;Ávila;Castilla y León;40.275277777778;-4.98;735;109.32;176.27;1;0;12334;False
+05208;San Esteban de Zapardiel;Ávila;Castilla y León;41.093055555556;-4.9008333333333;40;125.79;152.9;0;0;16183;False
+05209;San García de Ingelmos;Ávila;Castilla y León;40.76912;-5.11523;64;125.47;171.58;0;0;15983;False
+05210;San Juan de la Encinilla;Ávila;Castilla y León;40.83;-4.8383333333333;70;106.22;147.66;1;0;16183;False
+05211;San Juan de la Nava;Ávila;Castilla y León;40.479166666667;-4.6819444444444;422;83.08;144.02;0;0;12151;False
+05212;San Juan del Molinillo;Ávila;Castilla y León;40.4589;-4.8181;238;94.45;155.57;0;0;14779;False
+05213;San Juan del Olmo;Ávila;Castilla y León;40.652777777778;-5.0497222222222;73;116.75;168.29;1;0;15983;False
+05215;San Martín de la Vega del Alberche;Ávila;Castilla y León;40.431111111111;-5.1566666666667;163;123.02;183.56;0;0;14755;False
+05216;San Martín del Pimpollar;Ávila;Castilla y León;40.368727777778;-5.05405;221;114.5;177.83;0;0;13430;False
+05217;San Miguel de Corneja;Ávila;Castilla y León;40.486666666667;-5.2875;65;134.25;192.26;0;0;14814;False
+05075;Fresnedilla;Ávila;Castilla y León;40.233611111111;-4.6205555555556;92;80.37;151.75;0;0;14979;True
+05012;Amavida;Ávila;Castilla y León;40.573333333333;-5.0666666666667;131;116.57;171.71;0;0;12656;False
+05013;El Arenal;Ávila;Castilla y León;40.264722222222;-5.0872222222222;961;118.49;185.0;0;0;13304;False
+05014;Arenas de San Pedro;Ávila;Castilla y León;40.208888888889;-5.0911111111111;6460;119.9;187.99;3;0;13027;False
+05218;San Miguel de Serrezuela;Ávila;Castilla y León;40.670277777778;-5.2875;103;136.78;187.6;0;0;13163;False
+05219;San Pascual;Ávila;Castilla y León;40.882222222222;-4.7561111111111;44;102.78;140.3;0;0;16183;False
+05220;San Pedro del Arroyo;Ávila;Castilla y León;40.8023476;-4.8708817;516;107.46;150.71;0;0;14380;False
+05221;Santa Cruz del Valle;Ávila;Castilla y León;40.250833333333;-5.0038888888889;295;111.76;179.28;0;0;12296;False
+05222;Santa Cruz de Pinares;Ávila;Castilla y León;40.54265;-4.58036;169;75.47;133.48;0;0;14720;False
+05224;Santa María del Arroyo;Ávila;Castilla y León;40.600277777778;-4.9222222222222;103;105.03;159.15;0;0;19314;False
+05225;Santa María del Berrocal;Ávila;Castilla y León;40.509444444444;-5.4063888888889;372;144.43;201.28;0;0;14488;False
+05226;Santa María de los Caballeros;Ávila;Castilla y León;40.388888888889;-5.4516666666667;53;148.06;208.74;0;0;14814;False
+05227;Santa María del Tiétar;Ávila;Castilla y León;40.3042531;-4.5541531;582;73.15;142.86;0;0;11898;False
+05228;Santiago del Collado;Ávila;Castilla y León;40.433611111111;-5.3563888888889;161;139.92;199.54;0;0;14309;False
+05229;Santo Domingo de las Posadas;Ávila;Castilla y León;40.812222222222;-4.6336111111111;71;89.98;130.76;0;0;16183;False
+05230;Santo Tomé de Zabarcos;Ávila;Castilla y León;40.786111111111;-4.91;70;109.82;154.2;0;0;16183;False
+05231;San Vicente de Arévalo;Ávila;Castilla y León;40.967777777778;-4.8;171;110.9;143.73;0;0;13951;False
+05232;La Serrada;Ávila;Castilla y León;40.63181;-4.78684;132;94.63;147.21;0;0;16241;False
+05233;Serranillos;Ávila;Castilla y León;40.335833333333;-4.9116666666667;247;102.74;168.17;0;0;13155;False
+05234;Sigeres;Ávila;Castilla y León;40.799444444444;-4.9325;41;112.13;155.9;0;0;15983;False
+05235;Sinlabajos;Ávila;Castilla y León;41.077222222222;-4.8319444444444;134;120.11;146.98;0;0;15077;False
+05237;Solana de Rioalmar;Ávila;Castilla y León;40.737222222222;-5.0105555555556;141;115.99;163.35;0;0;15563;False
+05238;Solosancho;Ávila;Castilla y León;40.553611111111;-4.9061111111111;750;102.84;159.23;1;0;14633;False
+05239;Sotalbo;Ávila;Castilla y León;40.5419;-4.8484;234;97.83;154.95;1;0;15938;False
+05240;Sotillo de la Adrada;Ávila;Castilla y León;40.2934;-4.5827;5081;75.75;145.56;0;0;11301;False
+05241;El Tiemblo;Ávila;Castilla y León;40.414323;-4.500142;4582;67.44;132.96;0;0;11542;False
+05242;Tiñosillos;Ávila;Castilla y León;40.934166666667;-4.7275;732;103.76;137.67;0;0;14234;False
+05243;Tolbaños;Ávila;Castilla y León;40.751111111111;-4.5813888888889;87;82.93;127.44;0;0;15983;False
+05245;Tornadizos de Ávila;Ávila;Castilla y León;40.626111111111;-4.6152777777778;458;80.5;133.4;0;0;15339;False
+05246;Tórtoles de la Sierra;Ávila;Castilla y León;40.560833333333;-5.2616666666667;37;132.74;188.01;0;0;14814;False
+05247;La Torre;Ávila;Castilla y León;40.589166666667;-4.9652777777778;209;108.39;162.98;0;0;13191;False
+05251;Vadillo de la Sierra;Ávila;Castilla y León;40.6063594;-5.1248517;50;121.99;175.59;0;0;15983;False
+05252;Valdecasa;Ávila;Castilla y León;40.6595;-5.0118;54;113.8;165.0;0;0;15983;False
+05253;Vega de Santa María;Ávila;Castilla y León;40.835833333333;-4.6419444444444;88;91.88;131.15;0;0;16183;False
+05254;Velayos;Ávila;Castilla y León;40.84157;-4.62324;203;90.85;129.52;0;0;13102;False
+05256;Villaflor;Ávila;Castilla y León;40.758333333333;-4.8741666666667;100;105.89;151.64;0;0;18330;False
+05257;Villafranca de la Sierra;Ávila;Castilla y León;40.4984796;-5.2313259;128;129.58;187.33;0;0;17021;False
+05258;Villanueva de Gómez;Ávila;Castilla y León;40.883888888889;-4.7152777777778;119;99.91;136.86;0;0;15131;False
+05259;Villanueva del Aceral;Ávila;Castilla y León;41.041388888889;-4.8522222222222;86;119.13;148.38;0;0;16183;False
+05260;Villanueva del Campillo;Ávila;Castilla y León;40.578333333333;-5.18;107;126.13;180.85;0;0;15804;False
+05261;Villar de Corneja;Ávila;Castilla y León;40.475277777778;-5.4291666666667;31;146.17;204.13;0;0;14814;False
+05262;Villarejo del Valle;Ávila;Castilla y León;40.285833333333;-4.9975;304;110.62;177.11;0;0;13154;False
+05263;Villatoro;Ávila;Castilla y León;40.556111111111;-5.1111111111111;150;120.04;175.82;1;0;15688;False
+05264;Viñegra de Moraña;Ávila;Castilla y León;40.849166666667;-4.9222222222222;49;113.52;154.5;0;0;16183;False
+05265;Vita;Ávila;Castilla y León;40.811944444444;-5.0047222222222;81;118.29;161.79;0;0;15983;False
+05266;Zapardiel de la Cañada;Ávila;Castilla y León;40.605833333333;-5.34;83;139.93;193.33;1;0;15983;False
+05016;Arévalo;Ávila;Castilla y León;41.066666666667;-4.7166666666667;7851;111.83;137.26;7;1;14344;False
+05901;San Juan de Gredos;Ávila;Castilla y León;40.356111111111;-5.2422222222222;219;130.5;193.2;0;0;16716;False
+05902;Santa María del Cubillo;Ávila;Castilla y León;40.717777777778;-4.4616666666667;308;72.25;118.3;1;0;16635;False
+05903;Diego del Carpio;Ávila;Castilla y León;40.668611111111;-5.3341666666667;107;140.6;191.51;0;0;13297;False
+05904;Santiago de Tormes;Ávila;Castilla y León;40.345555555556;-5.38;104;142.22;204.56;0;0;14429;False
+05905;Villanueva de Ávila;Ávila;Castilla y León;40.379722222222;-4.8219444444444;202;94.8;159.23;0;0;19277;False
+05015;Arevalillo;Ávila;Castilla y León;40.587222222222;-5.3744444444444;58;142.54;196.61;0;0;15983;False
+09155;Haza;Burgos;Castilla y León;41.621388888889;-3.8294444444444;33;134.35;97.22;1;1;16870;False
+09018;Aranda de Duero;Burgos;Castilla y León;41.671388888889;-3.6863888888889;33956;139.5;94.75;3;0;15496;False
+09019;Arandilla;Burgos;Castilla y León;41.7375;-3.4286111111111;157;148.64;92.35;0;0;16584;False
+09051;Berlangas de Roa;Burgos;Castilla y León;41.689166666667;-3.8741666666667;204;142.19;105.41;0;0;17685;False
+09055;Brazacorta;Burgos;Castilla y León;41.716944444444;-3.3669444444444;43;147.29;88.69;0;0;16870;False
+09065;Campillo de Aranda;Burgos;Castilla y León;41.61;-3.7302777777778;175;132.69;91.14;0;0;19157;False
+09085;Castrillo de la Vega;Burgos;Castilla y León;41.650555555556;-3.7813888888889;626;137.33;97.29;0;0;14963;False
+09117;La Cueva de Roa;Burgos;Castilla y León;41.666388888889;-3.9394444444444;82;140.34;106.99;0;0;16870;False
+09131;Fresnillo de las Dueñas;Burgos;Castilla y León;41.646666666667;-3.6444444444444;703;136.83;90.58;0;0;17576;False
+09136;Fuentecén;Burgos;Castilla y León;41.628333333333;-3.8694444444444;246;135.42;99.96;0;0;15199;False
+09137;Fuentelcésped;Burgos;Castilla y León;41.591111111111;-3.6405555555556;290;130.67;85.17;0;0;16628;False
+09138;Fuentelisendo;Burgos;Castilla y León;41.622222222222;-3.9019444444444;96;135.06;101.25;0;0;16870;False
+09139;Fuentemolinos;Burgos;Castilla y León;41.605277777778;-3.8497222222222;89;132.71;96.95;0;0;16870;False
+09140;Fuentenebro;Burgos;Castilla y León;41.525277777778;-3.7536111111111;137;123.32;84.99;0;0;15415;False
+09141;Fuentespina;Burgos;Castilla y León;41.631944444444;-3.6852777777778;833;135.12;91.01;1;0;17467;False
+09152;Gumiel de Mercado;Burgos;Castilla y León;41.755833333333;-3.8019444444444;376;149.11;107.84;2;0;13748;False
+09017;Anguix;Burgos;Castilla y León;41.753495;-3.932161;166;149.85;114.0;0;0;12471;False
+09160;Hontangas;Burgos;Castilla y León;41.5825;-3.7961111111111;92;129.84;92.13;1;0;16870;False
+09164;Hontoria de Valdearados;Burgos;Castilla y León;41.744444444444;-3.52;152;148.42;95.68;0;0;17393;False
+09168;La Horra;Burgos;Castilla y León;41.740833333333;-3.875;295;147.91;109.99;0;0;16746;False
+09170;Hoyales de Roa;Burgos;Castilla y León;41.658888888889;-3.8627777777778;208;138.75;102.2;1;0;17605;False
+09199;Mambrilla de Castrejón;Burgos;Castilla y León;41.666944444444;-3.9847222222222;105;140.99;109.58;0;0;19253;False
+09218;Milagros;Burgos;Castilla y León;41.575277777778;-3.6991666666667;409;128.81;86.5;0;0;17538;False
+09228;Moradillo de Roa;Burgos;Castilla y León;41.551944444444;-3.7916666666667;167;126.43;89.31;0;0;16851;False
+09229;Nava de Roa;Burgos;Castilla y León;41.613611111111;-3.965;202;134.86;104.18;0;0;15209;False
+09253;Pardilla;Burgos;Castilla y León;41.550555555556;-3.71;109;126.06;84.85;0;0;14905;False
+09256;Pedrosa de Duero;Burgos;Castilla y León;41.711666666667;-3.9869444444444;458;145.92;113.37;0;0;16916;False
+09261;Peñaranda de Duero;Burgos;Castilla y León;41.687222222222;-3.4775;470;142.52;88.46;5;1;14613;False
+09279;Quemada;Burgos;Castilla y León;41.700277777778;-3.5747222222222;242;143.11;93.06;0;0;13764;False
+09281;Quintana del Pidio;Burgos;Castilla y León;41.759444444444;-3.7513888888889;150;149.34;105.91;0;0;17712;False
+09321;Roa;Burgos;Castilla y León;41.698333333333;-3.9266666666667;2276;143.71;108.97;2;0;13401;False
+09337;San Juan del Monte;Burgos;Castilla y León;41.684166666667;-3.5211111111111;163;141.74;89.55;0;0;12989;False
+09339;San Martín de Rubiales;Burgos;Castilla y León;41.6425;-3.9933333333333;137;138.43;108.12;0;0;16724;False
+09345;Santa Cruz de la Salceda;Burgos;Castilla y León;41.594722222222;-3.5947222222222;148;131.29;83.51;0;0;16444;False
+09365;La Sequera de Haza;Burgos;Castilla y León;41.563611111111;-3.8169444444444;28;127.86;91.68;0;0;16870;False
+09387;Torregalindo;Burgos;Castilla y León;41.582222222222;-3.7533333333333;130;129.65;89.85;1;0;17795;False
+09400;Vadocondes;Burgos;Castilla y León;41.639444444444;-3.5736111111111;368;136.38;86.99;1;1;15359;False
+09405;Valdezate;Burgos;Castilla y León;41.601388888889;-3.9305555555556;115;133.08;101.2;1;0;16680;False
+09421;La Vid y Barrios;Burgos;Castilla y León;41.629444444444;-3.4902777777778;237;136.01;82.95;1;0;16081;False
+09428;Villaescusa de Roa;Burgos;Castilla y León;41.733333333333;-4.0166666666667;95;148.72;116.81;2;0;16870;False
+09438;Villalba de Duero;Burgos;Castilla y León;41.682222222222;-3.745;720;140.74;98.41;1;0;21294;False
+09451;Villanueva de Gumiel;Burgos;Castilla y León;41.737222222222;-3.6261111111111;281;146.96;98.64;0;0;16452;False
+09483;Zazuar;Burgos;Castilla y León;41.695833333333;-3.555;198;142.75;91.9;0;0;16970;False
+09003;Adrada de Haza;Burgos;Castilla y León;41.594166666667;-3.8216666666667;200;131.28;94.49;0;0;14128;False
+13006;Alcoba de los Montes;Ciudad Real;Castilla-La Mancha;39.260833333333;-4.4766666666667;558;144.51;221.58;0;0;15478;False
+13017;Anchuras;Ciudad Real;Castilla-La Mancha;39.479444444444;-4.8363888888889;267;142.1;220.59;0;0;12302;False
+13018;Arenas de San Juan;Ciudad Real;Castilla-La Mancha;39.2175;-3.5030555555556;1013;134.46;195.54;1;0;10756;False
+13028;Campo de Criptana;Ciudad Real;Castilla-La Mancha;39.406666666667;-3.125;12868;122.69;171.33;2;0;12618;False
+13036;Los Cortijos;Ciudad Real;Castilla-La Mancha;39.314166666667;-4.0519444444444;848;126.17;199.2;0;0;13015;False
+13039;Daimiel;Ciudad Real;Castilla-La Mancha;39.072196;-3.6143611;17722;149.72;213.24;3;0;12453;False
+13040;Fernán Caballero;Ciudad Real;Castilla-La Mancha;39.124722222222;-3.9025;965;144.69;214.17;0;0;13132;False
+13044;Fuente el Fresno;Ciudad Real;Castilla-La Mancha;39.2276397;-3.7741252;3011;132.38;199.9;1;0;11903;False
+13047;Herencia;Ciudad Real;Castilla-La Mancha;39.366944444444;-3.355;8661;120.48;177.17;0;0;10755;False
+13049;Horcajo de los Montes;Ciudad Real;Castilla-La Mancha;39.3264384;-4.650099;798;145.7;223.82;0;0;12836;False
+13050;Las Labores;Ciudad Real;Castilla-La Mancha;39.274444444444;-3.5186111111111;550;128.01;189.56;0;0;12389;False
+13052;Malagón;Ciudad Real;Castilla-La Mancha;39.171666666667;-3.8547222222222;7827;139.07;207.92;0;0;12207;False
+13060;Navas de Estena;Ciudad Real;Castilla-La Mancha;39.495277777778;-4.5208333333333;269;123.92;202.11;0;0;13512;False
+13061;Pedro Muñoz;Ciudad Real;Castilla-La Mancha;39.4;-2.95;7585;130.06;172.44;0;0;11243;False
+13065;Porzuna;Ciudad Real;Castilla-La Mancha;39.146111111111;-4.1533333333333;3529;146.44;219.82;1;0;12086;False
+13070;Puerto Lápice;Ciudad Real;Castilla-La Mancha;39.324444444444;-3.4811111111111;824;122.95;183.5;0;0;14115;False
+13072;Retuerta del Bullaque;Ciudad Real;Castilla-La Mancha;39.461388888889;-4.4097222222222;854;122.12;199.7;0;0;12379;False
+13078;Socuéllamos;Ciudad Real;Castilla-La Mancha;39.293333333333;-2.7941666666667;12172;147.08;185.6;0;0;11271;False
+13096;Villarrubia de los Ojos;Ciudad Real;Castilla-La Mancha;39.217919;-3.6074682;9512;133.57;197.29;0;0;11690;False
+13097;Villarta de San Juan;Ciudad Real;Castilla-La Mancha;39.2377119;-3.4219336;2681;133.31;192.19;1;0;11349;False
+13901;El Robledo;Ciudad Real;Castilla-La Mancha;39.2176173;-4.2811191;1078;142.19;217.44;0;0;12575;False
+13903;Arenales de San Gregorio;Ciudad Real;Castilla-La Mancha;39.309722222222;-3.0255555555556;626;136.03;182.16;0;0;11737;False
+13904;Llanos del Caudillo;Ciudad Real;Castilla-La Mancha;39.118333333333;-3.3516666666667;651;147.49;204.59;0;0;11984;False
+13005;Alcázar de San Juan;Ciudad Real;Castilla-La Mancha;39.3901005;-3.2102351;31914;121.68;173.45;6;0;14414;False
+16279;Zarza de Tajo;Cuenca;Castilla-La Mancha;40.0178829;-3.1304586;320;65.85;103.4;0;0;12643;False
+16128;Monreal del Llano;Cuenca;Castilla-La Mancha;39.5690417;-2.7602557;44;123.87;155.76;0;0;14661;True
+16176;Rada de Haro;Cuenca;Castilla-La Mancha;39.5693066;-2.6205352;49;131.88;158.28;0;0;14661;True
+16058;Carrascosa de Haro;Cuenca;Castilla-La Mancha;39.5972679;-2.5411354;87;134.56;157.13;0;0;14661;True
+16001;Abia de la Obispalía;Cuenca;Castilla-La Mancha;40.016666666667;-2.4;68;119.29;118.73;0;0;16888;False
+16002;El Acebrón;Cuenca;Castilla-La Mancha;39.9;-2.9833333333333;234;83.96;116.78;0;0;13884;False
+16004;Albaladejo del Cuende;Cuenca;Castilla-La Mancha;39.8076114;-2.2277885;196;142.61;146.2;0;0;14574;False
+16005;Albalate de las Nogueras;Cuenca;Castilla-La Mancha;40.367222222222;-2.2780555555556;261;120.84;93.99;1;0;14609;False
+16006;Albendea;Cuenca;Castilla-La Mancha;40.4879043;-2.4170839;132;109.13;76.23;2;0;15625;False
+16007;La Alberca de Záncara;Cuenca;Castilla-La Mancha;39.508333333333;-2.5055555555556;1504;143.63;167.48;0;0;11821;False
+16009;Alcantud;Cuenca;Castilla-La Mancha;40.548611111111;-2.3327777777778;59;116.85;77.58;0;0;15674;False
+16010;Alcázar del Rey;Cuenca;Castilla-La Mancha;40.062222222222;-2.8094444444444;171;85.52;101.2;0;0;16715;False
+16011;Alcohujate;Cuenca;Castilla-La Mancha;40.416944444444;-2.6172222222222;25;91.96;71.11;0;0;15674;False
+16012;Alconchel de la Estrella;Cuenca;Castilla-La Mancha;39.7192371;-2.5739077;75;123.52;143.34;0;0;14080;False
+16015;La Almarcha;Cuenca;Castilla-La Mancha;39.686666666667;-2.3797222222222;469;138.88;152.51;0;0;12453;False
+16016;Almendros;Cuenca;Castilla-La Mancha;39.9205624;-2.8849394;240;88.79;115.45;0;0;16428;False
+16018;Almonacid del Marquesado;Cuenca;Castilla-La Mancha;39.823333333333;-2.7669444444444;412;103.43;127.9;0;0;14626;False
+16019;Altarejos;Cuenca;Castilla-La Mancha;39.9128007;-2.3552232;193;127.54;130.7;0;0;15359;False
+16020;Arandilla del Arroyo;Cuenca;Castilla-La Mancha;40.5109422;-2.3844199;14;112.08;76.64;0;0;15674;False
+16022;Arcos de la Sierra;Cuenca;Castilla-La Mancha;40.3468378;-2.1130699;77;134.94;105.97;0;0;16888;False
+16023;Chillarón de Cuenca;Cuenca;Castilla-La Mancha;40.104722222222;-2.2213888888889;907;130.46;118.95;0;0;16021;False
+16025;Arrancacepas;Cuenca;Castilla-La Mancha;40.3037374;-2.3590462;14;114.61;94.39;0;0;15674;False
+16027;Barajas de Melo;Cuenca;Castilla-La Mancha;40.1234578;-2.9168828;1011;74.29;92.74;0;0;13592;False
+16030;Bascuñana de San Pedro;Cuenca;Castilla-La Mancha;40.2133933;-2.2281048;23;127.12;109.26;0;0;16888;False
+16032;Belinchón;Cuenca;Castilla-La Mancha;40.05;-3.05;453;68.86;99.82;1;0;14408;False
+16033;Belmonte;Cuenca;Castilla-La Mancha;39.5592831;-2.7038117;1751;127.86;157.75;2;1;12957;False
+16034;Belmontejo;Cuenca;Castilla-La Mancha;39.822782;-2.3442529;122;133.12;140.02;0;0;15110;False
+16035;Beteta;Cuenca;Castilla-La Mancha;40.566666666667;-2.0666666666667;253;139.41;95.91;0;0;16566;False
+16038;Buciegas;Cuenca;Castilla-La Mancha;40.3366085;-2.4630325;36;105.46;86.0;0;0;15674;False
+16040;Buenache de la Sierra;Cuenca;Castilla-La Mancha;40.135555555556;-2.0008333333333;112;147.79;128.82;0;0;16312;False
+16041;Buendía;Cuenca;Castilla-La Mancha;40.3672413;-2.7573386;422;80.32;70.28;0;0;13994;False
+16045;Canalejas del Arroyo;Cuenca;Castilla-La Mancha;40.368888888889;-2.4941666666667;153;102.55;81.54;0;0;13989;False
+16048;Cañamares;Cuenca;Castilla-La Mancha;40.4502255;-2.2400654;457;123.91;90.39;0;0;14871;False
+16050;Cañaveras;Cuenca;Castilla-La Mancha;40.376388888889;-2.3986111111111;230;110.59;86.11;0;0;13512;False
+16051;Cañaveruelas;Cuenca;Castilla-La Mancha;40.400328;-2.6368691;110;90.33;71.76;0;0;12725;False
+16053;Cañizares;Cuenca;Castilla-La Mancha;40.5186403;-2.1913136;441;128.42;89.37;0;0;17287;False
+16057;Carrascosa;Cuenca;Castilla-La Mancha;40.593611111111;-2.1630555555556;69;131.71;87.3;0;0;15807;False
+16067;Castejón;Cuenca;Castilla-La Mancha;40.3816;-2.5202;120;100.28;79.08;0;0;13709;False
+16070;Castillejo-Sierra;Cuenca;Castilla-La Mancha;40.3752299;-2.1405708;31;132.43;102.17;0;0;16888;False
+16071;Castillo-Albaráñez;Cuenca;Castilla-La Mancha;40.2991751;-2.3929946;17;111.81;92.94;0;0;15674;False
+16072;Castillo de Garcimuñoz;Cuenca;Castilla-La Mancha;39.660277777778;-2.38;129;140.61;155.2;0;0;13613;False
+16073;Cervera del Llano;Cuenca;Castilla-La Mancha;39.7825;-2.4172222222222;220;130.17;141.45;1;0;11967;False
+16078;Cuenca;Cuenca;Castilla-La Mancha;40.071666666667;-2.1344444444444;53600;138.59;126.43;28;1;15730;False
+16079;Cueva del Hierro;Cuenca;Castilla-La Mancha;40.582777777778;-2.0361111111111;27;142.18;97.46;0;0;15807;False
+16083;Fresneda de Altarejos;Cuenca;Castilla-La Mancha;39.9261861;-2.3139062;35;130.06;131.1;0;0;16888;False
+16084;Fresneda de la Sierra;Cuenca;Castilla-La Mancha;40.3914583;-2.141628;42;132.28;100.98;0;0;16888;False
+16085;La Frontera;Cuenca;Castilla-La Mancha;40.402222222222;-2.2208333333333;155;125.54;95.01;0;0;12753;False
+16086;Fuente de Pedro Naharro;Cuenca;Castilla-La Mancha;39.924444444444;-3.0094444444444;1290;80.47;113.92;0;0;12697;False
+16087;Fuentelespino de Haro;Cuenca;Castilla-La Mancha;39.690833333333;-2.6686111111111;230;119.48;144.17;0;0;13823;False
+16091;Fuertescusa;Cuenca;Castilla-La Mancha;40.4754339;-2.1757919;65;129.44;93.12;0;0;15807;False
+16094;Gascueña;Cuenca;Castilla-La Mancha;40.298333333333;-2.5180555555556;132;101.31;86.74;0;0;12609;False
+16099;La Hinojosa;Cuenca;Castilla-La Mancha;39.7283084;-2.4151193;184;133.72;147.06;0;0;14815;False
+16100;Los Hinojosos;Cuenca;Castilla-La Mancha;39.604166666667;-2.8258333333333;702;117.28;150.99;0;0;11122;False
+16101;El Hito;Cuenca;Castilla-La Mancha;39.84473335;-2.72280157329;118;104.88;126.44;0;0;15446;False
+16103;Hontanaya;Cuenca;Castilla-La Mancha;39.7163179;-2.8360799;255;107.32;138.53;0;0;14932;False
+16106;Horcajo de Santiago;Cuenca;Castilla-La Mancha;39.8420609;-2.9970532;3894;87.71;123.13;1;0;12438;False
+16108;Huelves;Cuenca;Castilla-La Mancha;40.043611111111;-2.8836111111111;105;81.04;101.96;0;0;14476;False
+16110;Huerta de la Obispalía;Cuenca;Castilla-La Mancha;39.988888888889;-2.4788888888889;126;114.37;118.38;0;0;18332;False
+16112;Huete;Cuenca;Castilla-La Mancha;40.1475;-2.6888888888889;1814;91.13;95.12;5;0;12687;False
+16116;Lagunaseca;Cuenca;Castilla-La Mancha;40.530833333333;-2.0177777777778;50;143.15;101.4;0;0;15807;False
+16119;Leganiel;Cuenca;Castilla-La Mancha;40.162777777778;-2.9502777777778;223;69.86;88.0;0;0;12334;False
+16121;Las Majadas;Cuenca;Castilla-La Mancha;40.2975717;-2.0224378;214;143.06;115.39;0;0;16077;False
+16122;Mariana;Cuenca;Castilla-La Mancha;40.1666071;-2.145155;332;135.07;117.84;0;0;13938;False
+16123;Masegosa;Cuenca;Castilla-La Mancha;40.5472652;-2.0257651;58;142.63;99.97;0;0;15807;False
+16124;Las Mesas;Cuenca;Castilla-La Mancha;39.3879951;-2.7645235;2234;139.66;175.55;0;0;11074;False
+16129;Montalbanejo;Cuenca;Castilla-La Mancha;39.734722222222;-2.4991666666667;82;127.49;143.78;1;0;14080;False
+16130;Montalbo;Cuenca;Castilla-La Mancha;39.881944444444;-2.6688888888889;703;106.16;123.67;0;0;12733;False
+16132;Mota de Altarejos;Cuenca;Castilla-La Mancha;39.8816587;-2.3098473;25;132.56;135.59;1;0;14080;False
+16133;Mota del Cuervo;Cuenca;Castilla-La Mancha;39.5002943;-2.8681772;6089;124.32;161.97;2;0;12416;False
+16139;Olivares de Júcar;Cuenca;Castilla-La Mancha;39.7602973;-2.3533872;290;136.09;145.94;0;0;12486;False
+16140;Olmeda de la Cuesta;Cuenca;Castilla-La Mancha;40.3114793;-2.476257;16;104.64;87.56;0;0;15674;False
+16143;Olmedilla de Eliz;Cuenca;Castilla-La Mancha;40.3027369;-2.4191604;20;109.56;91.25;0;0;15674;False
+16145;Osa de la Vega;Cuenca;Castilla-La Mancha;39.661388888889;-2.7575;450;116.37;145.71;0;0;11628;False
+16148;Palomares del Campo;Cuenca;Castilla-La Mancha;39.947777777778;-2.5997222222222;556;107.3;118.58;0;0;14444;False
+16149;Palomera;Cuenca;Castilla-La Mancha;40.0675;-2.0505555555556;187;145.58;131.41;0;0;19862;False
+16151;Paredes;Cuenca;Castilla-La Mancha;40.0659163;-2.8544122;61;81.96;99.97;0;0;14080;False
+16152;La Parra de las Vegas;Cuenca;Castilla-La Mancha;39.868333333333;-2.2044444444444;36;141.27;141.4;0;0;16888;False
+16153;El Pedernoso;Cuenca;Castilla-La Mancha;39.4838505;-2.7444391;1113;132.09;165.32;0;0;12458;False
+16154;Las Pedroñeras;Cuenca;Castilla-La Mancha;39.447725;-2.671775;6416;139.11;170.45;0;0;12117;False
+16156;La Peraleja;Cuenca;Castilla-La Mancha;40.236388888889;-2.5533333333333;77;99.55;91.05;0;0;15674;False
+16159;Pinarejo;Cuenca;Castilla-La Mancha;39.615555555556;-2.4233333333333;172;140.8;158.46;0;0;13132;False
+16160;Pineda de Gigüela;Cuenca;Castilla-La Mancha;40.085543;-2.5430983;58;105.14;106.33;0;0;15674;False
+16162;Portalrubio de Guadamejud;Cuenca;Castilla-La Mancha;40.272092;-2.6043568;35;94.53;85.48;0;0;15674;False
+16163;Portilla;Cuenca;Castilla-La Mancha;40.288611111111;-2.0827777777778;58;138.07;112.12;0;0;16888;False
+16165;Poyatos;Cuenca;Castilla-La Mancha;40.4228412;-2.0492767;70;140.04;105.26;0;0;15807;False
+16167;Pozorrubio de Santiago;Cuenca;Castilla-La Mancha;39.8163012;-2.9509087;307;92.5;126.29;0;0;15025;False
+16169;El Pozuelo;Cuenca;Castilla-La Mancha;40.620277777778;-2.2769444444444;47;122.69;77.4;0;0;15807;False
+16170;Priego;Cuenca;Castilla-La Mancha;40.4487619;-2.313508;912;117.7;85.68;1;0;12768;False
+16172;Puebla de Almenara;Cuenca;Castilla-La Mancha;39.786666666667;-2.8130555555556;294;103.18;131.14;0;0;15248;False
+16173;El Valle de Altomira;Cuenca;Castilla-La Mancha;40.225277777778;-2.76;191;82.78;84.93;1;0;15992;False
+16181;Rozalén del Monte;Cuenca;Castilla-La Mancha;39.990833333333;-2.8044444444444;48;89.86;109.03;0;0;14080;False
+16185;Saceda-Trasierra;Cuenca;Castilla-La Mancha;40.1543229;-2.853522;33;77.78;90.37;0;0;15674;False
+16186;Saelices;Cuenca;Castilla-La Mancha;39.919444444444;-2.8033333333333;475;94.39;116.8;0;0;13731;False
+16188;Salmeroncillos;Cuenca;Castilla-La Mancha;40.5021581;-2.51520545063;106;100.98;69.16;0;0;14764;False
+16191;San Lorenzo de la Parrilla;Cuenca;Castilla-La Mancha;39.849444444444;-2.3577777777778;1119;130.65;136.86;0;0;12656;False
+16193;San Pedro Palmiches;Cuenca;Castilla-La Mancha;40.4297671;-2.4061795;54;109.83;81.37;0;0;15674;False
+16195;Santa María del Campo Rus;Cuenca;Castilla-La Mancha;39.558055555556;-2.425;527;144.86;164.41;0;0;11661;False
+16196;Santa María de los Llanos;Cuenca;Castilla-La Mancha;39.49;-2.8083333333333;660;128.24;163.77;0;0;12047;False
+16197;Santa María del Val;Cuenca;Castilla-La Mancha;40.5045589;-2.0413475;55;140.96;101.05;0;0;15807;False
+16203;Tarancón;Cuenca;Castilla-La Mancha;40.0086075;-3.0102243;16748;74.34;104.58;1;0;12801;False
+16206;Tinajas;Cuenca;Castilla-La Mancha;40.325833333333;-2.5833333333333;184;95.43;81.19;0;0;12789;False
+16209;Torralba;Cuenca;Castilla-La Mancha;40.302222222222;-2.2863888888889;107;120.75;98.63;0;0;14552;False
+16211;Torrejoncillo del Rey;Cuenca;Castilla-La Mancha;40.0075;-2.57;341;106.47;113.32;1;0;15109;False
+16212;Torrubia del Campo;Cuenca;Castilla-La Mancha;39.897222222222;-2.9613888888889;312;85.54;117.25;0;0;14280;False
+16213;Torrubia del Castillo;Cuenca;Castilla-La Mancha;39.6585198;-2.311664;42;145.43;157.71;0;0;14080;False
+16216;Tresjuncos;Cuenca;Castilla-La Mancha;39.7013812;-2.7557661;258;113.29;141.37;0;0;13647;False
+16217;Tribaldos;Cuenca;Castilla-La Mancha;39.972777777778;-2.8994444444444;101;84.28;109.53;0;0;16547;False
+16218;Uclés;Cuenca;Castilla-La Mancha;39.981944444444;-2.8622222222222;230;86.28;109.03;1;0;13734;False
+16219;Uña;Cuenca;Castilla-La Mancha;40.2241;-1.97788;90;147.86;123.54;0;0;16888;False
+16228;Valdeolivas;Cuenca;Castilla-La Mancha;40.504444444444;-2.4466666666667;206;106.78;73.14;1;0;14078;False
+16234;Valsalobre;Cuenca;Castilla-La Mancha;40.6173995;-2.0930014;17;137.95;91.5;0;0;15807;False
+16236;Valverde de Júcar;Cuenca;Castilla-La Mancha;39.719166666667;-2.2197222222222;1118;148.19;155.14;0;0;13219;False
+16240;Vellisca;Cuenca;Castilla-La Mancha;40.129444444444;-2.8141666666667;128;81.94;93.84;0;0;15451;False
+16242;Villaconejos de Trabaque;Cuenca;Castilla-La Mancha;40.4;-2.3183333333333;325;117.29;89.0;0;0;12449;False
+16243;Villaescusa de Haro;Cuenca;Castilla-La Mancha;39.5975297;-2.6735414;480;126.47;154.15;4;0;12944;False
+16245;Villalba de la Sierra;Cuenca;Castilla-La Mancha;40.2354283;-2.0894792;569;138.3;115.68;0;0;16198;False
+16246;Villalba del Rey;Cuenca;Castilla-La Mancha;40.344269;-2.6397358;468;90.47;77.0;0;0;13382;False
+16247;Villalgordo del Marquesado;Cuenca;Castilla-La Mancha;39.682429;-2.5089806;59;130.41;148.97;0;0;14080;False
+16249;Villamayor de Santiago;Cuenca;Castilla-La Mancha;39.7286889;-2.9270441;2336;101.1;136.18;1;0;12489;False
+16250;Villanueva de Guadamejud;Cuenca;Castilla-La Mancha;40.2247704;-2.5049178;59;103.83;94.25;0;0;15674;False
+16253;Villar de Cañas;Cuenca;Castilla-La Mancha;39.778888888889;-2.5661111111111;389;119.97;137.24;0;0;12830;False
+16254;Villar de Domingo García;Cuenca;Castilla-La Mancha;40.238333333333;-2.2941666666667;217;121.11;103.5;0;0;16424;False
+16255;Villar de la Encina;Cuenca;Castilla-La Mancha;39.636944444444;-2.5216666666667;146;132.84;153.42;0;0;13721;False
+16259;Villar del Infantado;Cuenca;Castilla-La Mancha;40.455833333333;-2.4791666666667;34;103.71;75.0;0;0;15674;False
+16263;Villar de Olalla;Cuenca;Castilla-La Mancha;40.013611111111;-2.1972222222222;1575;135.53;128.3;0;0;15942;False
+16264;Villarejo de Fuentes;Cuenca;Castilla-La Mancha;39.7883722;-2.6953955;387;110.62;133.09;0;0;13740;False
+16265;Villarejo de la Peñuela;Cuenca;Castilla-La Mancha;40.0878672;-2.4098137;16;115.72;111.46;0;0;15674;False
+16266;Villarejo-Periesteban;Cuenca;Castilla-La Mancha;39.8712018;-2.4409916;375;123.28;131.61;0;0;14485;False
+16269;Villares del Saz;Cuenca;Castilla-La Mancha;39.8403849;-2.5032354;499;120.51;132.68;0;0;13218;False
+16270;Villarrubio;Cuenca;Castilla-La Mancha;39.945833333333;-2.8944444444444;211;86.42;112.55;0;0;13829;False
+16272;Villas de la Ventosa;Cuenca;Castilla-La Mancha;40.205;-2.4322222222222;225;110.34;99.42;0;0;13960;False
+16273;Villaverde y Pasaconsol;Cuenca;Castilla-La Mancha;39.770833333333;-2.265;318;141.89;148.25;0;0;12860;False
+16275;Vindel;Cuenca;Castilla-La Mancha;40.586772;-2.3804277;19;113.45;71.85;0;0;15674;False
+16277;Zafra de Záncara;Cuenca;Castilla-La Mancha;39.892017;-2.5579885;92;113.51;125.63;0;0;14080;False
+16280;Zarzuela;Cuenca;Castilla-La Mancha;40.254444444444;-2.1363888888889;174;134.05;111.34;0;0;14731;False
+16901;Campos del Paraíso;Cuenca;Castilla-La Mancha;40.01568655;-2.70280002392;646;95.97;108.6;1;0;15134;False
+16902;Valdetórtola;Cuenca;Castilla-La Mancha;39.921666666667;-2.1852777777778;115;140.26;137.29;0;0;18123;False
+16903;Las Valeras;Cuenca;Castilla-La Mancha;39.768611111111;-2.1580555555556;1528;149.93;152.94;1;0;12313;False
+16904;Fuentenava de Jábaga;Cuenca;Castilla-La Mancha;40.086388888889;-2.2638888888889;634;127.58;118.41;0;0;20210;False
+16905;Arcas;Cuenca;Castilla-La Mancha;39.989722222222;-2.1136111111111;2332;143.13;134.67;1;0;15624;False
+16906;Los Valdecolmenas;Cuenca;Castilla-La Mancha;40.119444444444;-2.4972222222222;69;107.56;104.74;0;0;15674;False
+16909;Sotorribas;Cuenca;Castilla-La Mancha;40.194444444444;-2.1627777777778;711;132.97;114.55;0;0;17231;False
+16910;Villar y Velasco;Cuenca;Castilla-La Mancha;40.14024215;-2.41632697601;91;113.44;106.2;1;0;15674;False
+19006;Albalate de Zorita;Guadalajara;Castilla-La Mancha;40.308888888889;-2.8419444444444;1148;73.98;73.97;1;0;14805;False
+19007;Albares;Guadalajara;Castilla-La Mancha;40.300833333333;-3.0108333333333;610;60.09;72.17;0;0;14277;False
+19008;Albendiego;Guadalajara;Castilla-La Mancha;41.227222222222;-3.0516666666667;50;105.48;31.29;1;0;16987;False
+19009;Alcocer;Guadalajara;Castilla-La Mancha;40.471111111111;-2.6097222222222;319;92.76;66.57;1;0;12904;False
+19010;Alcolea de las Peñas;Guadalajara;Castilla-La Mancha;41.210555555556;-2.7836111111111;7;117.39;38.87;0;0;16987;False
+19011;Alcolea del Pinar;Guadalajara;Castilla-La Mancha;41.036944444444;-2.4655555555556;357;125.04;53.24;0;0;14592;False
+19015;Aldeanueva de Guadalajara;Guadalajara;Castilla-La Mancha;40.683055555556;-3.0458333333333;107;62.96;29.59;0;0;18340;False
+19017;Algora;Guadalajara;Castilla-La Mancha;40.964166666667;-2.6652777777778;89;106.61;35.6;0;0;17690;False
+19018;Alhóndiga;Guadalajara;Castilla-La Mancha;40.526944444444;-2.8216666666667;185;75.59;51.86;0;0;14907;False
+19019;Alique;Guadalajara;Castilla-La Mancha;40.5875;-2.6425;15;91.69;54.87;0;0;18631;False
+19020;Almadrones;Guadalajara;Castilla-La Mancha;40.902222222222;-2.7722222222222;67;95.3;27.05;0;0;17690;False
+19021;Almoguera;Guadalajara;Castilla-La Mancha;40.298888888889;-2.9811111111111;1379;62.6;72.66;0;0;12997;False
+19022;Almonacid de Zorita;Guadalajara;Castilla-La Mancha;40.328888888889;-2.8483333333333;667;73.1;71.68;0;0;15964;False
+19023;Alocén;Guadalajara;Castilla-La Mancha;40.575833333333;-2.7488888888889;151;82.63;50.24;0;0;19140;False
+19024;Alovera;Guadalajara;Castilla-La Mancha;40.596666666667;-3.2480555555556;14526;43.38;41.23;0;0;15340;False
+19031;Angón;Guadalajara;Castilla-La Mancha;41.068055555556;-2.8530555555556;8;101.86;23.9;0;0;16987;False
+19032;Anguita;Guadalajara;Castilla-La Mancha;41.025833333333;-2.3686111111111;150;131.3;61.06;0;0;18356;False
+19033;Anquela del Ducado;Guadalajara;Castilla-La Mancha;40.971666666667;-2.1288888888889;46;146.38;80.63;0;0;16377;False
+19036;Aranzueque;Guadalajara;Castilla-La Mancha;40.493333333333;-3.0766666666667;411;53.71;50.48;0;0;12912;False
+19037;Arbancón;Guadalajara;Castilla-La Mancha;40.965833333333;-3.1136111111111;157;78.73;2.95;0;0;13874;False
+19038;Arbeteta;Guadalajara;Castilla-La Mancha;40.670555555556;-2.4016666666667;16;113.56;65.49;0;0;18631;False
+19039;Argecilla;Guadalajara;Castilla-La Mancha;40.883333333333;-2.8177777777778;74;90.96;23.84;0;0;17690;False
+19040;Armallones;Guadalajara;Castilla-La Mancha;40.737777777778;-2.3025;52;123.58;70.11;0;0;18631;False
+19041;Armuña de Tajuña;Guadalajara;Castilla-La Mancha;40.531944444444;-3.0302777777778;280;58.36;46.44;0;0;15021;False
+19042;Arroyo de las Fraguas;Guadalajara;Castilla-La Mancha;41.104166666667;-3.1302777777778;32;90.39;17.8;0;0;16987;False
+19043;Atanzón;Guadalajara;Castilla-La Mancha;40.6675;-2.9966666666667;83;65.91;32.05;1;0;17425;False
+19044;Atienza;Guadalajara;Castilla-La Mancha;41.199166666667;-2.87;406;111.75;33.48;1;1;14258;False
+19045;Auñón;Guadalajara;Castilla-La Mancha;40.516944444444;-2.7916666666667;156;77.93;53.99;1;0;17898;False
+19046;Azuqueca de Henares;Guadalajara;Castilla-La Mancha;40.564722222222;-3.2680555555556;35924;40.33;45.14;0;0;14499;False
+19047;Baides;Guadalajara;Castilla-La Mancha;41.006944444444;-2.7761111111111;46;102.05;27.06;0;0;16987;False
+19049;Bañuelos;Guadalajara;Castilla-La Mancha;41.283333333333;-2.9166666666667;10;116.88;40.06;0;0;16987;False
+19050;Barriopedro;Guadalajara;Castilla-La Mancha;40.790833333333;-2.7511111111111;26;90.52;33.28;0;0;17690;False
+19051;Berninches;Guadalajara;Castilla-La Mancha;40.572777777778;-2.7997222222222;51;78.36;48.22;0;0;18631;False
+19052;La Bodera;Guadalajara;Castilla-La Mancha;41.12123;-2.89004;19;104.05;25.53;0;0;16987;False
+19053;Brihuega;Guadalajara;Castilla-La Mancha;40.760555555556;-2.8691666666667;2826;80.15;27.77;5;1;14319;False
+19054;Budia;Guadalajara;Castilla-La Mancha;40.633055555556;-2.75;226;84.1;45.09;1;0;19426;False
+19055;Bujalaro;Guadalajara;Castilla-La Mancha;40.937777777778;-2.8816666666667;59;90.32;17.41;0;0;17690;False
+19057;Bustares;Guadalajara;Castilla-La Mancha;41.136666666667;-3.0713888888889;62;96.12;21.12;0;0;16987;False
+19058;Cabanillas del Campo;Guadalajara;Castilla-La Mancha;40.638333333333;-3.2352777777778;11572;46.61;36.5;0;0;17948;False
+19060;Campillo de Ranas;Guadalajara;Castilla-La Mancha;41.085555555556;-3.3141666666667;150;81.26;24.39;0;0;20684;False
+19061;Campisábalos;Guadalajara;Castilla-La Mancha;41.267222222222;-3.1455555555556;72;105.56;35.9;1;0;16987;False
+19064;Canredondo;Guadalajara;Castilla-La Mancha;40.8125;-2.4933333333333;81;111.22;52.24;0;0;17690;False
+19065;Cantalojas;Guadalajara;Castilla-La Mancha;41.234444444444;-3.2463888888889;121;98.71;34.57;1;0;14039;False
+19066;Cañizar;Guadalajara;Castilla-La Mancha;40.770833333333;-3.0655555555556;78;66.71;19.71;0;0;17690;False
+19067;El Cardoso de la Sierra;Guadalajara;Castilla-La Mancha;41.0925;-3.4636111111111;49;77.79;35.37;0;0;16987;False
+19070;Casa de Uceda;Guadalajara;Castilla-La Mancha;40.844166666667;-3.37;128;55.22;26.28;0;0;16802;False
+19071;El Casar;Guadalajara;Castilla-La Mancha;40.703333333333;-3.4263888888889;13962;39.53;39.28;0;0;16431;False
+19073;Casas de San Galindo;Guadalajara;Castilla-La Mancha;40.873055555556;-2.9563888888889;24;80.91;13.84;0;0;17690;False
+19074;Caspueñas;Guadalajara;Castilla-La Mancha;40.693055555556;-2.9786111111111;120;68.51;29.74;0;0;23838;False
+19075;Castejón de Henares;Guadalajara;Castilla-La Mancha;40.938611111111;-2.785;62;96.77;25.52;0;0;17690;False
+19078;Castilforte;Guadalajara;Castilla-La Mancha;40.558611111111;-2.4308333333333;57;108.77;70.26;0;0;18631;False
+19080;Cendejas de Enmedio;Guadalajara;Castilla-La Mancha;40.983333333333;-2.8713888888889;68;94.27;18.68;0;0;16987;False
+19081;Cendejas de la Torre;Guadalajara;Castilla-La Mancha;40.980277777778;-2.85;23;95.4;20.37;0;0;16987;False
+19082;Centenera;Guadalajara;Castilla-La Mancha;40.653888888889;-3.0533333333333;158;60.94;32.75;0;0;14769;False
+19086;Cifuentes;Guadalajara;Castilla-La Mancha;40.786388888889;-2.6213888888889;1731;100.17;43.17;1;0;19012;False
+19087;Cincovillas;Guadalajara;Castilla-La Mancha;41.205277777778;-2.8194444444444;20;114.98;36.5;0;0;16987;False
+19088;Ciruelas;Guadalajara;Castilla-La Mancha;40.753888888889;-3.0880555555556;136;64.07;21.5;0;0;17324;False
+19089;Ciruelos del Pinar;Guadalajara;Castilla-La Mancha;41.008611111111;-2.2225;23;141.1;73.03;0;0;16377;False
+19090;Cobeta;Guadalajara;Castilla-La Mancha;40.866666666667;-2.1411111111111;100;140.99;80.13;0;0;14441;False
+19091;Cogollor;Guadalajara;Castilla-La Mancha;40.849166666667;-2.7433333333333;19;94.21;31.0;0;0;17690;False
+19092;Cogolludo;Guadalajara;Castilla-La Mancha;40.948333333333;-3.0875;574;78.68;0.16;3;0;15379;False
+19095;Condemios de Abajo;Guadalajara;Castilla-La Mancha;41.219444444444;-3.1061111111111;14;102.42;30.31;0;0;16987;False
+19096;Condemios de Arriba;Guadalajara;Castilla-La Mancha;41.216944444444;-3.1244444444444;101;101.43;30.14;0;0;18564;False
+19097;Congostrina;Guadalajara;Castilla-La Mancha;41.038333333333;-2.9844444444444;18;91.9;13.38;0;0;16987;False
+19098;Copernal;Guadalajara;Castilla-La Mancha;40.868055555556;-3.0558333333333;44;74.18;9.22;0;0;17690;False
+19102;El Cubillo de Uceda;Guadalajara;Castilla-La Mancha;40.825;-3.4047222222222;120;51.91;29.85;1;0;15069;False
+19105;Chiloeches;Guadalajara;Castilla-La Mancha;40.574166666667;-3.1613888888889;4117;49.06;41.93;0;0;16446;False
+19106;Chillarón del Rey;Guadalajara;Castilla-La Mancha;40.598333333333;-2.69;76;88.03;51.3;0;0;18631;False
+19107;Driebes;Guadalajara;Castilla-La Mancha;40.246111111111;-3.0408333333333;331;59.29;78.06;0;0;14388;False
+19108;Durón;Guadalajara;Castilla-La Mancha;40.626388888889;-2.7247222222222;108;85.95;47.02;0;0;15985;False
+19110;Escamilla;Guadalajara;Castilla-La Mancha;40.550833333333;-2.5613888888889;65;97.73;62.57;1;0;18631;False
+19111;Escariche;Guadalajara;Castilla-La Mancha;40.409166666667;-3.055;186;54.91;59.89;0;0;14477;False
+19112;Escopete;Guadalajara;Castilla-La Mancha;40.416388888889;-3.0063888888889;80;59.02;59.43;0;0;17425;False
+19113;Espinosa de Henares;Guadalajara;Castilla-La Mancha;40.905555555556;-3.0705555555556;715;76.18;4.87;0;0;13746;False
+19114;Esplegares;Guadalajara;Castilla-La Mancha;40.858055555556;-2.3691666666667;30;122.81;61.27;0;0;17690;False
+19116;Estriégana;Guadalajara;Castilla-La Mancha;41.059166666667;-2.5225;13;122.48;49.11;0;0;16987;False
+19117;Fontanar;Guadalajara;Castilla-La Mancha;40.726944444444;-3.1769444444444;2630;56.27;25.59;0;0;14512;False
+19118;Fuembellida;Guadalajara;Castilla-La Mancha;40.756944444444;-1.9975;13;148.94;94.18;0;0;16377;False
+19119;Fuencemillán;Guadalajara;Castilla-La Mancha;40.924444444444;-3.0994444444444;81;76.03;2.69;0;0;16987;False
+19120;Fuentelahiguera de Albatages;Guadalajara;Castilla-La Mancha;40.786666666667;-3.3066666666667;121;53.04;25.59;0;0;16723;False
+19121;Fuentelencina;Guadalajara;Castilla-La Mancha;40.517222222222;-2.8805555555556;324;70.5;50.92;3;0;12148;False
+19123;Fuentelviejo;Guadalajara;Castilla-La Mancha;40.525833333333;-2.9836111111111;61;62.09;47.68;0;0;17425;False
+19124;Fuentenovilla;Guadalajara;Castilla-La Mancha;40.365604;-3.0942252;621;51.91;64.67;1;0;14185;False
+19125;Gajanejos;Guadalajara;Castilla-La Mancha;40.843333333333;-2.8911111111111;51;83.36;20.22;0;0;17690;False
+19126;Galápagos;Guadalajara;Castilla-La Mancha;40.695277777778;-3.3380555555556;2802;43.72;35.0;0;0;14776;False
+19127;Galve de Sorbe;Guadalajara;Castilla-La Mancha;41.223611111111;-3.1819444444444;97;99.86;31.72;0;0;14947;False
+19129;Gascueña de Bornova;Guadalajara;Castilla-La Mancha;41.143055555556;-3.0183333333333;22;99.24;22.56;0;0;16987;False
+19130;Guadalajara;Guadalajara;Castilla-La Mancha;40.633333333333;-3.1666666666667;92834;51.36;35.51;17;1;16145;False
+19132;Henche;Guadalajara;Castilla-La Mancha;40.715833333333;-2.7061111111111;73;90.57;41.2;0;0;17690;False
+19133;Heras de Ayuso;Guadalajara;Castilla-La Mancha;40.790833333333;-3.0988888888889;248;65.83;17.41;0;0;10264;False
+19135;Hiendelaencina;Guadalajara;Castilla-La Mancha;41.084722222222;-3.0022222222222;107;94.89;16.92;0;0;18963;False
+19136;Hijes;Guadalajara;Castilla-La Mancha;41.2525;-2.9983333333333;24;110.24;34.78;1;0;16987;False
+19138;Hita;Guadalajara;Castilla-La Mancha;40.824722222222;-3.0494444444444;336;71.44;14.01;1;1;16806;False
+19142;Hontoba;Guadalajara;Castilla-La Mancha;40.455833333333;-3.0411111111111;475;56.23;54.78;1;0;14898;False
+19143;Horche;Guadalajara;Castilla-La Mancha;40.566666666667;-3.0630555555556;3119;56.66;42.37;0;0;13949;False
+19145;Hortezuela de Océn;Guadalajara;Castilla-La Mancha;40.9521693;-2.4162426;32;123.79;56.47;0;0;17690;False
+19146;La Huerce;Guadalajara;Castilla-La Mancha;41.153611111111;-3.1688888888889;52;93.47;23.92;0;0;16987;False
+19147;Huérmeces del Cerro;Guadalajara;Castilla-La Mancha;41.053888888889;-2.7952777777778;43;104.27;27.32;0;0;16987;False
+19148;Huertahernando;Guadalajara;Castilla-La Mancha;40.824444444444;-2.2855555555556;51;127.97;68.87;0;0;17690;False
+19150;Hueva;Guadalajara;Castilla-La Mancha;40.4625;-2.9605555555556;113;63.08;54.97;0;0;15769;False
+19151;Humanes;Guadalajara;Castilla-La Mancha;40.827222222222;-3.1552777777778;1841;64.98;14.47;0;0;13256;False
+19152;Illana;Guadalajara;Castilla-La Mancha;40.185277777778;-2.9069444444444;938;72.29;86.1;1;0;12144;False
+19153;Iniéstola;Guadalajara;Castilla-La Mancha;40.995;-2.3691666666667;19;129.55;60.63;0;0;17690;False
+19154;Las Inviernas;Guadalajara;Castilla-La Mancha;40.8718143;-2.6701571;60;100.8;36.15;0;0;17690;False
+19155;Irueste;Guadalajara;Castilla-La Mancha;40.612777777778;-2.8891666666667;93;72.2;40.8;0;0;17690;False
+19156;Jadraque;Guadalajara;Castilla-La Mancha;40.926666666667;-2.9236111111111;1522;86.83;14.05;1;0;13692;False
+19157;Jirueque;Guadalajara;Castilla-La Mancha;40.965833333333;-2.9011111111111;44;91.12;15.88;0;0;16987;False
+19159;Ledanca;Guadalajara;Castilla-La Mancha;40.869722222222;-2.8425;98;88.39;22.4;0;0;15906;False
+19160;Loranca de Tajuña;Guadalajara;Castilla-La Mancha;40.446944444444;-3.1138888888889;1624;50.02;55.67;0;0;14138;False
+19161;Lupiana;Guadalajara;Castilla-La Mancha;40.611388888889;-3.0519444444444;344;59.17;37.47;1;0;15472;False
+19162;Luzaga;Guadalajara;Castilla-La Mancha;40.974444444444;-2.4441666666667;65;122.94;54.2;0;0;17690;False
+19163;Luzón;Guadalajara;Castilla-La Mancha;41.026944444444;-2.2755555555556;50;138.14;68.82;0;0;16377;False
+19165;Majaelrayo;Guadalajara;Castilla-La Mancha;41.112222222222;-3.3019444444444;60;84.39;25.63;0;0;16987;False
+19166;Málaga del Fresno;Guadalajara;Castilla-La Mancha;40.790277777778;-3.2461111111111;187;56.7;21.91;0;0;14950;False
+19167;Malaguilla;Guadalajara;Castilla-La Mancha;40.8225;-3.2555555555556;218;58.85;19.73;0;0;15072;False
+19168;Mandayona;Guadalajara;Castilla-La Mancha;40.9575;-2.7483333333333;285;100.5;28.6;0;0;16283;False
+19169;Mantiel;Guadalajara;Castilla-La Mancha;40.6191;-2.6624;28;90.83;51.17;0;0;18631;False
+19170;Maranchón;Guadalajara;Castilla-La Mancha;41.048611111111;-2.2036111111111;225;144.59;75.12;0;0;16539;False
+19171;Marchamalo;Guadalajara;Castilla-La Mancha;40.668888888889;-3.2022222222222;8714;50.79;32.39;0;0;14647;False
+19172;Masegoso de Tajuña;Guadalajara;Castilla-La Mancha;40.825072;-2.6960985;84;96.38;35.68;0;0;17690;False
+19173;Matarrubia;Guadalajara;Castilla-La Mancha;40.868333333333;-3.2908333333333;99;61.09;19.12;0;0;16987;False
+19174;Matillas;Guadalajara;Castilla-La Mancha;40.952222222222;-2.8430555555556;111;93.85;20.63;0;0;13420;False
+19175;Mazarete;Guadalajara;Castilla-La Mancha;41.0008772;-2.1590731;25;145.47;78.26;0;0;16377;False
+19176;Mazuecos;Guadalajara;Castilla-La Mancha;40.263888888889;-3.0091666666667;267;61.26;76.28;0;0;16584;False
+19177;Medranda;Guadalajara;Castilla-La Mancha;40.983888888889;-2.9361111111111;83;90.33;13.44;0;0;16987;False
+19179;Membrillera;Guadalajara;Castilla-La Mancha;40.949166666667;-2.9786111111111;95;85.08;9.24;0;0;16987;False
+19181;Miedes de Atienza;Guadalajara;Castilla-La Mancha;41.2672096;-2.9635623;60;113.2;37.09;0;0;16987;False
+19182;La Mierla;Guadalajara;Castilla-La Mancha;40.9375;-3.2363888888889;44;70.02;12.46;0;0;16987;False
+19184;Millana;Guadalajara;Castilla-La Mancha;40.508611111111;-2.5697222222222;126;96.46;65.5;1;0;9375;False
+19185;La Miñosa;Guadalajara;Castilla-La Mancha;41.180277777778;-2.9308333333333;31;106.94;29.1;0;0;16987;False
+19186;Mirabueno;Guadalajara;Castilla-La Mancha;40.943888888889;-2.725;86;101.2;30.54;0;0;17690;False
+19187;Miralrío;Guadalajara;Castilla-La Mancha;40.89;-2.9419444444444;56;83.03;13.87;0;0;17690;False
+19189;Mohernando;Guadalajara;Castilla-La Mancha;40.803888888889;-3.1738888888889;190;62.05;17.47;0;0;15135;False
+19191;Monasterio;Guadalajara;Castilla-La Mancha;40.986111111111;-3.0961111111111;13;81.41;4.37;0;0;16987;False
+19192;Mondéjar;Guadalajara;Castilla-La Mancha;40.323888888889;-3.1083333333333;2918;51.47;69.33;3;0;12310;False
+19193;Montarrón;Guadalajara;Castilla-La Mancha;40.910277777778;-3.1161111111111;31;73.92;4.71;0;0;16987;False
+19194;Moratilla de los Meleros;Guadalajara;Castilla-La Mancha;40.501388888889;-2.9433333333333;106;65.0;51.06;1;0;15306;False
+19196;Muduex;Guadalajara;Castilla-La Mancha;40.830833333333;-2.9580555555556;104;77.95;16.97;0;0;15428;False
+19197;Las Navas de Jadraque;Guadalajara;Castilla-La Mancha;41.1048043;-3.0875494;37;92.42;17.53;0;0;16987;False
+19198;Negredo;Guadalajara;Castilla-La Mancha;41.026944444444;-2.8586111111111;12;98.34;21.24;0;0;16987;False
+19199;Ocentejo;Guadalajara;Castilla-La Mancha;40.771944444444;-2.3977777777778;15;117.1;61.28;0;0;17690;False
+19200;El Olivar;Guadalajara;Castilla-La Mancha;40.606666666667;-2.7522222222222;68;83.14;47.29;0;0;18631;False
+19201;Olmeda de Cobeta;Guadalajara;Castilla-La Mancha;40.860555555556;-2.1811111111111;56;137.6;76.87;1;0;17690;False
+19202;La Olmeda de Jadraque;Guadalajara;Castilla-La Mancha;41.1275;-2.7394444444444;18;113.29;35.49;0;0;16987;False
+19203;El Ordial;Guadalajara;Castilla-La Mancha;41.129469;-3.1156011;45;93.43;20.39;0;0;16987;False
+19208;Pálmaces de Jadraque;Guadalajara;Castilla-La Mancha;41.056111111111;-2.9105555555556;54;97.55;19.23;0;0;16987;False
+19210;Paredes de Sigüenza;Guadalajara;Castilla-La Mancha;41.243333333333;-2.7336111111111;21;122.9;44.38;0;0;16987;False
+19211;Pareja;Guadalajara;Castilla-La Mancha;40.5563991;-2.6494368;493;90.48;57.07;0;0;16599;False
+19212;Pastrana;Guadalajara;Castilla-La Mancha;40.417777777778;-2.9225;971;66.12;60.51;2;1;14163;False
+19214;Peñalén;Guadalajara;Castilla-La Mancha;40.666666666667;-2.0688888888889;72;140.89;91.32;0;0;18631;False
+19215;Peñalver;Guadalajara;Castilla-La Mancha;40.582777777778;-2.8880555555556;172;71.37;43.9;1;0;17798;False
+19217;Peralveche;Guadalajara;Castilla-La Mancha;40.611666666667;-2.4491666666667;52;108.22;65.5;1;0;18631;False
+19218;Pinilla de Jadraque;Guadalajara;Castilla-La Mancha;41.021388888889;-2.9416666666667;47;92.95;14.84;2;0;16987;False
+19220;Pioz;Guadalajara;Castilla-La Mancha;40.463611111111;-3.1755555555556;5261;44.98;54.27;1;0;13256;False
+19223;Poveda de la Sierra;Guadalajara;Castilla-La Mancha;40.643888888889;-2.0272222222222;99;143.9;95.5;0;0;18631;False
+19224;Pozo de Almoguera;Guadalajara;Castilla-La Mancha;40.343611111111;-3.0280555555556;110;57.79;67.31;0;0;17156;False
+19225;Pozo de Guadalajara;Guadalajara;Castilla-La Mancha;40.495;-3.1819444444444;1739;44.97;50.89;0;0;13121;False
+19226;Prádena de Atienza;Guadalajara;Castilla-La Mancha;41.173611111111;-3.0052777777778;45;102.64;26.13;0;0;16987;False
+19228;Puebla de Beleña;Guadalajara;Castilla-La Mancha;40.889444444444;-3.2194444444444;57;66.55;12.73;0;0;16987;False
+19229;Puebla de Valles;Guadalajara;Castilla-La Mancha;40.9275;-3.3036111111111;59;66.04;18.19;0;0;16987;False
+19230;Quer;Guadalajara;Castilla-La Mancha;40.607777777778;-3.2766666666667;1080;41.86;40.93;0;0;15449;False
+19231;Rebollosa de Jadraque;Guadalajara;Castilla-La Mancha;41.0901707;-2.8416154;11;104.28;26.12;0;0;16987;False
+19232;El Recuenco;Guadalajara;Castilla-La Mancha;40.616666666667;-2.3383333333333;80;117.52;73.08;0;0;18631;False
+19233;Renera;Guadalajara;Castilla-La Mancha;40.492222222222;-3.0152777777778;100;58.83;50.97;0;0;17425;False
+19234;Retiendas;Guadalajara;Castilla-La Mancha;40.970555555556;-3.2752777777778;52;71.37;15.89;1;0;16987;False
+19235;Riba de Saelices;Guadalajara;Castilla-La Mancha;40.912222222222;-2.2955555555556;113;130.9;66.74;0;0;16136;False
+19238;Riofrío del Llano;Guadalajara;Castilla-La Mancha;41.138888888889;-2.8205555555556;49;109.42;30.98;0;0;16987;False
+19239;Robledillo de Mohernando;Guadalajara;Castilla-La Mancha;40.854722222222;-3.2338888888889;200;62.77;15.96;0;0;11789;False
+19240;Robledo de Corpes;Guadalajara;Castilla-La Mancha;41.118055555556;-2.9491666666667;39;100.57;22.31;0;0;16987;False
+19241;Romanillos de Atienza;Guadalajara;Castilla-La Mancha;41.275833333333;-2.8944444444444;37;117.27;40.0;0;0;16987;False
+19242;Romanones;Guadalajara;Castilla-La Mancha;40.570555555556;-2.9927777777778;127;62.48;42.65;0;0;13514;False
+19244;Sacecorbo;Guadalajara;Castilla-La Mancha;40.8326286;-2.4171017;90;118.0;57.87;0;0;17690;False
+19245;Sacedón;Guadalajara;Castilla-La Mancha;40.482222222222;-2.7316666666667;1623;82.55;59.82;1;0;13817;False
+19246;Saelices de la Sal;Guadalajara;Castilla-La Mancha;40.908055555556;-2.3211111111111;41;128.76;64.62;1;0;17690;False
+19247;Salmerón;Guadalajara;Castilla-La Mancha;40.545555555556;-2.4930555555556;147;103.37;67.17;0;0;14654;False
+19248;San Andrés del Congosto;Guadalajara;Castilla-La Mancha;40.999527777778;-3.0268888888889;63;86.31;7.79;0;0;16987;False
+19249;San Andrés del Rey;Guadalajara;Castilla-La Mancha;40.64;-2.8188888888889;35;78.77;41.02;0;0;17690;False
+19250;Santiuste;Guadalajara;Castilla-La Mancha;41.085277777778;-2.8077777777778;15;105.91;28.12;0;0;16987;False
+19251;Saúca;Guadalajara;Castilla-La Mancha;41.0325;-2.5280555555556;47;120.4;47.99;2;0;16987;False
+19252;Sayatón;Guadalajara;Castilla-La Mancha;40.377222222222;-2.8519444444444;64;72.25;66.45;1;0;17425;False
+19254;Selas;Guadalajara;Castilla-La Mancha;40.9508794;-2.1012866;33;147.57;82.92;0;0;16377;False
+19256;Sienes;Guadalajara;Castilla-La Mancha;41.201388888889;-2.6522222222222;38;124.25;46.23;0;0;16987;False
+19257;Sigüenza;Guadalajara;Castilla-La Mancha;41.069166666667;-2.6391666666667;4911;115.33;40.08;8;2;14621;False
+19258;Solanillos del Extremo;Guadalajara;Castilla-La Mancha;40.7509826;-2.6980205;72;92.68;39.44;0;0;17690;False
+19259;Somolinos;Guadalajara;Castilla-La Mancha;41.2451295;-3.0577003;26;106.93;33.23;0;0;16987;False
+19260;El Sotillo;Guadalajara;Castilla-La Mancha;40.881944444444;-2.6327777777778;28;104.08;38.98;0;0;17690;False
+19261;Sotodosos;Guadalajara;Castilla-La Mancha;40.9227265;-2.3928201;30;124.03;58.51;0;0;17690;False
+19262;Tamajón;Guadalajara;Castilla-La Mancha;41.001111111111;-3.2488888888889;153;75.42;14.73;0;0;17507;False
+19263;Taragudo;Guadalajara;Castilla-La Mancha;40.822777777778;-3.0808333333333;45;69.27;13.85;0;0;17690;False
+19264;Taravilla;Guadalajara;Castilla-La Mancha;40.6973198;-1.9689273;38;149.82;98.23;0;0;16377;False
+19266;Tendilla;Guadalajara;Castilla-La Mancha;40.544444444444;-2.9591666666667;353;64.53;46.09;0;0;15066;False
+19269;La Toba;Guadalajara;Castilla-La Mancha;41.004166666667;-2.9819444444444;70;89.24;10.97;0;0;16987;False
+19270;Tordelrábano;Guadalajara;Castilla-La Mancha;41.2185953;-2.7580363;8;119.48;40.97;0;0;16987;False
+19274;Torija;Guadalajara;Castilla-La Mancha;40.743333333333;-3.0313888888889;1877;67.37;23.17;2;0;12780;False
+19278;Torrecuadradilla;Guadalajara;Castilla-La Mancha;40.853611111111;-2.5319444444444;26;110.14;47.93;0;0;17690;False
+19279;Torre del Burgo;Guadalajara;Castilla-La Mancha;40.794166666667;-3.08;494;67.31;17.03;0;0;7802;False
+19280;Torrejón del Rey;Guadalajara;Castilla-La Mancha;40.645833333333;-3.3355555555556;6435;40.19;39.43;1;0;14188;False
+19281;Torremocha de Jadraque;Guadalajara;Castilla-La Mancha;41.020277777778;-2.8980555555556;23;95.44;17.94;0;0;16987;False
+19282;Torremocha del Campo;Guadalajara;Castilla-La Mancha;40.979166666667;-2.6175;193;110.86;39.72;0;0;17718;False
+19283;Torremocha del Pinar;Guadalajara;Castilla-La Mancha;40.890833333333;-2.0436111111111;32;149.61;88.03;0;0;16377;False
+19286;Tórtola de Henares;Guadalajara;Castilla-La Mancha;40.706388888889;-3.1241666666667;1439;58.58;26.94;0;0;14575;False
+19288;Tortuero;Guadalajara;Castilla-La Mancha;40.9375;-3.3522222222222;19;65.03;22.17;0;0;16987;False
+19290;Trijueque;Guadalajara;Castilla-La Mancha;40.777777777778;-2.9944444444444;1737;72.07;20.44;0;0;13148;False
+19291;Trillo;Guadalajara;Castilla-La Mancha;40.702777777778;-2.5913888888889;1406;99.18;49.89;1;0;22732;False
+19293;Uceda;Guadalajara;Castilla-La Mancha;40.842222222222;-3.4625;3400;51.48;33.53;1;0;16194;False
+19294;Ujados;Guadalajara;Castilla-La Mancha;41.2350711;-3.0057336;20;108.27;32.75;0;0;16987;False
+19296;Utande;Guadalajara;Castilla-La Mancha;40.85;-2.9266666666667;31;81.34;17.38;0;0;17690;False
+19297;Valdarachas;Guadalajara;Castilla-La Mancha;40.517777777778;-3.1252777777778;67;50.18;47.85;0;0;17425;False
+19298;Valdearenas;Guadalajara;Castilla-La Mancha;40.811111111111;-2.9908333333333;88;74.43;17.22;0;0;17690;False
+19299;Valdeavellano;Guadalajara;Castilla-La Mancha;40.666111111111;-2.9680555555556;101;68.04;32.86;0;0;19150;False
+19300;Valdeaveruelo;Guadalajara;Castilla-La Mancha;40.638055555556;-3.3155555555556;1317;40.99;39.33;0;0;17683;False
+19301;Valdeconcha;Guadalajara;Castilla-La Mancha;40.456111111111;-2.8766666666667;42;70.11;57.45;0;0;17425;False
+19302;Valdegrudas;Guadalajara;Castilla-La Mancha;40.714722222222;-3.0133333333333;49;67.05;26.61;0;0;17425;False
+19303;Valdelcubo;Guadalajara;Castilla-La Mancha;41.227222222222;-2.6741666666667;42;124.98;46.65;0;0;16987;False
+19304;Valdenuño Fernández;Guadalajara;Castilla-La Mancha;40.762777777778;-3.3786111111111;359;47.24;31.87;0;0;15198;False
+19305;Valdepeñas de la Sierra;Guadalajara;Castilla-La Mancha;40.908055555556;-3.3875;151;60.77;25.49;0;0;16463;False
+19306;Valderrebollo;Guadalajara;Castilla-La Mancha;40.8104174;-2.7293521;25;93.14;33.82;0;0;17690;False
+19307;Valdesotos;Guadalajara;Castilla-La Mancha;40.957222222222;-3.3283333333333;35;67.9;20.16;0;0;16987;False
+19308;Valfermoso de Tajuña;Guadalajara;Castilla-La Mancha;40.621111111111;-2.9536111111111;77;67.33;38.0;0;0;17425;False
+19310;Valtablado del Río;Guadalajara;Castilla-La Mancha;40.715555555556;-2.4011111111111;7;114.91;63.32;0;0;18631;False
+19311;Valverde de los Arroyos;Guadalajara;Castilla-La Mancha;41.129166666667;-3.2333333333333;85;88.54;23.6;0;0;16987;False
+19314;Viana de Jadraque;Guadalajara;Castilla-La Mancha;41.026666666667;-2.7680555555556;41;103.98;28.32;0;0;16987;False
+19317;Villanueva de Alcorón;Guadalajara;Castilla-La Mancha;40.68;-2.2519444444444;140;126.08;76.42;0;0;17364;False
+19318;Villanueva de Argecilla;Guadalajara;Castilla-La Mancha;40.903055555556;-2.9127777777778;30;85.85;15.57;0;0;17690;False
+19319;Villanueva de la Torre;Guadalajara;Castilla-La Mancha;40.584166666667;-3.3025;6666;38.67;44.2;0;0;15963;False
+19321;Villares de Jadraque;Guadalajara;Castilla-La Mancha;41.102777777778;-3.0244444444444;39;95.33;18.12;0;0;16987;False
+19322;Villaseca de Henares;Guadalajara;Castilla-La Mancha;40.9605365;-2.7979676;22;97.38;24.45;0;0;17690;False
+19323;Villaseca de Uceda;Guadalajara;Castilla-La Mancha;40.821944444444;-3.3502777777778;59;54.01;26.04;0;0;17425;False
+19325;Viñuelas;Guadalajara;Castilla-La Mancha;40.7948842;-3.3439619;181;51.84;27.35;0;0;18423;False
+19326;Yebes;Guadalajara;Castilla-La Mancha;40.534722222222;-3.1097222222222;5637;51.9;45.9;1;0;14601;False
+19327;Yebra;Guadalajara;Castilla-La Mancha;40.356666666667;-2.9666666666667;489;62.76;66.47;0;0;14660;False
+19329;Yélamos de Abajo;Guadalajara;Castilla-La Mancha;40.631944444444;-2.8544444444444;57;75.64;40.22;0;0;17690;False
+19330;Yélamos de Arriba;Guadalajara;Castilla-La Mancha;40.641111111111;-2.8416666666667;97;76.99;39.88;0;0;17690;False
+19331;Yunquera de Henares;Guadalajara;Castilla-La Mancha;40.754166666667;-3.1666666666667;4706;58.83;22.45;0;0;13071;False
+19333;Zaorejas;Guadalajara;Castilla-La Mancha;40.761111111111;-2.2022222222222;117;132.42;77.37;0;0;19971;False
+19334;Zarzuela de Jadraque;Guadalajara;Castilla-La Mancha;41.069444444444;-3.0425;49;91.46;14.13;0;0;16987;False
+19335;Zorita de los Canes;Guadalajara;Castilla-La Mancha;40.332777777778;-2.8875;72;69.75;70.4;1;0;17425;False
+19901;Semillas;Guadalajara;Castilla-La Mancha;41.059722222222;-3.1183333333333;25;86.83;12.76;0;0;16987;False
+19005;Alarilla;Guadalajara;Castilla-La Mancha;40.848888888889;-3.1055555555556;144;69.67;11.02;0;0;12010;False
+19004;Alaminos;Guadalajara;Castilla-La Mancha;40.863888888889;-2.7247222222222;54;96.39;31.95;0;0;17690;False
+19002;Ablanque;Guadalajara;Castilla-La Mancha;40.898055555556;-2.2291666666667;70;135.38;72.41;0;0;17690;False
+19001;Abánades;Guadalajara;Castilla-La Mancha;40.893888888889;-2.4838888888889;64;115.75;51.15;0;0;17690;False
+28034;Canencia;Madrid;Comunidad de Madrid;40.909444444444;-3.7375;475;54.84;54.68;0;0;16120;False
+28001;La Acebeda;Madrid;Comunidad de Madrid;41.083055555556;-3.6166666666667;70;74.43;46.81;0;0;17216;False
+28002;Ajalvir;Madrid;Comunidad de Madrid;40.534166666667;-3.4808333333333;4868;22.91;56.58;1;0;16905;False
+28003;Alameda del Valle;Madrid;Comunidad de Madrid;40.921944444444;-3.8458333333333;267;57.43;63.67;0;0;20323;False
+28004;El Álamo;Madrid;Comunidad de Madrid;40.231666666667;-3.9886111111111;10594;31.76;110.03;0;0;13310;False
+28005;Alcalá de Henares;Madrid;Comunidad de Madrid;40.481815;-3.364305;203208;29.6;56.73;11;1;16532;False
+28006;Alcobendas;Madrid;Comunidad de Madrid;40.533333333333;-3.6333333333333;123342;14.24;64.99;1;0;23325;False
+28007;Alcorcón;Madrid;Comunidad de Madrid;40.3493217;-3.8284487;175719;12.98;91.19;1;0;16534;False
+28008;Aldea del Fresno;Madrid;Comunidad de Madrid;40.323888888889;-4.2030555555556;3503;43.57;116.82;0;0;13207;False
+28009;Algete;Madrid;Comunidad de Madrid;40.597777777778;-3.5002777777778;21144;26.45;52.07;1;0;19522;False
+28010;Alpedrete;Madrid;Comunidad de Madrid;40.658333333333;-4.0322222222222;15686;38.63;85.67;0;0;18944;False
+28011;Ambite;Madrid;Comunidad de Madrid;40.326388888889;-3.1830555555556;732;45.22;69.49;0;0;13384;False
+28012;Anchuelo;Madrid;Comunidad de Madrid;40.465833333333;-3.2691666666667;1414;37.16;55.65;0;0;14104;False
+28013;Aranjuez;Madrid;Comunidad de Madrid;40.033333333333;-3.6027777777778;63040;43.5;110.53;0;1;15001;False
+28014;Arganda del Rey;Madrid;Comunidad de Madrid;40.299444444444;-3.4408333333333;60419;25.81;77.92;1;0;14881;False
+28015;Arroyomolinos;Madrid;Comunidad de Madrid;40.269166666667;-3.92;38075;24.63;103.0;1;0;18528;False
+28016;El Atazar;Madrid;Comunidad de Madrid;40.934444444444;-3.4719444444444;110;60.77;32.23;0;0;16964;False
+28017;Batres;Madrid;Comunidad de Madrid;40.209444444444;-3.9225;1976;29.61;108.12;1;1;17407;False
+28018;Becerril de la Sierra;Madrid;Comunidad de Madrid;40.7075;-3.9927777777778;6737;40.51;80.61;0;0;18500;False
+28019;Belmonte de Tajo;Madrid;Comunidad de Madrid;40.1325;-3.3397222222222;1955;44.19;93.04;0;0;13821;False
+28020;Berzosa del Lozoya;Madrid;Comunidad de Madrid;40.975277777778;-3.5244444444444;242;63.9;36.73;0;0;19436;False
+28021;El Berrueco;Madrid;Comunidad de Madrid;40.888055555556;-3.5605555555556;795;53.76;40.2;1;0;16318;False
+28022;Boadilla del Monte;Madrid;Comunidad de Madrid;40.406944444444;-3.875;66349;14.56;89.48;0;1;28382;False
+28023;El Boalo;Madrid;Comunidad de Madrid;40.718888888889;-3.9205555555556;8770;38.26;74.46;1;0;18976;False
+28024;Braojos de la Sierra;Madrid;Comunidad de Madrid;41.04;-3.6430555555556;233;69.47;47.66;2;0;17968;False
+28025;Brea de Tajo;Madrid;Comunidad de Madrid;40.229166666667;-3.1111111111111;577;54.39;79.86;1;0;13426;False
+28026;Brunete;Madrid;Comunidad de Madrid;40.4;-3.9936111111111;11287;24.64;97.61;1;0;16615;False
+28027;Buitrago del Lozoya;Madrid;Comunidad de Madrid;40.991944444444;-3.6388888888889;2034;64.17;46.47;3;1;15037;False
+28028;Bustarviejo;Madrid;Comunidad de Madrid;40.858888888889;-3.71;2870;49.15;53.14;1;0;17109;False
+28029;Cabanillas de la Sierra;Madrid;Comunidad de Madrid;40.821388888889;-3.6258333333333;961;45.45;47.28;0;0;19273;False
+28030;La Cabrera;Madrid;Comunidad de Madrid;40.863888888889;-3.6133333333333;2889;50.28;45.06;1;0;16226;False
+28031;Cadalso de los Vidrios;Madrid;Comunidad de Madrid;40.300277777778;-4.4433333333333;3372;64.01;135.08;5;0;13130;False
+28032;Camarma de Esteruelas;Madrid;Comunidad de Madrid;40.548888888889;-3.3786111111111;8331;31.15;50.58;1;0;16360;False
+28033;Campo Real;Madrid;Comunidad de Madrid;40.3381881;-3.3813911;6974;28.65;72.08;1;0;15067;False
+28035;Carabaña;Madrid;Comunidad de Madrid;40.256944444444;-3.2344444444444;2451;43.55;77.73;1;0;13096;False
+28036;Casarrubuelos;Madrid;Comunidad de Madrid;40.171111111111;-3.8330555555556;4323;29.46;106.78;0;0;14820;False
+28037;Cenicientos;Madrid;Comunidad de Madrid;40.265555555556;-4.4683333333333;2152;66.97;138.96;1;0;12240;False
+28038;Cercedilla;Madrid;Comunidad de Madrid;40.7375;-4.0630555555556;7772;46.83;85.22;1;1;16710;False
+28039;Cervera de Buitrago;Madrid;Comunidad de Madrid;40.920555555556;-3.5305555555556;165;57.87;37.24;0;0;19952;False
+28040;Ciempozuelos;Madrid;Comunidad de Madrid;40.159166666667;-3.6180555555556;26350;29.56;98.38;1;0;13632;False
+28041;Cobeña;Madrid;Comunidad de Madrid;40.566944444444;-3.5069444444444;7670;23.55;55.04;1;0;20916;False
+28042;Colmenar del Arroyo;Madrid;Comunidad de Madrid;40.420555555556;-4.1983333333333;2044;41.89;110.39;1;0;16485;False
+28043;Colmenar de Oreja;Madrid;Comunidad de Madrid;40.109166666667;-3.3869444444444;9127;43.5;96.54;1;1;13117;False
+28044;Colmenarejo;Madrid;Comunidad de Madrid;40.559722222222;-4.0116666666667;9640;30.52;88.89;1;0;17355;False
+28045;Colmenar Viejo;Madrid;Comunidad de Madrid;40.6587901;-3.7663207;58730;27.42;65.44;1;0;18946;False
+28046;Collado Mediano;Madrid;Comunidad de Madrid;40.693888888889;-4.0233333333333;7722;40.97;83.55;1;0;19161;False
+28047;Collado Villalba;Madrid;Comunidad de Madrid;40.645277777778;-3.9913888888889;67274;35.17;83.08;0;0;15505;False
+28048;Corpa;Madrid;Comunidad de Madrid;40.425555555556;-3.2597222222222;832;37.58;59.77;0;0;14147;False
+28049;Coslada;Madrid;Comunidad de Madrid;40.426111111111;-3.565;80512;11.77;70.5;0;0;16230;False
+28050;Cubas de la Sagra;Madrid;Comunidad de Madrid;40.192222222222;-3.8391666666667;7238;27.5;105.2;1;0;16127;False
+28051;Chapinería;Madrid;Comunidad de Madrid;40.381666666667;-4.2097222222222;2705;43.05;113.56;0;0;15102;False
+28052;Chinchón;Madrid;Comunidad de Madrid;40.139444444444;-3.4263888888889;5800;38.79;94.24;2;1;14303;False
+28053;Daganzo de Arriba;Madrid;Comunidad de Madrid;40.543333333333;-3.4572222222222;10764;25.13;54.6;0;0;18672;False
+28054;El Escorial;Madrid;Comunidad de Madrid;40.581608;-4.125124;17171;40.08;96.3;1;1;18634;False
+28055;Estremera;Madrid;Comunidad de Madrid;40.187777777778;-3.11;1473;56.41;84.46;3;0;12835;False
+28056;Fresnedillas de la Oliva;Madrid;Comunidad de Madrid;40.488055555556;-4.1697222222222;1883;40.23;104.44;0;0;13358;False
+28057;Fresno de Torote;Madrid;Comunidad de Madrid;40.592222222222;-3.4127777777778;2561;31.37;47.99;0;0;15805;False
+28058;Fuenlabrada;Madrid;Comunidad de Madrid;40.283333333333;-3.8;190076;16.95;95.16;1;0;14321;False
+28059;Fuente el Saz de Jarama;Madrid;Comunidad de Madrid;40.6325;-3.5111111111111;7413;28.97;49.9;2;0;15340;False
+28060;Fuentidueña de Tajo;Madrid;Comunidad de Madrid;40.118055555556;-3.1602777777778;2372;56.82;92.4;2;0;13402;False
+28061;Galapagar;Madrid;Comunidad de Madrid;40.576388888889;-4.0019444444444;36758;30.84;87.28;2;0;18101;False
+28062;Garganta de los Montes;Madrid;Comunidad de Madrid;40.921666666667;-3.6866666666667;441;56.15;50.32;0;0;19078;False
+28063;Gargantilla del Lozoya y Pinilla de Buitrago;Madrid;Comunidad de Madrid;40.965555555556;-3.7169444444444;396;61.02;52.8;0;0;17692;False
+28064;Gascones;Madrid;Comunidad de Madrid;41.0175;-3.6422222222222;252;66.98;47.13;0;0;16457;False
+28065;Getafe;Madrid;Comunidad de Madrid;40.3;-3.7166666666667;193238;13.05;89.38;3;0;16767;False
+28066;Griñón;Madrid;Comunidad de Madrid;40.214444444444;-3.8583333333333;10799;26.06;104.23;2;0;18233;False
+28067;Guadalix de la Sierra;Madrid;Comunidad de Madrid;40.785;-3.695;6993;40.94;54.09;1;0;16340;False
+28068;Guadarrama;Madrid;Comunidad de Madrid;40.672777777778;-4.0888888888889;17547;43.24;89.54;0;0;17845;False
+28069;La Hiruela;Madrid;Comunidad de Madrid;41.078611111111;-3.4544444444444;88;76.51;34.0;0;0;17216;False
+28070;Horcajo de la Sierra-Aoslos;Madrid;Comunidad de Madrid;41.068055555556;-3.5858333333333;219;73.08;43.83;0;0;18247;False
+28071;Horcajuelo de la Sierra;Madrid;Comunidad de Madrid;41.06;-3.5452777777778;104;72.74;40.32;0;0;15088;False
+28072;Hoyo de Manzanares;Madrid;Comunidad de Madrid;40.6216115;-3.9091317;9310;28.64;77.99;2;0;20901;False
+28073;Humanes de Madrid;Madrid;Comunidad de Madrid;40.253888888889;-3.8277777777778;20500;20.96;99.18;0;0;13369;False
+28074;Leganés;Madrid;Comunidad de Madrid;40.32825;-3.7654027777778;195734;11.17;89.43;1;0;15370;False
+28075;Loeches;Madrid;Comunidad de Madrid;40.384722222222;-3.4116666666667;9261;24.97;68.22;1;0;15835;False
+28076;Lozoya;Madrid;Comunidad de Madrid;40.955833333333;-3.7966666666667;598;60.44;59.47;2;0;17319;False
+28078;Madarcos;Madrid;Comunidad de Madrid;41.047222222222;-3.5819444444444;69;70.83;42.87;0;0;17216;False
+28079;Madrid;Madrid;Comunidad de Madrid;40.416944444444;-3.7033333333333;3506730;0.01;78.51;162;10;20861;False
+28080;Majadahonda;Madrid;Comunidad de Madrid;40.472777777778;-3.8722222222222;73625;15.57;84.53;0;0;25878;False
+28082;Manzanares el Real;Madrid;Comunidad de Madrid;40.727222222222;-3.8611111111111;9648;36.99;69.44;3;1;18621;False
+28083;Meco;Madrid;Comunidad de Madrid;40.553888888889;-3.3261111111111;15922;35.36;48.09;1;0;17024;False
+28084;Mejorada del Campo;Madrid;Comunidad de Madrid;40.396666666667;-3.4841666666667;25049;18.71;69.72;2;0;13920;False
+28085;Miraflores de la Sierra;Madrid;Comunidad de Madrid;40.811388888889;-3.7686111111111;7350;44.21;59.13;1;0;16893;False
+28086;El Molar;Madrid;Comunidad de Madrid;40.735;-3.5813888888889;9999;36.84;47.7;1;0;14026;False
+28087;Los Molinos;Madrid;Comunidad de Madrid;40.711111111111;-4.0744444444444;4781;45.3;87.0;0;0;18027;False
+28088;Montejo de la Sierra;Madrid;Comunidad de Madrid;41.059166666667;-3.53;404;72.9;39.08;1;0;16113;False
+28089;Moraleja de Enmedio;Madrid;Comunidad de Madrid;40.260555555556;-3.8522222222222;5580;21.47;99.93;0;0;15989;False
+28090;Moralzarzal;Madrid;Comunidad de Madrid;40.675;-3.9694444444444;14772;36.45;80.07;0;0;19403;False
+28091;Morata de Tajuña;Madrid;Comunidad de Madrid;40.229444444444;-3.4363888888889;8397;30.78;85.04;0;0;13543;False
+28092;Móstoles;Madrid;Comunidad de Madrid;40.333333333333;-3.8666666666667;214817;16.66;94.71;2;0;14858;False
+28093;Navacerrada;Madrid;Comunidad de Madrid;40.73;-4.0152777777778;3311;43.65;81.61;0;0;19537;False
+28094;Navalafuente;Madrid;Comunidad de Madrid;40.823055555556;-3.6730555555556;1693;45.24;51.04;0;0;15913;False
+28095;Navalagamella;Madrid;Comunidad de Madrid;40.468333333333;-4.1238888888889;3169;36.03;102.23;1;0;13134;False
+28096;Navalcarnero;Madrid;Comunidad de Madrid;40.284722222222;-4.0136111111111;33331;30.11;107.34;1;2;15175;False
+28097;Navarredonda y San Mamés;Madrid;Comunidad de Madrid;40.992747;-3.708756;163;64.03;52.31;0;0;19055;False
+28099;Navas del Rey;Madrid;Comunidad de Madrid;40.386111111111;-4.2513888888889;3420;46.52;116.23;1;0;13589;False
+28100;Nuevo Baztán;Madrid;Comunidad de Madrid;40.364722222222;-3.2433333333333;7429;39.4;66.07;1;1;16367;False
+28101;Olmeda de las Fuentes;Madrid;Comunidad de Madrid;40.368888888889;-3.2205555555556;429;41.25;65.26;0;0;19611;False
+28102;Orusco de Tajuña;Madrid;Comunidad de Madrid;40.284722222222;-3.2108333333333;1531;44.26;74.38;0;0;12613;False
+28104;Paracuellos de Jarama;Madrid;Comunidad de Madrid;40.504722222222;-3.53;27650;17.63;61.68;2;0;21457;False
+28106;Parla;Madrid;Comunidad de Madrid;40.237222222222;-3.7741666666667;137471;20.86;97.89;0;0;12175;False
+28107;Patones;Madrid;Comunidad de Madrid;40.854722222222;-3.4852777777778;617;52.05;34.89;1;1;17232;False
+28108;Pedrezuela;Madrid;Comunidad de Madrid;40.743888888889;-3.6008333333333;6606;37.38;48.66;0;0;17082;False
+28109;Pelayos de la Presa;Madrid;Comunidad de Madrid;40.360555555556;-4.3302777777778;3195;53.45;123.4;1;0;12970;False
+28110;Perales de Tajuña;Madrid;Comunidad de Madrid;40.233611111111;-3.3522222222222;3260;36.09;82.41;2;0;13404;False
+28111;Pezuela de las Torres;Madrid;Comunidad de Madrid;40.419444444444;-3.1786111111111;1008;44.44;59.17;1;0;15070;False
+28112;Pinilla del Valle;Madrid;Comunidad de Madrid;40.928055555556;-3.8244444444444;200;57.75;61.85;1;0;19947;False
+28113;Pinto;Madrid;Comunidad de Madrid;40.241111111111;-3.6994444444444;56651;19.55;93.94;2;0;16162;False
+28114;Piñuécar-Gandullas;Madrid;Comunidad de Madrid;41.033055555556;-3.5977777777778;183;69.09;43.79;0;0;15941;False
+28115;Pozuelo de Alarcón;Madrid;Comunidad de Madrid;40.440833333333;-3.8147222222222;89770;9.78;83.17;2;0;32612;False
+28116;Pozuelo del Rey;Madrid;Comunidad de Madrid;40.365277777778;-3.3208333333333;1302;32.91;67.61;1;0;14149;False
+28117;Prádena del Rincón;Madrid;Comunidad de Madrid;41.043888888889;-3.54;146;71.07;39.38;1;0;18324;False
+28118;Puebla de la Sierra;Madrid;Comunidad de Madrid;41.0125;-3.4447222222222;98;69.73;30.76;0;0;17216;False
+28119;Quijorna;Madrid;Comunidad de Madrid;40.426388888889;-4.0561111111111;4044;29.87;100.04;1;0;14072;False
+28120;Rascafría;Madrid;Comunidad de Madrid;40.904722222222;-3.8794444444444;1704;56.24;66.61;2;0;16979;False
+28121;Redueña;Madrid;Comunidad de Madrid;40.816388888889;-3.6036111111111;288;45.21;45.67;0;0;18000;False
+28122;Ribatejada;Madrid;Comunidad de Madrid;40.670555555556;-3.3888888888889;905;38.76;39.81;1;0;16299;False
+28123;Rivas-Vaciamadrid;Madrid;Comunidad de Madrid;40.339444444444;-3.5180555555556;103148;17.91;76.68;2;0;19570;False
+28124;Robledillo de la Jara;Madrid;Comunidad de Madrid;40.9525;-3.5255555555556;118;61.42;36.7;0;0;15976;False
+28125;Robledo de Chavela;Madrid;Comunidad de Madrid;40.498333333333;-4.2388888888889;4818;46.19;109.03;2;0;15933;False
+28126;Robregordo;Madrid;Comunidad de Madrid;41.104444444444;-3.595;79;77.0;45.94;0;0;17216;False
+28127;Las Rozas de Madrid;Madrid;Comunidad de Madrid;40.491666666667;-3.8733333333333;99037;16.6;83.3;0;0;26014;False
+28128;Rozas de Puerto Real;Madrid;Comunidad de Madrid;40.309166666667;-4.4913888888889;579;67.82;138.01;0;0;14918;False
+28129;San Agustín del Guadalix;Madrid;Comunidad de Madrid;40.678055555556;-3.615;13825;29.99;53.46;0;0;20802;False
+28130;San Fernando de Henares;Madrid;Comunidad de Madrid;40.425555555556;-3.5352777777778;39059;14.27;69.16;1;1;15857;False
+28131;San Lorenzo de El Escorial;Madrid;Comunidad de Madrid;40.593611111111;-4.1427777777778;18872;42.02;97.09;2;0;18289;False
+28132;San Martín de la Vega;Madrid;Comunidad de Madrid;40.209444444444;-3.5722222222222;21010;25.61;91.64;1;0;13473;False
+28133;San Martín de Valdeiglesias;Madrid;Comunidad de Madrid;40.3625;-4.4080555555556;9324;59.98;128.9;2;0;13435;False
+28134;San Sebastián de los Reyes;Madrid;Comunidad de Madrid;40.546944444444;-3.6258333333333;96992;15.88;63.47;0;0;19901;False
+28135;Santa María de la Alameda;Madrid;Comunidad de Madrid;40.598333333333;-4.2588888888889;1584;51.11;105.91;0;0;14205;False
+28136;Santorcaz;Madrid;Comunidad de Madrid;40.474722222222;-3.23;1011;40.58;53.87;3;0;15031;False
+28137;Los Santos de la Humosa;Madrid;Comunidad de Madrid;40.501666666667;-3.2561111111111;2867;39.01;51.51;1;0;14673;False
+28138;La Serna del Monte;Madrid;Comunidad de Madrid;41.031388888889;-3.6247222222222;110;68.65;45.96;0;0;15084;False
+28140;Serranillos del Valle;Madrid;Comunidad de Madrid;40.205277777778;-3.8861111111111;4670;28.17;106.5;0;0;16595;False
+28141;Sevilla la Nueva;Madrid;Comunidad de Madrid;40.3475;-4.0286111111111;9802;28.6;103.61;0;0;16534;False
+28143;Somosierra;Madrid;Comunidad de Madrid;41.1325;-3.5816666666667;93;80.23;46.2;1;0;17216;False
+28144;Soto del Real;Madrid;Comunidad de Madrid;40.754166666667;-3.7833333333333;9400;38.1;62.25;1;0;20564;False
+28145;Talamanca de Jarama;Madrid;Comunidad de Madrid;40.744444444444;-3.5080555555556;4607;39.99;41.87;4;0;15439;False
+28146;Tielmes;Madrid;Comunidad de Madrid;40.244722222222;-3.3141666666667;2964;38.15;80.4;0;0;13136;False
+28147;Titulcia;Madrid;Comunidad de Madrid;40.136666666667;-3.57;1389;33.15;98.88;0;0;14207;False
+28148;Torrejón de Ardoz;Madrid;Comunidad de Madrid;40.45;-3.4830555555556;143526;19.02;64.52;0;0;15331;False
+28149;Torrejón de la Calzada;Madrid;Comunidad de Madrid;40.201388888889;-3.8011111111111;10653;25.35;102.46;0;0;15850;False
+28150;Torrejón de Velasco;Madrid;Comunidad de Madrid;40.1875;-3.7788888888889;4900;26.3;102.64;2;0;15165;False
+28151;Torrelaguna;Madrid;Comunidad de Madrid;40.826111111111;-3.5388888888889;5081;47.58;40.18;3;1;15078;False
+28152;Torrelodones;Madrid;Comunidad de Madrid;40.576388888889;-3.93;25433;26.1;81.99;3;0;26573;False
+28153;Torremocha de Jarama;Madrid;Comunidad de Madrid;40.8344207;-3.4968733;1157;49.59;36.54;1;0;18295;False
+28154;Torres de la Alameda;Madrid;Comunidad de Madrid;40.404722222222;-3.36;7824;29.11;64.52;1;0;14934;False
+28155;Valdaracete;Madrid;Comunidad de Madrid;40.211111111111;-3.1944444444444;658;48.85;82.34;0;0;13854;False
+28156;Valdeavero;Madrid;Comunidad de Madrid;40.6316552;-3.3331238;1896;39.37;40.68;0;0;14769;False
+28157;Valdelaguna;Madrid;Comunidad de Madrid;40.161666666667;-3.3680555555556;1122;40.19;90.48;0;0;13984;False
+28158;Valdemanco;Madrid;Comunidad de Madrid;40.8725;-3.6630555555556;1097;50.78;48.98;0;0;15939;False
+28159;Valdemaqueda;Madrid;Comunidad de Madrid;40.511388888889;-4.2958333333333;870;51.2;112.68;0;0;12975;False
+28160;Valdemorillo;Madrid;Comunidad de Madrid;40.502222222222;-4.0658333333333;14420;32.09;96.07;1;0;18270;False
+28161;Valdemoro;Madrid;Comunidad de Madrid;40.190833333333;-3.6741666666667;85972;25.26;97.57;2;1;16148;False
+28162;Valdeolmos-Alalpardo;Madrid;Comunidad de Madrid;40.63730415;-3.45856897424;4626;32.08;46.45;0;0;18717;False
+28163;Valdepiélagos;Madrid;Comunidad de Madrid;40.7606391;-3.4644218;612;43.23;37.81;0;0;15064;False
+28164;Valdetorres de Jarama;Madrid;Comunidad de Madrid;40.6952636;-3.5136313;5175;34.86;45.43;1;0;15662;False
+28165;Valdilecha;Madrid;Comunidad de Madrid;40.295555555556;-3.3038888888889;3289;36.45;74.7;1;0;12726;False
+28166;Valverde de Alcalá;Madrid;Comunidad de Madrid;40.416666666667;-3.3;565;34.16;61.63;0;0;15655;False
+28167;Velilla de San Antonio;Madrid;Comunidad de Madrid;40.366944444444;-3.4880555555556;14468;19.07;72.79;0;0;16392;False
+28168;El Vellón;Madrid;Comunidad de Madrid;40.766111111111;-3.5819444444444;2281;40.16;46.12;1;0;14657;False
+28169;Venturada;Madrid;Comunidad de Madrid;40.7987856;-3.6217937;2622;43.02;47.77;1;0;23905;False
+28170;Villaconejos;Madrid;Comunidad de Madrid;40.104166666667;-3.485;3569;39.41;99.55;1;0;12766;False
+28171;Villa del Prado;Madrid;Comunidad de Madrid;40.2764752;-4.3048032;7743;53.3;126.89;1;0;13168;False
+28172;Villalbilla;Madrid;Comunidad de Madrid;40.4321635;-3.3011293;18687;34.1;60.01;1;0;19572;False
+28173;Villamanrique de Tajo;Madrid;Comunidad de Madrid;40.068055555556;-3.2405555555556;859;55.21;98.6;1;0;13395;False
+28174;Villamanta;Madrid;Comunidad de Madrid;40.299722222222;-4.11;2899;36.83;112.31;1;0;13669;False
+28175;Villamantilla;Madrid;Comunidad de Madrid;40.338055555556;-4.1305555555556;1660;37.22;110.98;0;0;15759;False
+28176;Villanueva de la Cañada;Madrid;Comunidad de Madrid;40.4466749;-4.0049569;24028;25.73;95.21;1;0;22561;False
+28177;Villanueva del Pardillo;Madrid;Comunidad de Madrid;40.490277777778;-3.9638888888889;18466;23.49;89.57;0;0;19595;False
+28178;Villanueva de Perales;Madrid;Comunidad de Madrid;40.345772222222;-4.1016777777778;1715;34.64;108.52;0;0;14093;False
+28179;Villar del Olmo;Madrid;Comunidad de Madrid;40.336666666667;-3.2355555555556;2341;40.63;69.01;0;0;16737;False
+28180;Villarejo de Salvanés;Madrid;Comunidad de Madrid;40.168888888889;-3.2761111111111;8042;45.55;87.98;1;1;13624;False
+28181;Villaviciosa de Odón;Madrid;Comunidad de Madrid;40.358333333333;-3.9033333333333;30127;18.13;94.93;2;0;23949;False
+28182;Villavieja del Lozoya;Madrid;Comunidad de Madrid;41.005833333333;-3.6711111111111;332;65.54;49.33;0;0;18985;False
+28183;Zarzalejo;Madrid;Comunidad de Madrid;40.548277777778;-4.1826388888889;1946;43.08;102.28;0;0;14130;False
+28901;Lozoyuela-Navas-Sieteiglesias;Madrid;Comunidad de Madrid;40.928611111111;-3.6205555555556;1468;57.33;44.73;0;0;14647;False
+28902;Puentes Viejas;Madrid;Comunidad de Madrid;40.965;-3.5841666666667;759;61.77;41.66;1;0;16753;False
+28903;Tres Cantos;Madrid;Comunidad de Madrid;40.6065832;-3.7065364;54592;21.09;64.36;0;0;24454;False
+37162;Horcajo Medianero;Salamanca;Castilla y León;40.640277777778;-5.4063888888889;199;146.05;198.07;0;0;14124;False
+37236;Pedrosillo de Alba;Salamanca;Castilla y León;40.822656143376;-5.3953546699212;123;149.75;194.41;2;0;14502;False
+37246;Peñaranda de Bracamonte;Salamanca;Castilla y León;40.9017322;-5.1979686;6162;137.1;177.29;1;1;12872;False
+37256;Poveda de las Cintas;Salamanca;Castilla y León;41.0475;-5.2622222222222;197;148.88;182.75;0;0;11961;False
+37265;Rágama;Salamanca;Castilla y León;40.996944444444;-5.1277777777778;196;136.28;171.29;0;0;14501;False
+37276;Salmoral;Salamanca;Castilla y León;40.801388888889;-5.2202777777778;107;134.99;179.96;1;0;17590;False
+37077;El Campo de Peñaranda;Salamanca;Castilla y León;40.983611111111;-5.25;241;144.8;181.52;0;0;15603;False
+37178;Malpartida;Salamanca;Castilla y León;40.762777777778;-5.2333333333333;74;134.78;181.54;0;0;14774;True
+37007;Alaraz;Salamanca;Castilla y León;40.7475;-5.2880555555556;444;138.77;186.33;0;0;14583;False
+37348;Ventosa del Río Almar;Salamanca;Castilla y León;40.928888888889;-5.3480555555556;97;149.92;189.8;0;0;14774;True
+37022;Aldeaseca de la Frontera;Salamanca;Castilla y León;40.941666666667;-5.2077777777778;241;139.63;177.99;0;0;15801;False
+37035;Armenteros;Salamanca;Castilla y León;40.593888888889;-5.4494444444444;156;148.92;202.65;0;0;15778;False
+37057;Bóveda del Río Almar;Salamanca;Castilla y León;40.856666666667;-5.2105555555556;186;136.24;178.62;0;0;12178;False
+37296;Santiago de la Puebla;Salamanca;Castilla y León;40.801944444444;-5.2786111111111;280;139.68;184.84;1;0;13739;False
+37324;Tordillos;Salamanca;Castilla y León;40.854166666667;-5.3525;306;147.39;190.55;0;0;16000;False
+37351;Villaflores;Salamanca;Castilla y León;41.083888888889;-5.2333333333333;255;148.68;180.58;0;0;14046;False
+37358;Villar de Gallimazo;Salamanca;Castilla y León;40.954166666667;-5.2888888888889;192;146.42;184.78;0;0;18666;False
+37382;Zorita de la Frontera;Salamanca;Castilla y León;41.0139;-5.1963;140;142.25;177.08;0;0;14239;False
+37174;Macotera;Salamanca;Castilla y León;40.831111111111;-5.2869444444444;1009;141.35;185.24;1;0;15763;False
+37179;Mancera de Abajo;Salamanca;Castilla y León;40.84;-5.1983333333333;192;134.64;177.73;0;0;15282;False
+37215;Nava de Sotrobal;Salamanca;Castilla y León;40.889444444444;-5.2863888888889;147;143.5;184.77;0;0;14604;False
+37228;Palaciosrubios;Salamanca;Castilla y León;41.0525;-5.1952777777778;283;144.2;177.18;0;0;13211;False
+37232;Paradinas de San Juan;Salamanca;Castilla y León;40.983611111111;-5.1533333333333;380;137.51;173.41;0;0;14723;False
+37235;Pedraza de Alba;Salamanca;Castilla y León;40.754166666667;-5.375;214;146.04;193.5;0;0;13169;False
+37146;Gallegos de Solmirón;Salamanca;Castilla y León;40.536666666667;-5.4477777777778;109;148.13;203.92;0;0;14619;False
+37141;Gajates;Salamanca;Castilla y León;40.782777777778;-5.3669444444444;135;146.21;192.45;0;0;16339;False
+37114;Chagarcía Medianero;Salamanca;Castilla y León;40.648611111111;-5.3822222222222;68;144.19;195.9;0;0;16577;False
+37108;Coca de Alba;Salamanca;Castilla y León;40.877222222222;-5.3622222222222;96;149.01;191.21;1;0;16577;False
+37083;Cantaracillo;Salamanca;Castilla y León;40.9025;-5.1636111111111;188;134.48;174.4;0;0;13520;False
+37081;Cantalapiedra;Salamanca;Castilla y León;41.125277777778;-5.1833333333333;884;147.42;176.8;2;0;13100;False
+40033;Brieva;Segovia;Castilla y León;41.034444444444;-4.0533333333333;93;74.73;81.55;0;0;17756;False
+40034;Caballar;Segovia;Castilla y León;41.120833333333;-3.965;78;81.31;76.0;0;0;17756;False
+40035;Cabañas de Polendos;Segovia;Castilla y León;41.066944444444;-4.11;202;79.98;86.73;0;0;16211;False
+40036;Cabezuela;Segovia;Castilla y León;41.235277777778;-3.9327777777778;655;93.02;77.66;0;0;13516;False
+40037;Calabazas de Fuentidueña;Segovia;Castilla y León;41.445555555556;-4.0102777777778;23;117.25;94.96;0;0;16891;False
+40039;Campo de San Pedro;Segovia;Castilla y León;41.429444444444;-3.5455555555556;257;113.37;65.86;0;0;15549;False
+40040;Cantalejo;Segovia;Castilla y León;41.258888888889;-3.9286111111111;3619;95.52;78.45;1;0;13859;False
+40041;Cantimpalos;Segovia;Castilla y León;41.073888888889;-4.1588888888889;1533;82.51;90.9;0;0;14941;False
+40043;Carbonero el Mayor;Segovia;Castilla y León;41.1225;-4.2661111111111;2463;91.65;100.67;0;0;15927;False
+40044;Carrascal del Río;Segovia;Castilla y León;41.3675;-3.8975;143;106.95;82.28;1;0;17081;False
+40045;Casla;Segovia;Castilla y León;41.165833333333;-3.6563888888889;155;83.37;53.46;0;0;17414;False
+40046;Castillejo de Mesleón;Segovia;Castilla y León;41.280555555556;-3.6013888888889;119;96.42;56.74;1;0;15897;False
+40047;Castro de Fuentidueña;Segovia;Castilla y León;41.420277777778;-3.8544444444444;41;112.29;82.91;0;0;16891;False
+40048;Castrojimeno;Segovia;Castilla y León;41.396944444444;-3.8458333333333;27;109.63;80.73;0;0;16891;False
+40049;Castroserna de Abajo;Segovia;Castilla y León;41.207222222222;-3.735;31;87.92;61.41;0;0;17756;False
+40051;Castroserracín;Segovia;Castilla y León;41.393611111111;-3.8025;24;108.92;77.68;0;0;16891;False
+40052;Cedillo de la Torre;Segovia;Castilla y León;41.425;-3.6047222222222;80;112.4;68.47;1;0;16891;False
+40053;Cerezo de Abajo;Segovia;Castilla y León;41.217777777778;-3.5922222222222;150;89.54;51.84;0;0;13341;False
+40054;Cerezo de Arriba;Segovia;Castilla y León;41.237777777778;-3.5575;119;92.1;50.87;0;0;16831;False
+40055;Cilleruelo de San Mamés;Segovia;Castilla y León;41.431944444444;-3.5663888888889;41;113.45;67.11;1;0;16891;False
+40056;Cobos de Fuentidueña;Segovia;Castilla y León;41.382777777778;-3.9272222222222;25;109.03;85.29;0;0;16891;False
+40057;Coca;Segovia;Castilla y León;41.217777777778;-4.5222222222222;1706;112.59;123.87;2;1;14206;False
+40058;Codorniz;Segovia;Castilla y León;41.066666666667;-4.5994444444444;294;104.49;127.47;0;0;13899;False
+40059;Collado Hermoso;Segovia;Castilla y León;41.039166666667;-3.9183333333333;116;71.52;70.38;1;0;21240;False
+40060;Condado de Castilnovo;Segovia;Castilla y León;41.238055555556;-3.7416666666667;74;91.36;63.57;2;0;16891;False
+40061;Corral de Ayllón;Segovia;Castilla y León;41.39131704;-3.45932179;76;110.28;58.32;0;0;16891;False
+40062;Cubillo;Segovia;Castilla y León;41.121388888889;-3.9086111111111;74;80.22;71.45;0;0;17756;False
+40063;Cuéllar;Segovia;Castilla y León;41.400924;-4.313588;9527;120.83;114.27;6;1;14505;False
+40065;Chañe;Segovia;Castilla y León;41.3375;-4.4288888888889;739;119.16;120.33;0;0;16249;False
+40068;Domingo García;Segovia;Castilla y León;41.115555555556;-4.3788888888889;29;96.28;109.84;0;0;16435;False
+40069;Donhierro;Segovia;Castilla y León;41.116111111111;-4.6961111111111;73;114.16;136.14;0;0;16435;False
+40070;Duruelo;Segovia;Castilla y León;41.235833333333;-3.6486111111111;172;91.18;56.86;1;0;21026;False
+40071;Encinas;Segovia;Castilla y León;41.375555555556;-3.6672222222222;39;106.64;67.93;0;0;16891;False
+40072;Encinillas;Segovia;Castilla y León;41.017777777778;-4.1580555555556;358;77.02;90.11;0;0;15727;False
+40073;Escalona del Prado;Segovia;Castilla y León;41.1667;-4.122802;475;90.54;90.08;0;0;16178;False
+40074;Escarabajosa de Cabezas;Segovia;Castilla y León;41.104444444444;-4.1933333333333;269;86.87;94.31;0;0;17666;False
+40075;Escobar de Polendos;Segovia;Castilla y León;41.090555555556;-4.1308333333333;172;83.11;88.88;0;0;20239;False
+40076;El Espinar;Segovia;Castilla y León;40.718611111111;-4.2477777777778;10409;56.91;100.78;3;0;14625;False
+40077;Espirdo;Segovia;Castilla y León;40.9975;-4.0733333333333;1613;71.69;82.86;0;0;15718;False
+40078;Fresneda de Cuéllar;Segovia;Castilla y León;41.318611111111;-4.4491666666667;162;118.26;121.2;0;0;18297;False
+40079;Fresno de Cantespino;Segovia;Castilla y León;41.369444444444;-3.4972222222222;290;107.33;58.09;1;0;18908;False
+40080;Fresno de la Fuente;Segovia;Castilla y León;41.3925;-3.6441666666667;75;108.6;67.93;0;0;16891;False
+40081;Frumales;Segovia;Castilla y León;41.383611111111;-4.1861111111111;120;114.89;103.9;0;0;16914;False
+40082;Fuente de Santa Cruz;Segovia;Castilla y León;41.209166666667;-4.6344444444444;105;117.89;132.8;0;0;18681;False
+40083;Fuente el Olmo de Fuentidueña;Segovia;Castilla y León;41.38;-4.0;396;109.95;90.2;0;0;12657;False
+40084;Fuente el Olmo de Íscar;Segovia;Castilla y León;41.280277777778;-4.4944444444444;51;116.8;123.46;0;0;16435;False
+40086;Fuentepelayo;Segovia;Castilla y León;41.221666666667;-4.1758333333333;764;97.92;96.1;2;0;16131;False
+40087;Fuentepiñel;Segovia;Castilla y León;41.399722222222;-4.0422222222222;63;112.93;94.35;0;0;16891;False
+40088;Fuenterrebollo;Segovia;Castilla y León;41.296944444444;-3.9302777777778;313;99.7;80.52;0;0;14247;False
+40089;Fuentesaúco de Fuentidueña;Segovia;Castilla y León;41.424503333333;-4.0625011111111;216;116.03;97.26;0;0;16281;False
+40091;Fuentesoto;Segovia;Castilla y León;41.456388888889;-3.9183333333333;96;116.99;89.58;0;0;16891;False
+40092;Fuentidueña;Segovia;Castilla y León;41.442222222222;-3.98;125;116.35;92.7;5;1;16444;False
+40093;Gallegos;Segovia;Castilla y León;41.074444444444;-3.7858333333333;96;73.44;60.19;0;0;17756;False
+40094;Garcillán;Segovia;Castilla y León;40.978055555556;-4.2661111111111;513;78.38;98.93;0;0;15329;False
+40095;Gomezserracín;Segovia;Castilla y León;41.288611111111;-4.3263888888889;614;110.18;110.42;0;0;14958;False
+40097;Grajera;Segovia;Castilla y León;41.372777777778;-3.6127777777778;252;106.56;64.54;1;0;15831;False
+40099;Honrubia de la Cuesta;Segovia;Castilla y León;41.510555555556;-3.7044444444444;49;121.61;81.1;0;0;16891;False
+40100;Hontalbilla;Segovia;Castilla y León;41.345;-4.1213888888889;277;109.02;97.13;0;0;15020;False
+40101;Hontanares de Eresma;Segovia;Castilla y León;40.982777777778;-4.2033333333333;1680;75.73;93.68;0;0;13642;False
+40103;Los Huertos;Segovia;Castilla y León;41.010277777778;-4.2188888888889;173;79.0;95.14;0;0;15584;False
+40104;Ituero y Lama;Segovia;Castilla y León;40.800555555556;-4.3783333333333;492;71.17;109.66;0;0;15135;False
+40105;Juarros de Riomoros;Segovia;Castilla y León;40.946111111111;-4.3086111111111;53;77.89;102.47;0;0;16435;False
+40106;Juarros de Voltoya;Segovia;Castilla y León;41.030555555556;-4.5188888888889;185;96.84;120.41;0;0;13908;False
+40107;Labajos;Segovia;Castilla y León;40.843055555556;-4.5197222222222;105;83.61;120.85;0;0;13488;False
+40108;Laguna de Contreras;Segovia;Castilla y León;41.494444444444;-4.0288888888889;111;122.89;99.44;1;0;15698;False
+40109;Languilla;Segovia;Castilla y León;41.45;-3.425;79;117.23;62.59;0;0;16891;False
+40110;Lastras de Cuéllar;Segovia;Castilla y León;41.297222222222;-4.1075;295;103.62;93.8;0;0;14805;False
+40111;Lastras del Pozo;Segovia;Castilla y León;40.879166666667;-4.3458333333333;55;74.69;105.92;1;0;16435;False
+40112;La Lastrilla;Segovia;Castilla y León;40.968888888889;-4.1033333333333;4781;70.03;85.24;0;0;17243;False
+40113;La Losa;Segovia;Castilla y León;40.854444444444;-4.1630555555556;543;62.22;90.89;1;0;17162;False
+40115;Maderuelo;Segovia;Castilla y León;41.487222222222;-3.5208333333333;100;120.0;70.09;2;1;18786;False
+40118;Marazuela;Segovia;Castilla y León;40.977777777778;-4.3652777777778;58;83.68;107.25;1;0;16435;False
+40119;Martín Miguel;Segovia;Castilla y León;40.951111111111;-4.2730555555556;276;76.39;99.48;0;0;15996;False
+40120;Martín Muñoz de la Dehesa;Segovia;Castilla y León;41.066111111111;-4.6866666666667;309;109.87;134.74;0;0;16845;False
+40121;Martín Muñoz de las Posadas;Segovia;Castilla y León;40.996111111111;-4.5958333333333;251;99.02;126.66;2;0;14045;False
+40122;Marugán;Segovia;Castilla y León;40.8960384;-4.3843027;775;78.34;109.01;0;0;15813;False
+40123;Matabuena;Segovia;Castilla y León;41.095833333333;-3.7572222222222;204;75.63;58.48;0;0;15771;False
+40124;Mata de Cuéllar;Segovia;Castilla y León;41.396388888889;-4.4713888888889;261;126.6;126.06;0;0;15246;False
+40125;La Matilla;Segovia;Castilla y León;41.191111111111;-3.795;72;86.43;65.13;0;0;17756;False
+40126;Melque de Cercos;Segovia;Castilla y León;41.051111111111;-4.4694444444444;58;95.59;116.46;1;0;16435;False
+40127;Membibre de la Hoz;Segovia;Castilla y León;41.449722222222;-4.095;42;119.46;101.06;0;0;16891;False
+40128;Migueláñez;Segovia;Castilla y León;41.121666666667;-4.3641666666667;136;96.11;108.73;0;0;16983;False
+40129;Montejo de Arévalo;Segovia;Castilla y León;41.14;-4.6647222222222;158;114.08;133.91;0;0;13723;False
+40130;Montejo de la Vega de la Serrezuela;Segovia;Castilla y León;41.548055555556;-3.6525;121;125.85;81.77;0;0;16123;False
+40131;Monterrubio;Segovia;Castilla y León;40.848611111111;-4.3508333333333;51;72.72;106.65;1;0;17756;False
+40132;Moral de Hornuez;Segovia;Castilla y León;41.464444444444;-3.6166666666667;38;116.71;72.52;1;0;16891;False
+40134;Mozoncillo;Segovia;Castilla y León;41.147777777778;-4.1861111111111;916;90.86;94.7;0;0;15665;False
+40135;Muñopedro;Segovia;Castilla y León;40.888055555556;-4.4716666666667;298;83.33;116.4;0;0;14299;False
+40136;Muñoveros;Segovia;Castilla y León;41.172222222222;-3.9516666666667;138;86.55;76.57;0;0;15626;False
+40138;Nava de la Asunción;Segovia;Castilla y León;41.155555555556;-4.4869444444444;2806;105.34;119.52;0;0;15039;False
+40139;Navafría;Segovia;Castilla y León;41.054722222222;-3.8225;282;71.63;62.74;1;0;15519;False
+40140;Navalilla;Segovia;Castilla y León;41.340555555556;-3.9325;90;104.49;83.11;0;0;16891;False
+40141;Navalmanzano;Segovia;Castilla y León;41.215555555556;-4.2572222222222;1041;100.29;102.39;0;0;14142;False
+40142;Navares de Ayuso;Segovia;Castilla y León;41.372777777778;-3.7063888888889;58;106.29;70.1;0;0;16891;False
+40143;Navares de Enmedio;Segovia;Castilla y León;41.381111111111;-3.7230555555556;90;107.23;71.75;0;0;16891;False
+40144;Navares de las Cuevas;Segovia;Castilla y León;41.414166666667;-3.7505555555556;22;110.96;75.93;2;0;16891;False
+40145;Navas de Oro;Segovia;Castilla y León;41.196111111111;-4.4397222222222;1305;106.52;116.59;0;0;15097;False
+40146;Navas de San Antonio;Segovia;Castilla y León;40.761111111111;-4.33;368;65.3;106.44;1;0;14431;False
+40148;Nieva;Segovia;Castilla y León;41.080555555556;-4.4263888888889;256;95.68;113.22;0;0;14879;False
+40149;Olombrada;Segovia;Castilla y León;41.416666666667;-4.1583333333333;490;117.55;103.63;0;0;14896;False
+40150;Orejana;Segovia;Castilla y León;41.163333333333;-3.7783333333333;61;83.24;62.63;1;0;17756;False
+40151;Ortigosa de Pestaño;Segovia;Castilla y León;41.0875;-4.395;51;94.62;110.71;0;0;16435;False
+40152;Otero de Herreros;Segovia;Castilla y León;40.819722222222;-4.2091666666667;987;61.87;95.26;1;0;14623;False
+40154;Pajarejos;Segovia;Castilla y León;41.390277777778;-3.5902777777778;22;108.65;64.74;0;0;16891;False
+40155;Palazuelos de Eresma;Segovia;Castilla y León;40.930277777778;-4.0611111111111;6107;64.56;81.71;0;0;16921;False
+40156;Pedraza;Segovia;Castilla y León;41.130277777778;-3.8111111111111;335;79.84;63.93;1;1;18373;False
+40157;Pelayos del Arroyo;Segovia;Castilla y León;41.051111111111;-3.9394444444444;45;73.27;72.33;2;0;17756;False
+40158;Perosillo;Segovia;Castilla y León;41.392777777778;-4.1416666666667;21;114.59;101.11;0;0;16435;False
+40159;Pinarejos;Segovia;Castilla y León;41.259722222222;-4.2936111111111;205;106.05;106.78;1;0;13630;False
+40160;Pinarnegrillo;Segovia;Castilla y León;41.190277777778;-4.2069444444444;98;95.87;97.57;0;0;16435;False
+40161;Carabias;Segovia;Castilla y León;41.441911;-3.673192;55;114.0;73.61;0;0;16891;False
+40162;Prádena;Segovia;Castilla y León;41.138888888889;-3.6883333333333;473;80.29;54.63;0;0;15131;False
+40163;Puebla de Pedraza;Segovia;Castilla y León;41.204444444444;-3.9136111111111;56;89.34;74.84;0;0;17756;False
+40164;Rapariegos;Segovia;Castilla y León;41.093888888889;-4.6522222222222;187;109.78;132.19;1;0;15610;False
+40165;Rebollo;Segovia;Castilla y León;41.192777777778;-3.8577777777778;70;87.25;70.02;1;0;17756;False
+40166;Remondo;Segovia;Castilla y León;41.341666666667;-4.4833333333333;329;121.95;124.75;0;0;14967;False
+40168;Riaguas de San Bartolomé;Segovia;Castilla y León;41.426666666667;-3.4897222222222;28;113.71;63.0;0;0;16891;False
+40170;Riaza;Segovia;Castilla y León;41.279740061111;-3.4772518888889;2128;97.81;49.27;0;1;15000;False
+40171;Ribota;Segovia;Castilla y León;41.365277777778;-3.4288888888889;40;107.95;54.52;0;0;16891;False
+40172;Riofrío de Riaza;Segovia;Castilla y León;41.247222222222;-3.4502777777778;29;94.75;45.07;0;0;16891;False
+40173;Roda de Eresma;Segovia;Castilla y León;41.028055555556;-4.1816666666667;260;79.01;92.19;0;0;14731;False
+40174;Sacramenia;Segovia;Castilla y León;41.494661319444;-3.96334705;324;121.81;95.17;2;0;15427;False
+40176;Samboal;Segovia;Castilla y León;41.258333333333;-4.4172222222222;459;111.17;116.57;1;0;15563;False
+40177;San Cristóbal de Cuéllar;Segovia;Castilla y León;41.405277777778;-4.4041666666667;161;124.68;121.32;0;0;15383;False
+40178;San Cristóbal de la Vega;Segovia;Castilla y León;41.112777777778;-4.6466666666667;81;110.89;131.98;0;0;16435;False
+40179;Sanchonuño;Segovia;Castilla y León;41.323333333333;-4.305;1053;112.77;110.12;0;0;13848;False
+40180;Sangarcía;Segovia;Castilla y León;40.947222222222;-4.4141666666667;281;84.07;111.33;2;0;17403;False
+40181;Real Sitio de San Ildefonso;Segovia;Castilla y León;40.90081;-4.00529;5217;59.53;77.19;5;1;16588;False
+40182;San Martín y Mudrián;Segovia;Castilla y León;41.223228338889;-4.33184805;263;104.09;108.62;0;0;16176;False
+40183;San Miguel de Bernuy;Segovia;Castilla y León;41.399444444444;-3.9530555555556;119;111.25;88.11;0;0;16726;False
+40184;San Pedro de Gaíllos;Segovia;Castilla y León;41.226944444444;-3.8091666666667;315;90.51;67.93;0;0;16210;False
+40185;Santa María la Real de Nieva;Segovia;Castilla y León;41.0705206;-4.4064428;906;93.75;111.42;1;0;16248;False
+40186;Santa Marta del Cerro;Segovia;Castilla y León;41.218333333333;-3.685;45;89.13;58.37;0;0;17756;False
+40188;Santiuste de Pedraza;Segovia;Castilla y León;41.090555555556;-3.8863888888889;81;76.47;68.8;0;0;17756;False
+40189;Santiuste de San Juan Bautista;Segovia;Castilla y León;41.156944444444;-4.5719444444444;534;110.08;126.55;0;0;15772;False
+40190;Santo Domingo de Pirón;Segovia;Castilla y León;41.041111111111;-3.9894444444444;51;73.47;76.32;1;0;17756;False
+40191;Santo Tomé del Puerto;Segovia;Castilla y León;41.194166666667;-3.5772222222222;230;87.08;49.31;0;0;14579;False
+40192;Sauquillo de Cabezas;Segovia;Castilla y León;41.194166666667;-4.0680555555556;135;91.71;86.58;0;0;15560;False
+40193;Sebúlcor;Segovia;Castilla y León;41.271111111111;-3.8841666666667;239;96.19;75.76;2;0;13835;False
+40194;Segovia;Segovia;Castilla y León;40.948055555556;-4.1183333333333;52375;68.64;86.48;37;1;16502;False
+40195;Sepúlveda;Segovia;Castilla y León;41.2973695;-3.7493697;979;97.98;67.67;4;1;15866;False
+40196;Sequera de Fresno;Segovia;Castilla y León;41.366666666667;-3.5461111111111;42;106.43;60.35;0;0;16891;False
+40198;Sotillo;Segovia;Castilla y León;41.258333333333;-3.6366666666667;31;93.73;57.5;0;0;16891;False
+40199;Sotosalbos;Segovia;Castilla y León;41.034444444444;-3.9411111111111;132;71.53;72.21;1;0;26092;False
+40200;Tabanera la Luenga;Segovia;Castilla y León;41.096944444444;-4.2394444444444;51;88.07;97.97;0;0;16435;False
+40201;Tolocirio;Segovia;Castilla y León;41.133888888889;-4.65;38;112.73;132.59;0;0;16435;False
+40202;Torreadrada;Segovia;Castilla y León;41.444166666667;-3.8397222222222;53;114.8;83.69;0;0;16891;False
+40203;Torrecaballeros;Segovia;Castilla y León;40.991944444444;-4.0238888888889;1505;69.41;78.68;1;0;17193;False
+40204;Torrecilla del Pinar;Segovia;Castilla y León;41.374166666667;-4.0377777777778;188;110.09;92.56;0;0;15541;False
+40205;Torreiglesias;Segovia;Castilla y León;41.101944444444;-4.0325;257;81.06;81.03;0;0;15972;False
+40206;Torre Val de San Pedro;Segovia;Castilla y León;41.073888888889;-3.8711111111111;165;74.41;67.15;0;0;17551;False
+40207;Trescasas;Segovia;Castilla y León;40.95848;-4.03785;1130;66.49;79.73;1;0;18543;False
+40208;Turégano;Segovia;Castilla y León;41.155277777778;-4.0072222222222;1007;85.99;80.43;2;0;14047;False
+40210;Urueñas;Segovia;Castilla y León;41.355833333333;-3.775;105;104.58;73.26;0;0;16891;False
+40211;Valdeprados;Segovia;Castilla y León;40.8175;-4.2569444444444;63;64.55;99.27;1;0;17756;False
+40212;Valdevacas de Montejo;Segovia;Castilla y León;41.520833333333;-3.6361111111111;29;122.88;78.52;1;0;16891;False
+40214;Valseca;Segovia;Castilla y León;40.999722222222;-4.1744444444444;208;76.0;91.35;0;0;18880;False
+40215;Valtiendas;Segovia;Castilla y León;41.478333333333;-3.9172222222222;75;119.38;91.06;1;0;16891;False
+40216;Valverde del Majano;Segovia;Castilla y León;40.956666666667;-4.2347222222222;1097;74.89;96.26;0;0;16321;False
+40218;Valle de Tabladillo;Segovia;Castilla y León;41.363055555556;-3.8397222222222;78;105.83;78.06;0;0;16891;False
+40219;Vallelado;Segovia;Castilla y León;41.405555555556;-4.4263888888889;750;125.6;123.02;0;0;14669;False
+40220;Valleruela de Pedraza;Segovia;Castilla y León;41.179444444444;-3.8063888888889;61;85.23;65.49;0;0;17756;False
+40221;Valleruela de Sepúlveda;Segovia;Castilla y León;41.187777777778;-3.7727777777778;48;85.92;63.29;0;0;17756;False
+40222;Veganzones;Segovia;Castilla y León;41.192777777778;-3.9938888888889;211;89.67;80.65;0;0;15031;False
+40223;Vegas de Matute;Segovia;Castilla y León;40.795;-4.2777777777778;370;64.17;101.41;1;0;18328;False
+40224;Ventosilla y Tejadilla;Segovia;Castilla y León;41.181944444444;-3.6941666666667;17;85.07;57.09;0;0;17756;False
+40225;Villacastín;Segovia;Castilla y León;40.780555555556;-4.4136111111111;1567;72.32;112.95;1;0;13260;False
+40228;Villaverde de Íscar;Segovia;Castilla y León;41.306388888889;-4.5266666666667;579;120.72;126.9;0;0;12480;False
+40229;Villaverde de Montejo;Segovia;Castilla y León;41.5225;-3.6552777777778;22;123.0;79.61;0;0;16891;False
+40230;Villeguillo;Segovia;Castilla y León;41.251666666667;-4.5783333333333;129;118.46;129.34;0;0;12334;False
+40231;Yanguas de Eresma;Segovia;Castilla y León;41.0725;-4.24;117;85.77;97.61;0;0;16226;False
+40233;Zarzuela del Monte;Segovia;Castilla y León;40.808611111111;-4.3363888888889;507;68.93;106.03;1;0;14943;False
+40234;Zarzuela del Pinar;Segovia;Castilla y León;41.260277777778;-4.1844444444444;408;102.13;98.2;0;0;13111;False
+40901;Ortigosa del Monte;Segovia;Castilla y León;40.843055555556;-4.1763888888889;608;61.95;92.16;0;0;16979;False
+40902;Cozuelos de Fuentidueña;Segovia;Castilla y León;41.391388888889;-4.0955555555556;102;113.26;97.69;0;0;15067;False
+40903;Marazoleja;Segovia;Castilla y León;40.960833333333;-4.3386111111111;98;80.78;104.98;0;0;16435;False
+40904;Navas de Riofrío;Segovia;Castilla y León;40.864166666667;-4.1377777777778;430;61.77;88.65;1;0;22825;False
+40905;Cuevas de Provanco;Segovia;Castilla y León;41.542222222222;-3.9622222222222;131;127.0;98.55;0;0;13588;False
+40906;San Cristóbal de Segovia;Segovia;Castilla y León;40.951944444444;-4.0755555555556;3161;67.26;82.89;0;0;16021;False
+40213;Valdevacas y Guijar;Segovia;Castilla y León;41.136538961111;-3.9127432194444;83;81.94;72.25;1;0;17756;False
+40001;Abades;Segovia;Castilla y León;40.915;-4.2683333333333;849;73.06;99.17;0;0;14779;False
+40002;Adrada de Pirón;Segovia;Castilla y León;41.051944444444;-4.0508333333333;39;76.44;81.59;0;0;17756;False
+40003;Adrados;Segovia;Castilla y León;41.368333333333;-4.1127777777778;113;111.25;97.7;0;0;18336;False
+40004;Aguilafuente;Segovia;Castilla y León;41.226388888889;-4.1127777777778;564;96.37;91.28;1;0;14294;False
+40005;Alconada de Maderuelo;Segovia;Castilla y León;41.45;-3.4858333333333;23;116.32;65.04;0;0;16891;False
+40006;Aldealcorvo;Segovia;Castilla y León;41.243888888889;-3.7919444444444;15;92.26;67.54;0;0;16891;False
+40007;Aldealengua de Pedraza;Segovia;Castilla y León;41.064444444444;-3.8061111111111;78;72.52;61.6;1;0;17756;False
+40008;Aldealengua de Santa María;Segovia;Castilla y León;41.461944444444;-3.4666666666667;50;117.89;65.39;0;0;16891;False
+40009;Aldeanueva de la Serrezuela;Segovia;Castilla y León;41.460277777778;-3.7811111111111;42;116.2;81.31;0;0;16891;False
+40010;Aldeanueva del Codonal;Segovia;Castilla y León;41.083333333333;-4.5433333333333;105;102.45;122.99;0;0;15805;False
+40012;Aldea Real;Segovia;Castilla y León;41.185;-4.1655555555556;275;93.85;94.08;0;0;14762;False
+40013;Aldeasoña;Segovia;Castilla y León;41.4725;-4.0561111111111;61;121.06;99.81;0;0;16891;False
+40014;Aldehorno;Segovia;Castilla y León;41.512777777778;-3.7780555555556;64;122.02;85.32;1;0;16891;False
+40015;Aldehuela del Codonal;Segovia;Castilla y León;41.055;-4.5377777777778;24;99.88;122.2;0;0;16435;False
+40016;Aldeonte;Segovia;Castilla y León;41.350833333333;-3.6777777777778;55;103.87;66.69;0;0;16891;False
+40017;Anaya;Segovia;Castilla y León;40.991388888889;-4.3086111111111;111;81.75;102.55;0;0;18585;False
+40018;Añe;Segovia;Castilla y León;41.038333333333;-4.2963888888889;67;85.27;101.87;0;0;16435;False
+40019;Arahuetes;Segovia;Castilla y León;41.137777777778;-3.8566666666667;31;81.19;67.81;1;0;17756;False
+40020;Arcones;Segovia;Castilla y León;41.118611111111;-3.7241666666667;179;78.05;56.61;0;0;17001;False
+40021;Arevalillo de Cega;Segovia;Castilla y León;41.161388888889;-3.8886111111111;18;84.24;71.18;0;0;17756;False
+40022;Armuña;Segovia;Castilla y León;41.077222222222;-4.3191666666667;253;89.89;104.26;0;0;18723;False
+40024;Ayllón;Segovia;Castilla y León;41.419405;-3.376424;1110;114.81;57.77;4;1;14309;False
+40025;Barbolla;Segovia;Castilla y León;41.325833333333;-3.6725;142;101.1;64.53;0;0;14932;False
+40026;Basardilla;Segovia;Castilla y León;41.0272;-4.0247;136;73.06;79.07;1;0;16053;False
+40028;Bercial;Segovia;Castilla y León;40.906111111111;-4.4363888888889;102;82.34;113.32;1;0;16588;False
+40029;Bercimuel;Segovia;Castilla y León;41.398888888889;-3.57;34;109.77;64.39;0;0;16891;False
+40030;Bernardos;Segovia;Castilla y León;41.127777777778;-4.3511111111111;462;96.03;107.78;1;0;16350;False
+40031;Bernuy de Porreros;Segovia;Castilla y León;40.999722222222;-4.1166666666667;1342;73.57;86.51;0;0;14795;False
+40032;Boceguillas;Segovia;Castilla y León;41.3375;-3.64;746;102.51;63.37;0;0;12477;False
+42029;Baraona;Soria;Castilla y León;41.295277777778;-2.6572222222222;117;131.46;52.95;0;0;15382;False
+42030;Barca;Soria;Castilla y León;41.455277777778;-2.6216666666667;116;146.93;68.69;0;0;17625;False
+42031;Barcones;Soria;Castilla y León;41.291666666667;-2.8163888888889;25;122.59;44.58;0;0;20205;False
+42032;Bayubas de Abajo;Soria;Castilla y León;41.526388888889;-2.8958333333333;148;140.77;66.39;1;0;16178;False
+42033;Bayubas de Arriba;Soria;Castilla y León;41.557222222222;-2.8861111111111;56;144.17;69.91;0;0;16862;False
+42035;Berlanga de Duero;Soria;Castilla y León;41.465;-2.8611111111111;810;136.34;60.64;5;1;15586;False
+42043;El Burgo de Osma-Ciudad de Osma;Soria;Castilla y León;41.586666666667;-3.0672222222222;5283;140.6;71.13;8;1;15319;False
+42048;Caltojar;Soria;Castilla y León;41.403611111111;-2.7630555555556;53;135.21;57.6;4;0;20205;False
+42052;Caracena;Soria;Castilla y León;41.383055555556;-3.0911111111111;13;119.12;48.47;3;1;16698;False
+42053;Carrascosa de Abajo;Soria;Castilla y León;41.423055555556;-3.09;18;123.18;52.91;0;0;16698;False
+42058;Castillejo de Robledo;Soria;Castilla y León;41.558055555556;-3.4963888888889;100;128.08;76.0;2;0;15279;False
+42059;Centenera de Andaluz;Soria;Castilla y León;41.506944444444;-2.7180555555556;19;146.76;69.53;0;0;20205;False
+42084;Fresno de Caracena;Soria;Castilla y León;41.4525;-3.0905555555556;16;126.14;56.19;0;0;16698;False
+42086;Fuentecambrón;Soria;Castilla y León;41.505277777778;-3.3280555555556;29;125.06;65.21;0;0;16698;False
+42097;Gormaz;Soria;Castilla y León;41.492222222222;-3.0038888888889;18;133.22;61.02;2;0;16862;False
+42103;Langa de Duero;Soria;Castilla y León;41.61;-3.4013888888889;696;135.07;78.2;1;1;15448;False
+42105;Liceras;Soria;Castilla y León;41.379166666667;-3.2430555555556;49;113.78;49.74;0;0;16698;False
+42113;Medinaceli;Soria;Castilla y León;41.172222222222;-2.4352777777778;686;135.83;60.22;6;1;19000;False
+42115;Miño de Medinaceli;Soria;Castilla y León;41.189722222222;-2.5180555555556;73;131.68;54.91;1;0;16130;False
+42116;Miño de San Esteban;Soria;Castilla y León;41.535833333333;-3.3452777777778;43;128.0;68.88;0;0;16698;False
+42120;Montejo de Tiermes;Soria;Castilla y León;41.368333333333;-3.1986111111111;134;113.99;47.72;2;0;17618;False
+42145;Quintanas de Gormaz;Soria;Castilla y León;41.508055555556;-2.9758333333333;119;135.85;63.07;0;0;14466;False
+42152;Recuerda;Soria;Castilla y León;41.475277777778;-2.9947222222222;61;131.88;59.24;4;0;16698;False
+42153;Rello;Soria;Castilla y León;41.332777777778;-2.7497222222222;21;129.62;51.42;4;1;20205;False
+42155;Retortillo de Soria;Soria;Castilla y León;41.311111111111;-2.9808333333333;126;116.53;41.46;2;0;17957;False
+42157;La Riba de Escalote;Soria;Castilla y León;41.351666666667;-2.7969444444444;9;128.89;51.18;1;0;20205;False
+42162;San Esteban de Gormaz;Soria;Castilla y León;41.573333333333;-3.205;2962;135.22;70.3;5;2;15397;False
+42177;Tajueco;Soria;Castilla y León;41.536388888889;-2.8488888888889;61;143.67;68.51;1;0;16862;False
+42182;Taroda;Soria;Castilla y León;41.348333333333;-2.4336111111111;45;148.74;70.69;0;0;20205;False
+42195;Valdenebro;Soria;Castilla y León;41.570833333333;-2.9638888888889;85;142.54;70.12;1;0;16862;False
+42197;Valderrodilla;Soria;Castilla y León;41.563888888889;-2.8080555555556;59;148.03;72.47;0;0;16862;False
+42200;Velamazán;Soria;Castilla y León;41.45;-2.6983333333333;66;142.57;64.75;0;0;20205;False
+42206;Villanueva de Gormaz;Soria;Castilla y León;41.4675;-3.0622222222222;6;128.64;57.9;1;0;16698;False
+42212;Villasayas;Soria;Castilla y León;41.3525;-2.6105555555556;59;138.8;60.28;1;0;16130;False
+42219;Yelo;Soria;Castilla y León;41.210277777778;-2.5277777777778;40;132.56;55.37;0;0;16130;False
+42026;Q829608;Soria;Castilla y León;41.347222222222;-2.8452777777778;29;126.12;48.92;0;0;20205;False
+42025;Arcos de Jalón;Soria;Castilla y León;41.213888888889;-2.2708333333333;1531;149.63;74.68;4;0;14582;False
+42023;Alpanseque;Soria;Castilla y León;41.265277777778;-2.6708333333333;52;128.24;49.76;0;0;16130;False
+42008;Alcubilla de las Peñas;Soria;Castilla y León;41.251111111111;-2.5269444444444;61;135.65;57.94;0;0;16130;False
+42007;Alcubilla de Avellaneda;Soria;Castilla y León;41.725;-3.3047222222222;111;149.25;88.35;0;0;15598;False
+42003;Adradas;Soria;Castilla y León;41.350555555556;-2.4733333333333;65;146.53;68.3;1;0;20205;False
+45152;San Martín de Pusa;Toledo;Castilla-La Mancha;39.783055555556;-4.6325;623;105.88;184.02;0;0;13494;False
+45001;Ajofrín;Toledo;Castilla-La Mancha;39.7125;-3.9819444444444;2379;81.83;156.79;1;0;12823;False
+45002;Alameda de la Sagra;Toledo;Castilla-La Mancha;40.011944444444;-3.795;4350;45.69;119.94;0;0;11105;False
+45003;Albarreal de Tajo;Toledo;Castilla-La Mancha;39.896666666667;-4.2283333333333;804;73.05;151.5;0;0;11870;False
+45004;Alcabón;Toledo;Castilla-La Mancha;40.001666666667;-4.3672222222222;792;72.86;150.83;0;0;11250;False
+45005;Alcañizo;Toledo;Castilla-La Mancha;39.904444444444;-5.1058333333333;259;132.09;206.39;0;0;13838;False
+45006;Alcaudete de la Jara;Toledo;Castilla-La Mancha;39.790277777778;-4.8722222222222;1720;121.39;198.44;0;0;10942;False
+45007;Alcolea de Tajo;Toledo;Castilla-La Mancha;39.809444444444;-5.1463888888889;839;140.06;215.37;0;0;12202;False
+45008;Aldea en Cabo;Toledo;Castilla-La Mancha;40.186111111111;-4.4547222222222;184;68.68;143.1;0;0;12424;False
+45009;Aldeanueva de Barbarroya;Toledo;Castilla-La Mancha;39.762222222222;-5.02;456;133.57;210.1;0;0;12755;False
+45010;Aldeanueva de San Bartolomé;Toledo;Castilla-La Mancha;39.637222222222;-5.1108333333333;404;147.9;225.01;0;0;14419;False
+45011;Almendral de la Cañada;Toledo;Castilla-La Mancha;40.186388888889;-4.7425;341;91.76;163.32;0;0;12047;False
+45012;Almonacid de Toledo;Toledo;Castilla-La Mancha;39.755;-3.8544444444444;991;74.71;147.6;1;0;13755;False
+45013;Almorox;Toledo;Castilla-La Mancha;40.2325;-4.3919444444444;2569;61.86;135.75;2;0;11846;False
+45014;Añover de Tajo;Toledo;Castilla-La Mancha;39.987777777778;-3.7622222222222;5454;47.98;120.95;0;0;12095;False
+45015;Arcicóllar;Toledo;Castilla-La Mancha;40.055555555556;-4.1133333333333;1089;53.15;131.67;1;0;12684;False
+45016;Argés;Toledo;Castilla-La Mancha;39.805;-4.0572222222222;7178;74.39;151.2;0;0;14938;False
+45017;Azután;Toledo;Castilla-La Mancha;39.784166666667;-5.1263888888889;286;139.99;215.7;0;0;11703;False
+45018;Barcience;Toledo;Castilla-La Mancha;39.983055555556;-4.2338888888889;1110;66.0;144.5;1;0;10752;False
+45019;Bargas;Toledo;Castilla-La Mancha;39.94;-4.0194444444444;11274;59.44;136.92;0;0;15272;False
+45020;Belvís de la Jara;Toledo;Castilla-La Mancha;39.759413888889;-4.9495361111111;1475;128.77;205.69;0;0;13341;False
+45021;Borox;Toledo;Castilla-La Mancha;40.069722222222;-3.74;4306;38.73;112.04;0;0;12139;False
+45022;Buenaventura;Toledo;Castilla-La Mancha;40.178888888889;-4.8513888888889;386;100.88;171.67;0;0;13352;False
+45023;Burguillos de Toledo;Toledo;Castilla-La Mancha;39.796666666667;-3.9913888888889;3872;73.18;149.05;0;0;14882;False
+45024;Burujón;Toledo;Castilla-La Mancha;39.901666666667;-4.3;1344;76.5;155.02;0;0;12016;False
+45025;Cabañas de la Sagra;Toledo;Castilla-La Mancha;40.004722222222;-3.9508333333333;2177;50.42;127.68;0;0;11655;False
+45026;Cabañas de Yepes;Toledo;Castilla-La Mancha;39.89;-3.5316666666667;316;60.38;123.39;0;0;13670;False
+45027;Cabezamesada;Toledo;Castilla-La Mancha;39.814722222222;-3.1002777777778;343;84.35;125.93;0;0;13676;False
+45028;Calera y Chozas;Toledo;Castilla-La Mancha;39.885277777778;-4.9825;4834;123.74;199.12;0;0;12173;False
+45029;Caleruela;Toledo;Castilla-La Mancha;39.873611111111;-5.2586111111111;203;145.33;219.09;0;0;13840;False
+45030;La Calzada de Oropesa;Toledo;Castilla-La Mancha;39.898055555556;-5.2786111111111;514;145.76;219.03;0;0;13195;False
+45031;Camarena;Toledo;Castilla-La Mancha;40.0875;-4.1175;4848;50.75;129.24;0;0;11741;False
+45032;Camarenilla;Toledo;Castilla-La Mancha;40.016111111111;-4.0711111111111;606;54.41;132.75;0;0;11931;False
+45033;El Campillo de la Jara;Toledo;Castilla-La Mancha;39.588333333333;-5.0577777777778;326;147.63;225.26;0;0;13780;False
+45034;Camuñas;Toledo;Castilla-La Mancha;39.428888888889;-3.4588888888889;1742;111.82;171.73;1;0;11583;False
+45035;Cardiel de los Montes;Toledo;Castilla-La Mancha;40.063611111111;-4.6569444444444;406;89.96;165.03;0;0;12395;False
+45036;Carmena;Toledo;Castilla-La Mancha;39.957777777778;-4.4011111111111;771;78.22;156.32;0;0;11757;False
+45037;El Carpio de Tajo;Toledo;Castilla-La Mancha;39.8875;-4.4544444444444;1948;86.82;165.09;0;0;12079;False
+45038;Carranque;Toledo;Castilla-La Mancha;40.170833333333;-3.8969444444444;5469;31.9;110.07;0;0;14934;False
+45039;Carriches;Toledo;Castilla-La Mancha;39.961666666667;-4.4577777777778;260;81.65;159.46;0;0;12491;False
+45040;El Casar de Escalona;Toledo;Castilla-La Mancha;40.046666666667;-4.5241666666667;2280;80.92;157.35;0;0;10479;False
+45041;Casarrubios del Monte;Toledo;Castilla-La Mancha;40.188055555556;-4.0394444444444;7424;38.2;116.52;1;0;12545;False
+45042;Casasbuenas;Toledo;Castilla-La Mancha;39.759166666667;-4.1269444444444;210;81.53;158.72;0;0;14239;False
+45043;Castillo de Bayuela;Toledo;Castilla-La Mancha;40.099444444444;-4.6841666666667;889;90.39;164.54;0;0;15222;False
+45045;Cazalegas;Toledo;Castilla-La Mancha;40.007777777778;-4.675;2195;94.21;170.04;0;0;10898;False
+45046;Cebolla;Toledo;Castilla-La Mancha;39.950555555556;-4.5686111111111;3270;89.94;167.22;1;0;10607;False
+45047;Cedillo del Condado;Toledo;Castilla-La Mancha;40.113888888889;-3.9255555555556;4525;38.6;116.57;0;0;12161;False
+45048;Los Cerralbos;Toledo;Castilla-La Mancha;39.983055555556;-4.5736111111111;452;88.25;165.15;0;0;12623;False
+45049;Cervera de los Montes;Toledo;Castilla-La Mancha;40.052777777778;-4.8102777777778;513;102.3;176.3;0;0;14040;False
+45050;Ciruelos;Toledo;Castilla-La Mancha;39.937222222222;-3.6152777777778;723;53.86;120.82;0;0;12231;False
+45051;Cobeja;Toledo;Castilla-La Mancha;40.025;-3.8577777777778;2719;45.5;121.43;0;0;11061;False
+45052;Cobisa;Toledo;Castilla-La Mancha;39.804722222222;-4.025;4550;73.36;149.77;0;0;18207;False
+45053;Consuegra;Toledo;Castilla-La Mancha;39.461944444444;-3.6063888888889;9767;106.51;170.91;1;0;12412;False
+45054;Corral de Almaguer;Toledo;Castilla-La Mancha;39.76;-3.1666666666667;5280;86.14;132.18;2;0;11699;False
+45055;Cuerva;Toledo;Castilla-La Mancha;39.663611111111;-4.2116666666667;1226;94.27;171.58;2;0;12857;False
+45056;Chozas de Canales;Toledo;Castilla-La Mancha;40.098333333333;-4.0427777777778;5044;45.65;124.15;0;0;9547;False
+45057;Chueca;Toledo;Castilla-La Mancha;39.7325;-3.9433333333333;252;78.79;153.27;0;0;13783;False
+45058;Domingo Pérez;Toledo;Castilla-La Mancha;39.976944444444;-4.5047222222222;418;83.81;161.22;0;0;10966;False
+45059;Dosbarrios;Toledo;Castilla-La Mancha;39.883055555556;-3.4811111111111;2228;62.3;122.9;1;0;12505;False
+45060;Erustes;Toledo;Castilla-La Mancha;39.957222222222;-4.4969444444444;220;84.59;162.22;1;0;11833;False
+45061;Escalona;Toledo;Castilla-La Mancha;40.170833333333;-4.4052777777778;3987;65.51;140.8;2;0;11700;False
+45062;Escalonilla;Toledo;Castilla-La Mancha;39.926388888889;-4.3494444444444;1545;77.38;155.79;0;0;11389;False
+45063;Espinoso del Rey;Toledo;Castilla-La Mancha;39.655;-4.7836111111111;420;125.03;203.23;0;0;13724;False
+45064;Esquivias;Toledo;Castilla-La Mancha;40.103055555556;-3.7647222222222;5833;35.28;109.89;1;0;13533;False
+45065;La Estrella;Toledo;Castilla-La Mancha;39.689444444444;-5.0919444444444;251;143.21;220.01;0;0;13714;False
+45066;Fuensalida;Toledo;Castilla-La Mancha;40.056388888889;-4.1988888888889;12669;58.1;136.47;0;0;11009;False
+45067;Gálvez;Toledo;Castilla-La Mancha;39.7025;-4.2758333333333;3044;93.18;171.13;0;0;13094;False
+45068;Garciotum;Toledo;Castilla-La Mancha;40.096944444444;-4.6455555555556;220;87.5;162.04;0;0;12512;False
+45069;Gerindote;Toledo;Castilla-La Mancha;39.967777777778;-4.3025;2828;71.29;149.69;0;0;11103;False
+45070;Guadamur;Toledo;Castilla-La Mancha;39.811388888889;-4.1491666666667;1796;77.26;154.98;1;0;14193;False
+45071;La Guardia;Toledo;Castilla-La Mancha;39.785833333333;-3.4772222222222;2200;72.76;133.27;1;0;12148;False
+45072;Las Herencias;Toledo;Castilla-La Mancha;39.870833333333;-4.9183333333333;821;119.79;195.76;0;0;12817;False
+45073;Herreruela de Oropesa;Toledo;Castilla-La Mancha;39.889166666667;-5.2447222222222;323;143.53;217.15;0;0;13782;False
+45074;Hinojosa de San Vicente;Toledo;Castilla-La Mancha;40.1025;-4.7230555555556;363;93.31;167.05;0;0;13895;False
+45075;Hontanar;Toledo;Castilla-La Mancha;39.615;-4.5;139;112.03;190.46;0;0;16243;False
+45076;Hormigos;Toledo;Castilla-La Mancha;40.097222222222;-4.4488888888889;1035;72.56;148.83;0;0;12176;False
+45077;Huecas;Toledo;Castilla-La Mancha;40.011388888889;-4.1952777777778;890;61.46;139.96;0;0;12700;False
+45078;Huerta de Valdecarábanos;Toledo;Castilla-La Mancha;39.860833333333;-3.6161111111111;1836;62.28;128.79;0;0;10745;False
+45079;La Iglesuela del Tiétar;Toledo;Castilla-La Mancha;40.233055555556;-4.7488888888889;448;90.95;161.12;0;0;11214;False
+45081;Illescas;Toledo;Castilla-La Mancha;40.122777777778;-3.8455555555556;33301;34.85;111.78;2;0;13821;False
+45082;Lagartera;Toledo;Castilla-La Mancha;39.9125;-5.2022222222222;1294;139.15;212.69;0;0;12531;False
+45083;Layos;Toledo;Castilla-La Mancha;39.777222222222;-4.0647222222222;931;77.48;154.16;1;0;16707;False
+45084;Lillo;Toledo;Castilla-La Mancha;39.721389;-3.304722;2519;84.45;137.53;1;0;11310;False
+45085;Lominchar;Toledo;Castilla-La Mancha;40.088611111111;-3.9630555555556;2989;42.63;120.74;0;0;11332;False
+45086;Lucillos;Toledo;Castilla-La Mancha;39.986666666667;-4.6125;666;90.82;167.41;0;0;11702;False
+45087;Madridejos;Toledo;Castilla-La Mancha;39.465833333333;-3.5297222222222;10088;106.79;168.93;1;0;12509;False
+45088;Magán;Toledo;Castilla-La Mancha;39.96;-3.9319444444444;4384;54.38;130.92;0;0;11662;False
+45089;Malpica de Tajo;Toledo;Castilla-La Mancha;39.9;-4.5494444444444;1655;92.04;169.85;0;0;12871;False
+45090;Manzaneque;Toledo;Castilla-La Mancha;39.635555555556;-3.7916666666667;407;87.21;157.57;1;0;12192;False
+45091;Maqueda;Toledo;Castilla-La Mancha;40.064722222222;-4.3716666666667;548;68.92;146.27;4;0;12296;False
+45092;Marjaliza;Toledo;Castilla-La Mancha;39.561388888889;-3.9341666666667;258;97.14;169.98;0;0;12931;False
+45093;Marrupe;Toledo;Castilla-La Mancha;40.089444444444;-4.7938888888889;166;99.44;172.84;0;0;12469;False
+45094;Mascaraque;Toledo;Castilla-La Mancha;39.717777777778;-3.8133333333333;441;78.3;149.87;0;0;14472;False
+45095;La Mata;Toledo;Castilla-La Mancha;39.943611111111;-4.4380555555556;910;81.63;159.66;1;0;10835;False
+45096;Mazarambroz;Toledo;Castilla-La Mancha;39.692777777778;-4.0175;1251;84.84;160.18;1;0;13521;False
+45097;Mejorada;Toledo;Castilla-La Mancha;40.009722222222;-4.8819444444444;1387;109.83;184.04;0;0;12304;False
+45098;Menasalbas;Toledo;Castilla-La Mancha;39.636111111111;-4.2858333333333;2465;99.98;177.66;1;0;15088;False
+45099;Méntrida;Toledo;Castilla-La Mancha;40.234444444444;-4.195;6495;46.34;122.51;1;0;12120;False
+45100;Mesegar de Tajo;Toledo;Castilla-La Mancha;39.9275;-4.5025;199;87.01;164.84;0;0;12586;False
+45101;Miguel Esteban;Toledo;Castilla-La Mancha;39.528055555556;-3.0783333333333;4751;112.28;157.8;0;0;11811;False
+45102;Mocejón;Toledo;Castilla-La Mancha;39.936944444444;-3.9194444444444;5188;56.43;132.52;0;0;12338;False
+45104;Montearagón;Toledo;Castilla-La Mancha;39.964166666667;-4.6341666666667;598;93.72;170.43;0;0;12047;False
+45105;Montesclaros;Toledo;Castilla-La Mancha;40.104444444444;-4.9377777777778;377;110.34;182.23;0;0;14363;False
+45106;Mora;Toledo;Castilla-La Mancha;39.683223;-3.7727849;10064;81.79;152.05;1;0;12170;False
+45107;Nambroca;Toledo;Castilla-La Mancha;39.794444444444;-3.9427777777778;5263;72.14;147.19;0;0;15357;False
+45108;La Nava de Ricomalillo;Toledo;Castilla-La Mancha;39.650277777778;-4.9905555555556;514;138.83;216.35;0;0;12981;False
+45109;Navahermosa;Toledo;Castilla-La Mancha;39.636666666667;-4.4855555555556;3587;109.37;187.81;0;0;12904;False
+45110;Navalcán;Toledo;Castilla-La Mancha;40.068055555556;-5.0927777777778;1859;124.13;195.61;0;0;12597;False
+45112;Los Navalmorales;Toledo;Castilla-La Mancha;39.728611111111;-4.6447222222222;2074;110.78;189.09;0;0;12608;False
+45113;Los Navalucillos;Toledo;Castilla-La Mancha;39.671388888889;-4.6425;1889;115.16;193.61;0;0;13401;False
+45114;Navamorcuende;Toledo;Castilla-La Mancha;40.154722222222;-4.7897222222222;581;96.64;168.58;1;0;15152;False
+45115;Noblejas;Toledo;Castilla-La Mancha;39.9775;-3.4388888888889;3998;53.78;111.82;0;0;13025;False
+45116;Noez;Toledo;Castilla-La Mancha;39.741944444444;-4.1838888888889;1058;85.46;163.02;0;0;12512;False
+45117;Nombela;Toledo;Castilla-La Mancha;40.154166666667;-4.5069444444444;904;74.15;148.78;1;0;11232;False
+45118;Novés;Toledo;Castilla-La Mancha;40.048333333333;-4.2705555555556;3564;63.22;141.34;0;0;11353;False
+45119;Numancia de la Sagra;Toledo;Castilla-La Mancha;40.075555555556;-3.855;5674;40.07;116.58;0;0;11557;False
+45120;Nuño Gómez;Toledo;Castilla-La Mancha;40.113611111111;-4.6211111111111;178;84.85;159.27;0;0;13597;False
+45121;Ocaña;Toledo;Castilla-La Mancha;39.956944444444;-3.4966666666667;15560;54.08;115.4;6;1;11122;False
+45122;Olías del Rey;Toledo;Castilla-La Mancha;39.943333333333;-3.9877777777778;9174;57.93;135.09;0;0;16872;False
+45123;Ontígola;Toledo;Castilla-La Mancha;40.005555555556;-3.5730555555556;5101;47.06;112.44;0;0;15072;False
+45124;Orgaz;Toledo;Castilla-La Mancha;39.646666666667;-3.8772222222222;2639;86.91;159.33;1;1;13056;False
+45125;Oropesa;Toledo;Castilla-La Mancha;39.919166666667;-5.1777777777778;2587;136.95;210.55;4;0;13184;False
+45126;Otero;Toledo;Castilla-La Mancha;39.999166666667;-4.5127777777778;436;82.95;160.07;0;0;10556;False
+45127;Palomeque;Toledo;Castilla-La Mancha;40.119444444444;-3.9611111111111;1213;39.64;117.93;0;0;12473;False
+45128;Pantoja;Toledo;Castilla-La Mancha;40.041666666667;-3.8327777777778;3536;43.14;118.74;0;0;11970;False
+45129;Paredes de Escalona;Toledo;Castilla-La Mancha;40.205555555556;-4.4288888888889;133;65.84;140.05;0;0;16499;False
+45130;Parrillas;Toledo;Castilla-La Mancha;40.060833333333;-5.0627777777778;323;121.98;193.83;0;0;14646;False
+45131;Pelahustán;Toledo;Castilla-La Mancha;40.177222222222;-4.5977777777778;335;80.39;153.57;0;0;12204;False
+45132;Pepino;Toledo;Castilla-La Mancha;40.031388888889;-4.8033333333333;3421;102.74;177.19;0;0;17325;False
+45133;Polán;Toledo;Castilla-La Mancha;39.788333333333;-4.1666666666667;3941;80.23;157.94;0;0;12827;False
+45134;Portillo de Toledo;Toledo;Castilla-La Mancha;40.059444444444;-4.2238888888889;2384;59.42;137.69;0;0;11961;False
+45135;La Puebla de Almoradiel;Toledo;Castilla-La Mancha;39.5988544;-3.1173215;4950;103.76;149.95;0;0;11516;False
+45136;La Puebla de Montalbán;Toledo;Castilla-La Mancha;39.872222222222;-4.3588888888889;8144;82.29;160.79;3;1;12194;False
+45137;La Pueblanueva;Toledo;Castilla-La Mancha;39.914444444444;-4.6763888888889;2139;99.78;176.77;0;0;11592;False
+45138;El Puente del Arzobispo;Toledo;Castilla-La Mancha;39.8025;-5.1719444444444;1143;142.34;217.58;0;0;12796;False
+45140;Pulgar;Toledo;Castilla-La Mancha;39.694722222222;-4.1522222222222;1608;88.92;165.91;0;0;12483;False
+45141;Quero;Toledo;Castilla-La Mancha;39.508055555556;-3.2469444444444;1006;108.29;160.59;0;0;12217;False
+45142;Quintanar de la Orden;Toledo;Castilla-La Mancha;39.595833333333;-3.0469444444444;11355;107.06;150.31;0;0;11896;False
+45143;Quismondo;Toledo;Castilla-La Mancha;40.105277777778;-4.3236111111111;1857;63.0;140.21;0;0;11064;False
+45144;El Real de San Vicente;Toledo;Castilla-La Mancha;40.139166666667;-4.6902777777778;966;89.23;162.44;1;0;13026;False
+45145;Recas;Toledo;Castilla-La Mancha;40.052777777778;-3.9847222222222;5037;47.0;125.03;0;0;11041;False
+45146;Retamoso de la Jara;Toledo;Castilla-La Mancha;39.741944444444;-4.7538888888889;109;116.7;194.62;0;0;15636;False
+45147;Rielves;Toledo;Castilla-La Mancha;39.959166666667;-4.1925;900;65.7;144.2;0;0;12517;False
+45148;Robledo del Mazo;Toledo;Castilla-La Mancha;39.609166666667;-4.905;249;136.15;214.19;1;0;15272;False
+45149;El Romeral;Toledo;Castilla-La Mancha;39.706111111111;-3.4325;518;82.33;141.05;0;0;13725;False
+45150;San Bartolomé de las Abiertas;Toledo;Castilla-La Mancha;39.83;-4.7155555555556;637;108.0;185.52;0;0;12055;False
+45151;San Martín de Montalbán;Toledo;Castilla-La Mancha;39.701944444444;-4.3872222222222;778;98.52;176.89;2;0;12796;False
+45153;San Pablo de los Montes;Toledo;Castilla-La Mancha;39.545555555556;-4.3280555555556;1627;110.54;188.03;0;0;13326;False
+45154;San Román de los Montes;Toledo;Castilla-La Mancha;40.071388888889;-4.7313888888889;2191;95.33;169.62;0;0;15241;False
+45155;Santa Ana de Pusa;Toledo;Castilla-La Mancha;39.763611111111;-4.7158333333333;345;112.66;190.61;0;0;15482;False
+45156;Santa Cruz de la Zarza;Toledo;Castilla-La Mancha;39.976666666667;-3.1908333333333;4180;65.52;108.26;2;0;12727;False
+45157;Santa Cruz del Retamar;Toledo;Castilla-La Mancha;40.120555555556;-4.2380555555556;4194;56.06;133.73;0;0;12153;False
+45158;Santa Olalla;Toledo;Castilla-La Mancha;40.023611111111;-4.4358333333333;3571;76.02;153.39;0;0;11357;False
+45159;Sartajada;Toledo;Castilla-La Mancha;40.211388888889;-4.7913888888889;104;95.03;165.45;0;0;13103;False
+45160;Segurilla;Toledo;Castilla-La Mancha;40.019722222222;-4.8655555555556;1412;108.1;182.26;0;0;13302;False
+45161;Seseña;Toledo;Castilla-La Mancha;40.105;-3.7022222222222;30907;34.68;107.05;1;0;12238;False
+45162;Sevilleja de la Jara;Toledo;Castilla-La Mancha;39.573611111111;-4.9644444444444;635;142.58;220.59;0;0;14598;False
+45163;Sonseca;Toledo;Castilla-La Mancha;39.6797915;-3.9776083;11452;85.22;159.82;2;0;12977;False
+45164;Sotillo de las Palomas;Toledo;Castilla-La Mancha;40.105277777778;-4.8263888888889;184;101.39;174.17;0;0;13984;False
+45165;Talavera de la Reina;Toledo;Castilla-La Mancha;39.966666666667;-4.8333333333333;83803;108.24;183.51;13;1;12645;False
+45166;Tembleque;Toledo;Castilla-La Mancha;39.694722222222;-3.5041666666667;1992;82.07;143.66;2;1;12486;False
+45167;El Toboso;Toledo;Castilla-La Mancha;39.518055555556;-2.9980555555556;1702;116.63;159.1;2;0;12181;False
+45168;Toledo;Toledo;Castilla-La Mancha;39.866666666667;-4.0333333333333;87216;67.3;144.34;105;2;17525;False
+45169;Torralba de Oropesa;Toledo;Castilla-La Mancha;39.933333333333;-5.1533333333333;186;134.4;207.94;1;0;12764;False
+45171;La Torre de Esteban Hambrán;Toledo;Castilla-La Mancha;40.168611111111;-4.2186111111111;1946;51.68;128.87;0;0;12697;False
+45172;Torrico;Toledo;Castilla-La Mancha;39.828333333333;-5.2233333333333;688;144.85;219.46;0;0;12392;False
+45173;Torrijos;Toledo;Castilla-La Mancha;39.983333333333;-4.2813888888889;14307;68.8;147.2;3;0;12636;False
+45174;Totanés;Toledo;Castilla-La Mancha;39.711388888889;-4.2266666666667;361;90.2;167.89;0;0;14228;False
+45175;Turleque;Toledo;Castilla-La Mancha;39.602777777778;-3.6113888888889;702;90.87;155.93;1;0;12852;False
+45176;Ugena;Toledo;Castilla-La Mancha;40.157777777778;-3.8769444444444;5988;32.35;110.19;0;0;13974;False
+45177;Urda;Toledo;Castilla-La Mancha;39.413888888889;-3.7216666666667;2454;111.54;178.78;0;0;11767;False
+45179;Valdeverdeja;Toledo;Castilla-La Mancha;39.798888888889;-5.2466666666667;598;148.14;222.98;0;0;11331;False
+45180;Valmojado;Toledo;Castilla-La Mancha;40.204444444444;-4.0911111111111;4898;40.48;118.28;0;0;12614;False
+45181;Velada;Toledo;Castilla-La Mancha;39.978055555556;-4.9730555555556;2899;118.35;192.42;1;0;11596;False
+45182;Las Ventas con Peña Aguilera;Toledo;Castilla-La Mancha;39.612777777778;-4.2286111111111;1090;99.97;177.11;1;0;13055;False
+45183;Las Ventas de Retamosa;Toledo;Castilla-La Mancha;40.155;-4.1122222222222;4206;45.28;123.45;0;0;12458;False
+45184;Las Ventas de San Julián;Toledo;Castilla-La Mancha;40.008333333333;-5.2933333333333;239;142.44;213.7;0;0;12209;False
+45185;Villacañas;Toledo;Castilla-La Mancha;39.615833333333;-3.3397222222222;9411;94.31;149.57;0;0;11886;False
+45186;La Villa de Don Fadrique;Toledo;Castilla-La Mancha;39.615;-3.2233333333333;3519;98.1;148.57;0;0;11595;False
+45187;Villafranca de los Caballeros;Toledo;Castilla-La Mancha;39.426111111111;-3.3575;4884;114.05;170.67;0;0;12536;False
+45188;Villaluenga de la Sagra;Toledo;Castilla-La Mancha;40.030277777778;-3.9102777777778;4308;46.44;123.38;0;0;13066;False
+45189;Villamiel de Toledo;Toledo;Castilla-La Mancha;39.981111111111;-4.1258333333333;1097;60.29;138.7;0;0;12701;False
+45190;Villaminaya;Toledo;Castilla-La Mancha;39.711944444444;-3.8711111111111;518;79.67;152.53;1;0;14700;False
+45191;Villamuelas;Toledo;Castilla-La Mancha;39.817222222222;-3.7322222222222;587;66.73;136.96;0;0;13277;False
+45192;Villanueva de Alcardete;Toledo;Castilla-La Mancha;39.673333333333;-3.0127777777778;2910;101.45;141.79;0;0;12010;False
+45193;Villanueva de Bogas;Toledo;Castilla-La Mancha;39.722222222222;-3.6558333333333;657;77.35;144.45;0;0;13481;False
+45195;Villarrubia de Santiago;Toledo;Castilla-La Mancha;39.983611111111;-3.3686111111111;2583;55.95;109.73;0;0;13021;False
+45196;Villaseca de la Sagra;Toledo;Castilla-La Mancha;39.958055555556;-3.8819444444444;1910;53.23;128.85;3;0;12982;False
+45197;Villasequilla;Toledo;Castilla-La Mancha;39.877222222222;-3.7294444444444;2673;60.05;130.76;0;0;13301;False
+45198;Villatobas;Toledo;Castilla-La Mancha;39.901111111111;-3.3213888888889;2964;65.91;117.98;0;0;11151;False
+45199;El Viso de San Juan;Toledo;Castilla-La Mancha;40.141666666667;-3.9172222222222;6380;35.57;113.69;0;0;12583;False
+45200;Los Yébenes;Toledo;Castilla-La Mancha;39.578888888889;-3.8694444444444;5787;94.25;165.95;0;0;13162;False
+45201;Yeles;Toledo;Castilla-La Mancha;40.122222222222;-3.8058333333333;6514;33.9;109.95;0;0;11651;False
+45202;Yepes;Toledo;Castilla-La Mancha;39.9;-3.6288888888889;5820;57.83;125.1;1;0;12337;False
+45203;Yuncler;Toledo;Castilla-La Mancha;40.040555555556;-3.9036111111111;5275;45.16;122.12;0;0;11447;False
+45204;Yunclillos;Toledo;Castilla-La Mancha;40.021666666667;-3.9863888888889;819;50.08;127.89;0;0;13984;False
+45205;Yuncos;Toledo;Castilla-La Mancha;40.086666666667;-3.8722222222222;13189;39.41;116.38;0;0;11647;False
+45901;Santo Domingo-Caudilla;Toledo;Castilla-La Mancha;40.011944444444;-4.3255555555556;1299;69.41;147.51;0;0;11869;False
+45111;Navalmoralejo;Toledo;Castilla-La Mancha;39.739166666667;-5.1433333333333;56;143.83;219.92;0;0;12801;True
+45080;Illán de Vacas;Toledo;Castilla-La Mancha;39.969444444444;-4.5575;8;87.96;165.12;0;0;12801;True
+45194;Villarejo de Montalbán;Toledo;Castilla-La Mancha;39.768333333333;-4.5725;83;103.27;181.63;0;0;12801;True
+45170;Torrecilla de la Jara;Toledo;Castilla-La Mancha;39.703055555556;-4.7741666666667;227;120.84;198.88;0;0;12801;True
+47025;Brahojos de Medina;Valladolid;Castilla y León;41.231111111111;-5.0430555555556;96;144.57;166.81;0;0;15771;False
+47030;Campaspero;Valladolid;Castilla y León;41.491666666667;-4.1944444444444;1001;126.42;110.54;0;0;15410;False
+47031;El Campillo;Valladolid;Castilla y León;41.257777777778;-5.0141666666667;204;144.57;164.99;0;0;15782;False
+47032;Camporredondo;Valladolid;Castilla y León;41.47374;-4.50527;143;135.44;132.18;0;0;25768;False
+47033;Canalejas de Peñafiel;Valladolid;Castilla y León;41.524722222222;-4.115;248;127.94;107.19;0;0;14905;False
+47035;Carpio;Valladolid;Castilla y León;41.2126514;-5.10906;923;147.71;171.9;1;0;14144;False
+47038;Castrillo de Duero;Valladolid;Castilla y León;41.575555555556;-4.0141666666667;108;131.45;104.24;1;0;17129;False
+47049;Cervillego de la Cruz;Valladolid;Castilla y León;41.186666666667;-4.9491666666667;87;135.35;158.23;0;0;15771;False
+47053;Cogeces de Íscar;Valladolid;Castilla y León;41.405833333333;-4.5447222222222;143;130.72;132.11;1;0;14739;False
+47054;Cogeces del Monte;Valladolid;Castilla y León;41.511111111111;-4.3161111111111;640;132.1;120.29;1;0;15779;False
+47056;Corrales de Duero;Valladolid;Castilla y León;41.672222222222;-4.0477777777778;104;142.54;113.65;0;0;17014;False
+47059;Curiel de Duero;Valladolid;Castilla y León;41.639166666667;-4.1;111;139.92;114.28;2;0;17554;False
+47063;Fompedraza;Valladolid;Castilla y León;41.536111111111;-4.1458333333333;113;129.87;110.01;0;0;16107;False
+47065;Fresno el Viejo;Valladolid;Castilla y León;41.19826;-5.14228;825;149.03;174.4;1;0;13736;False
+47067;Fuente el Sol;Valladolid;Castilla y León;41.175555555556;-4.9352777777778;150;133.67;156.89;1;0;16455;False
+47068;Fuente-Olmedo;Valladolid;Castilla y León;41.243333333333;-4.6472222222222;42;121.44;134.69;0;0;17014;False
+47074;Hornillos de Eresma;Valladolid;Castilla y León;41.367222222222;-4.7177777777778;182;135.77;144.17;2;0;16567;False
+47075;Íscar;Valladolid;Castilla y León;41.361545;-4.533944;6493;126.12;129.48;2;0;13513;False
+47077;Langayo;Valladolid;Castilla y León;41.569444444444;-4.1977777777778;246;134.7;115.69;0;0;15747;False
+47078;Lomoviejo;Valladolid;Castilla y León;41.148888888889;-4.9172222222222;155;130.64;154.97;0;0;16527;False
+47079;Llano de Olmedo;Valladolid;Castilla y León;41.266944444444;-4.6144444444444;49;121.68;132.69;0;0;17014;False
+47080;Manzanillo;Valladolid;Castilla y León;41.58932;-4.2081;48;137.07;117.69;0;0;17014;False
+47082;Matapozuelos;Valladolid;Castilla y León;41.4140831;-4.790388;977;143.65;151.59;1;0;14271;False
+47085;Medina del Campo;Valladolid;Castilla y León;41.3085254;-4.9150523;20215;142.16;158.16;8;1;13847;False
+47090;Mojados;Valladolid;Castilla y León;41.4305877;-4.664366;3415;138.64;142.39;0;0;14491;False
+47093;Montemayor de Pililla;Valladolid;Castilla y León;41.5090909;-4.4593002;837;137.03;130.55;0;0;16218;False
+47095;Moraleja de las Panaderas;Valladolid;Castilla y León;41.276388888889;-4.8247222222222;42;134.27;149.98;0;0;15771;False
+47100;Muriel de Zapardiel;Valladolid;Castilla y León;41.122222222222;-4.8425;106;123.9;148.39;1;0;15659;False
+47102;Nueva Villa de las Torres;Valladolid;Castilla y León;41.267777777778;-5.0563888888889;265;147.99;168.67;1;0;16957;False
+47103;Olivares de Duero;Valladolid;Castilla y León;41.6376386;-4.3649425;328;146.64;131.39;1;0;13714;False
+47104;Olmedo;Valladolid;Castilla y León;41.2870983;-4.68669;3592;127.28;139.1;3;0;14635;False
+47106;Olmos de Peñafiel;Valladolid;Castilla y León;41.571944444444;-4.0425;35;131.55;105.75;1;0;17014;False
+47110;La Parrilla;Valladolid;Castilla y León;41.536111111111;-4.5302777777778;471;142.5;137.18;0;0;15181;False
+47111;La Pedraja de Portillo;Valladolid;Castilla y León;41.471388888889;-4.6469444444444;1186;141.52;142.79;0;0;15213;False
+47112;Pedrajas de San Esteban;Valladolid;Castilla y León;41.3419664;-4.5807181;3434;126.57;132.43;0;0;13409;False
+47114;Peñafiel;Valladolid;Castilla y León;41.5975136;-4.1227931;5143;135.91;112.69;5;1;14606;False
+47116;Pesquera de Duero;Valladolid;Castilla y León;41.642777777778;-4.1575;403;141.53;118.14;0;0;18687;False
+47118;Piñel de Abajo;Valladolid;Castilla y León;41.674444444444;-4.1472222222222;165;144.7;119.82;0;0;19419;False
+47119;Piñel de Arriba;Valladolid;Castilla y León;41.699444444444;-4.1277777777778;81;146.98;120.53;0;0;17014;False
+47122;Portillo;Valladolid;Castilla y León;41.4787706;-4.5887736;2377;139.53;138.71;2;0;15799;False
+47123;Pozal de Gallinas;Valladolid;Castilla y León;41.318333333333;-4.8361111111111;556;138.26;152.06;1;0;13853;False
+47124;Pozaldez;Valladolid;Castilla y León;41.3721132;-4.8446431;503;143.11;154.41;3;0;14698;False
+47126;Puras;Valladolid;Castilla y León;41.183611111111;-4.6491666666667;44;116.64;133.45;0;0;17014;False
+47127;Quintanilla de Arriba;Valladolid;Castilla y León;41.620277777778;-4.2155555555556;161;140.54;120.28;0;0;13896;False
+47129;Quintanilla de Onésimo;Valladolid;Castilla y León;41.627222222222;-4.3636111111111;1043;145.53;130.64;0;0;14882;False
+47131;Rábano;Valladolid;Castilla y León;41.532777777778;-4.0605555555556;169;127.65;104.13;0;0;16538;False
+47132;Ramiro;Valladolid;Castilla y León;41.228611111111;-4.7861111111111;44;128.24;145.66;0;0;17014;False
+47137;Roturas;Valladolid;Castilla y León;41.667777777778;-4.1188888888889;26;143.39;117.58;0;0;17014;False
+47138;Rubí de Bracamonte;Valladolid;Castilla y León;41.215277777778;-4.9219444444444;207;135.62;156.53;0;0;16176;False
+47141;Salvador de Zapardiel;Valladolid;Castilla y León;41.116666666667;-4.8747222222222;99;125.63;151.0;0;0;15771;False
+47143;San Llorente;Valladolid;Castilla y León;41.686944444444;-4.0647222222222;93;144.43;115.81;0;0;17014;False
+47145;San Miguel del Arroyo;Valladolid;Castilla y León;41.442222222222;-4.4575;641;130.42;127.08;0;0;15995;False
+47147;San Pablo de la Moraleja;Valladolid;Castilla y León;41.160277777778;-4.7775;113;122.51;143.58;0;0;13630;False
+47154;Santibáñez de Valcorba;Valladolid;Castilla y León;41.57;-4.4513888888889;195;142.76;133.31;0;0;16931;False
+47156;San Vicente del Palacio;Valladolid;Castilla y León;41.219166666667;-4.8513888888889;155;131.48;150.81;0;0;13943;False
+47157;Sardón de Duero;Valladolid;Castilla y León;41.609166666667;-4.4336111111111;600;146.04;134.35;1;0;15284;False
+47170;Torre de Peñafiel;Valladolid;Castilla y León;41.536388888889;-4.0886111111111;57;128.61;106.22;0;0;17014;False
+47172;Torrescárcela;Valladolid;Castilla y León;41.484444444444;-4.3180555555556;162;129.44;118.93;0;0;14576;False
+47173;Traspinedo;Valladolid;Castilla y León;41.575833333333;-4.4722222222222;1308;144.11;135.13;0;0;14924;False
+47175;Tudela de Duero;Valladolid;Castilla y León;41.5846943;-4.5802535;8861;149.25;143.41;1;0;15026;False
+47179;Valbuena de Duero;Valladolid;Castilla y León;41.6425;-4.2911111111111;385;144.92;126.77;1;0;18019;False
+47180;Valdearcos de la Vega;Valladolid;Castilla y León;41.642777777778;-4.0475;56;139.33;111.35;0;0;17014;False
+47182;Valdestillas;Valladolid;Castilla y León;41.4768774;-4.7707764;1634;148.07;152.54;0;0;13511;False
+47189;Velascálvaro;Valladolid;Castilla y León;41.23028;-4.97242;156;139.93;160.98;0;0;15786;False
+47192;Ventosa de la Cuesta;Valladolid;Castilla y León;41.4125;-4.8311111111111;110;145.71;154.73;0;0;13958;False
+47194;Viloria;Valladolid;Castilla y León;41.445392;-4.3827406;338;127.81;121.63;0;0;14124;False
+47228;Villaverde de Medina;Valladolid;Castilla y León;41.30687;-5.02625;497;148.88;167.14;1;0;12720;False
+47232;La Zarza;Valladolid;Castilla y León;41.261388888889;-4.7708333333333;109;129.92;145.21;0;0;16240;False
+47002;Aguasal;Valladolid;Castilla y León;41.275277777778;-4.6533333333333;18;124.47;136.07;0;0;17014;False
+47011;Ataquines;Valladolid;Castilla y León;41.182777777778;-4.8025;580;125.74;146.05;0;0;15212;False
+47006;Aldea de San Miguel;Valladolid;Castilla y León;41.460277777778;-4.6169444444444;212;139.09;140.01;0;0;15412;False
+47008;Almenara de Adaja;Valladolid;Castilla y León;41.213611111111;-4.6769444444444;24;120.66;136.38;0;0;17014;False
+47007;Aldeamayor de San Martín;Valladolid;Castilla y León;41.5118819;-4.6394309;6290;144.91;144.09;1;0;15818;False
+47005;Alcazarén;Valladolid;Castilla y León;41.369722222222;-4.6763888888889;623;133.84;140.98;1;0;13327;False
+47087;Megeces;Valladolid;Castilla y León;41.407222222222;-4.5666666666667;419;131.86;133.86;0;0;15841;True
+47012;Bahabón;Valladolid;Castilla y León;41.481388888889;-4.2816666666667;97;127.94;116.13;0;0;17014;False
+47020;Bobadilla del Campo;Valladolid;Castilla y León;41.204444444444;-5.0213888888889;279;141.31;164.51;0;0;16810;False
+47021;Bocigas;Valladolid;Castilla y León;41.228611111111;-4.6811111111111;75;122.12;137.08;0;0;17014;False
+47022;Bocos de Duero;Valladolid;Castilla y León;41.624444444444;-4.0675;79;137.7;111.18;0;0;17014;False

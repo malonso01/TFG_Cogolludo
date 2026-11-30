@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+_obsoletos/
+*.pyc
+
+data/padron_municipios.csv
+data/raw/municipio/demografia/demografia_adrh.csv
