@@ -12,10 +12,10 @@ from sqlalchemy import create_engine
 class DescargadorClima:
     BASE = "https://opendata.aemet.es/opendata/api"
     ENDPOINT = "/valores/climatologicos/diarios/datos/fechaini/{ini}/fechafin/{fin}/estacion/{idema}"
-    COLUMNAS = ["fecha", "indicativo", "nombre", "provincia", "altitud", "tmed", "prec", "tmin", "tmax"]
+    COLUMNAS = ["fecha", "indicativo", "nombre", "provincia", "altitud", "tmed", "prec", "tmin", "tmax", "sol"]
     PAUSA = 3  # segundos entre peticiones (AEMET limita las peticiones por minuto)
 
-    def __init__(self, ruta_salida, inicio="2022-01-01", fin="2025-12-31"):
+    def __init__(self, ruta_salida, inicio="2019-01-01", fin="2026-10-31"):
         self.ruta_salida = Path(ruta_salida)
         self.clave = os.environ["AEMET_API_KEY"]
         self.inicio, self.fin = pd.Timestamp(inicio), pd.Timestamp(fin)

@@ -1,0 +1,1422 @@
+﻿codigo_ine;municipio;cluster_A;cluster_B;cluster_C
+05001;Adanero;1;2;1
+05002;La Adrada;0;1;1
+05005;Albornos;1;2;0
+05007;Aldeanueva de Santa Cruz;1;2;0
+05008;Aldeaseca;1;2;1
+05010;La Aldehuela;1;2;0
+05012;Amavida;1;2;0
+05013;El Arenal;1;2;1
+05014;Arenas de San Pedro;0;1;1
+05015;Arevalillo;1;2;0
+05016;Arévalo;2;0;2
+05017;Aveinte;1;2;0
+05018;Avellaneda;1;2;0
+05019;Ávila;2;0;2
+05022;El Barraco;0;1;1
+05023;Barromán;1;2;0
+05025;Becedillas;1;2;0
+05026;Bercial de Zapardiel;1;2;0
+05027;Las Berlanas;1;2;0
+05029;Bernuy-Zapardiel;1;2;0
+05030;Berrocalejo de Aragona;1;2;0
+05033;Blascomillán;1;2;0
+05034;Blasconuño de Matacabras;1;2;0
+05035;Blascosancho;1;2;0
+05036;El Bohodón;1;2;0
+05037;Bohoyo;1;2;0
+05038;Bonilla de la Sierra;2;0;0
+05039;Brabos;1;2;0
+05040;Bularros;1;2;0
+05041;Burgohondo;0;1;1
+05042;Cabezas de Alambre;1;2;0
+05043;Cabezas del Pozo;1;2;0
+05044;Cabezas del Villar;1;2;0
+05045;Cabizuela;1;2;0
+05046;Canales;1;2;0
+05047;Candeleda;0;1;1
+05048;Cantiveros;1;2;0
+05049;Cardeñosa;1;2;0
+05052;Casas del Puerto;1;2;0
+05053;Casasola;1;2;0
+05054;Casavieja;0;1;1
+05055;Casillas;0;1;1
+05056;Castellanos de Zapardiel;1;2;0
+05057;Cebreros;0;1;1
+05058;Cepeda la Mora;1;2;0
+05059;Cillán;1;2;0
+05060;Cisla;1;2;0
+05061;La Colilla;1;1;1
+05062;Collado de Contreras;1;2;0
+05063;Collado del Mirón;1;2;0
+05064;Constanzana;1;2;0
+05065;Crespos;1;2;0
+05066;Cuevas del Valle;1;2;1
+05067;Chamartín;1;2;0
+05069;Donjimeno;1;2;0
+05070;Donvidas;1;2;0
+05072;Espinosa de los Caballeros;1;2;0
+05073;Flores de Ávila;1;2;0
+05074;Fontiveros;1;2;1
+05075;Fresnedilla;1;2;0
+05076;El Fresno;0;1;1
+05077;Fuente el Saúz;1;2;1
+05078;Fuentes de Año;1;2;0
+05079;Gallegos de Altamiros;1;2;0
+05080;Gallegos de Sobrinos;1;2;0
+05081;Garganta del Villar;1;2;0
+05082;Gavilanes;0;1;1
+05083;Gemuño;1;2;0
+05086;Gimialcón;1;2;0
+05087;Gotarrendura;1;2;0
+05088;Grandes y San Martín;1;2;0
+05089;Guisando;2;0;1
+05090;Gutierre-Muñoz;1;2;0
+05092;Hernansancho;1;2;0
+05093;Herradón de Pinares;0;1;1
+05094;Herreros de Suso;1;2;0
+05095;Higuera de las Dueñas;0;1;1
+05096;La Hija de Dios;1;2;0
+05097;La Horcajada;1;2;0
+05099;Horcajo de las Torres;1;2;0
+05100;El Hornillo;1;2;0
+05101;Hoyocasero;1;2;0
+05102;El Hoyo de Pinares;0;1;1
+05103;Hoyorredondo;1;2;0
+05104;Hoyos del Collado;1;2;0
+05105;Hoyos del Espino;1;2;0
+05106;Hoyos de Miguel Muñoz;1;2;0
+05107;Hurtumpascual;1;2;0
+05109;Langa;1;2;1
+05110;Lanzahíta;0;1;1
+05114;Madrigal de las Altas Torres;2;0;1
+05115;Maello;0;2;0
+05116;Malpartida de Corneja;1;2;0
+05117;Mamblas;1;2;0
+05118;Mancera de Arriba;1;2;0
+05119;Manjabálago y Ortigosa de Rioalmar;1;2;0
+05120;Marlín;1;2;0
+05121;Martiherrero;1;2;0
+05122;Martínez;1;2;0
+05123;Mediana de Voltoya;1;2;0
+05125;Mengamuñoz;1;2;0
+05126;Mesegar de Corneja;1;2;0
+05127;Mijares;0;2;1
+05128;Mingorría;1;2;0
+05129;El Mirón;1;2;0
+05130;Mironcillo;1;2;0
+05131;Mirueña de los Infanzones;1;2;0
+05132;Mombeltrán;0;1;1
+05133;Monsalupe;1;2;0
+05134;Moraleja de Matacabras;1;2;0
+05135;Muñana;1;2;0
+05136;Muñico;1;2;0
+05138;Muñogalindo;1;2;0
+05139;Muñogrande;1;2;0
+05140;Muñomer del Peco;1;2;1
+05141;Muñopepe;1;2;0
+05142;Muñosancho;1;2;0
+05143;Muñotello;1;2;0
+05145;Narrillos del Rebollar;1;2;0
+05147;Narros del Castillo;1;2;0
+05148;Narros del Puerto;1;2;0
+05149;Narros de Saldueña;1;2;0
+05151;Navacepedilla de Corneja;1;2;0
+05152;Nava de Arévalo;1;2;0
+05154;Navadijos;1;2;0
+05155;Navaescurial;1;2;0
+05156;Navahondilla;0;1;1
+05157;Navalacruz;1;2;0
+05158;Navalmoral;0;1;1
+05160;Navalosa;1;2;0
+05161;Navalperal de Pinares;0;1;1
+05162;Navalperal de Tormes;1;2;0
+05163;Navaluenga;0;1;1
+05164;Navaquesera;1;2;0
+05165;Navarredonda de Gredos;1;2;0
+05166;Navarredondilla;1;2;0
+05167;Navarrevisca;1;2;0
+05168;Las Navas del Marqués;0;1;2
+05169;Navatalgordo;1;2;0
+05172;Niharra;1;2;0
+05173;Ojos-Albos;1;2;0
+05174;Orbita;1;2;0
+05175;El Oso;1;2;0
+05176;Padiernos;1;2;0
+05177;Pajares de Adaja;1;2;0
+05178;Palacios de Goda;1;2;1
+05179;Papatrigo;1;2;1
+05180;El Parral;1;2;0
+05181;Pascualcobo;1;2;0
+05182;Pedro Bernardo;1;2;1
+05183;Pedro-Rodríguez;1;2;0
+05184;Peguerinos;0;1;1
+05185;Peñalba de Ávila;1;2;0
+05186;Piedrahíta;2;0;1
+05187;Piedralaves;0;1;1
+05188;Poveda;1;2;0
+05189;Poyales del Hoyo;1;1;1
+05190;Pozanco;1;2;0
+05191;Pradosegar;1;2;0
+05193;Rasueros;1;2;0
+05194;Riocabado;1;2;0
+05195;Riofrío;1;2;0
+05196;Rivilla de Barajas;1;2;0
+05197;Salobral;1;2;0
+05198;Salvadiós;1;2;0
+05200;San Bartolomé de Corneja;1;2;0
+05201;San Bartolomé de Pinares;0;2;0
+05204;Sanchidrián;0;1;1
+05205;Sanchorreja;1;2;0
+05206;San Esteban de los Patos;1;2;0
+05207;San Esteban del Valle;0;1;1
+05208;San Esteban de Zapardiel;1;2;0
+05209;San García de Ingelmos;1;2;0
+05210;San Juan de la Encinilla;1;2;0
+05211;San Juan de la Nava;0;2;1
+05212;San Juan del Molinillo;1;2;0
+05213;San Juan del Olmo;1;2;0
+05215;San Martín de la Vega del Alberche;1;2;0
+05216;San Martín del Pimpollar;1;2;0
+05217;San Miguel de Corneja;1;2;0
+05218;San Miguel de Serrezuela;1;2;0
+05219;San Pascual;1;2;0
+05220;San Pedro del Arroyo;1;2;1
+05221;Santa Cruz del Valle;1;2;1
+05222;Santa Cruz de Pinares;1;2;0
+05224;Santa María del Arroyo;1;2;0
+05225;Santa María del Berrocal;1;2;0
+05226;Santa María de los Caballeros;1;2;0
+05227;Santa María del Tiétar;0;1;1
+05228;Santiago del Collado;1;2;0
+05229;Santo Domingo de las Posadas;1;2;0
+05230;Santo Tomé de Zabarcos;1;2;0
+05231;San Vicente de Arévalo;1;2;1
+05232;La Serrada;1;2;0
+05233;Serranillos;1;2;0
+05234;Sigeres;1;2;0
+05235;Sinlabajos;1;2;0
+05237;Solana de Rioalmar;1;2;0
+05238;Solosancho;0;2;0
+05239;Sotalbo;1;2;0
+05240;Sotillo de la Adrada;0;1;1
+05241;El Tiemblo;0;1;1
+05242;Tiñosillos;1;1;1
+05243;Tolbaños;1;2;0
+05245;Tornadizos de Ávila;1;2;0
+05246;Tórtoles de la Sierra;1;2;0
+05247;La Torre;1;2;0
+05251;Vadillo de la Sierra;1;2;0
+05252;Valdecasa;1;2;0
+05253;Vega de Santa María;1;2;0
+05254;Velayos;1;2;1
+05256;Villaflor;1;2;0
+05257;Villafranca de la Sierra;1;2;0
+05258;Villanueva de Gómez;1;2;0
+05259;Villanueva del Aceral;1;2;0
+05260;Villanueva del Campillo;1;2;0
+05261;Villar de Corneja;1;2;0
+05262;Villarejo del Valle;1;2;1
+05263;Villatoro;1;2;0
+05264;Viñegra de Moraña;1;2;0
+05265;Vita;1;2;0
+05266;Zapardiel de la Cañada;1;2;0
+05267;Zapardiel de la Ribera;1;2;0
+05901;San Juan de Gredos;1;2;0
+05902;Santa María del Cubillo;0;2;0
+05903;Diego del Carpio;1;2;0
+05904;Santiago de Tormes;1;2;0
+05905;Villanueva de Ávila;1;2;0
+09003;Adrada de Haza;1;2;1
+09017;Anguix;1;2;1
+09018;Aranda de Duero;0;1;2
+09019;Arandilla;1;2;0
+09051;Berlangas de Roa;1;2;0
+09055;Brazacorta;1;2;0
+09065;Campillo de Aranda;1;2;0
+09085;Castrillo de la Vega;1;2;1
+09117;La Cueva de Roa;1;2;0
+09131;Fresnillo de las Dueñas;1;1;1
+09136;Fuentecén;1;2;1
+09137;Fuentelcésped;1;2;0
+09138;Fuentelisendo;1;2;0
+09139;Fuentemolinos;1;2;0
+09140;Fuentenebro;1;2;0
+09141;Fuentespina;1;1;1
+09152;Gumiel de Mercado;1;2;1
+09155;Haza;2;0;0
+09160;Hontangas;1;2;0
+09164;Hontoria de Valdearados;1;2;0
+09168;La Horra;1;2;0
+09170;Hoyales de Roa;1;2;0
+09199;Mambrilla de Castrejón;1;2;0
+09218;Milagros;1;2;0
+09228;Moradillo de Roa;1;2;0
+09229;Nava de Roa;1;2;0
+09253;Pardilla;1;2;0
+09256;Pedrosa de Duero;1;2;0
+09261;Peñaranda de Duero;2;0;1
+09279;Quemada;1;2;1
+09281;Quintana del Pidio;1;2;0
+09321;Roa;0;1;1
+09337;San Juan del Monte;1;2;1
+09339;San Martín de Rubiales;1;2;0
+09345;Santa Cruz de la Salceda;1;2;0
+09365;La Sequera de Haza;1;2;0
+09387;Torregalindo;1;2;0
+09400;Vadocondes;2;0;1
+09405;Valdezate;1;2;0
+09421;La Vid y Barrios;1;2;0
+09428;Villaescusa de Roa;1;2;0
+09438;Villalba de Duero;1;2;0
+09451;Villanueva de Gumiel;1;2;0
+09483;Zazuar;1;2;0
+13005;Alcázar de San Juan;0;1;2
+13006;Alcoba de los Montes;1;2;1
+13017;Anchuras;1;2;1
+13018;Arenas de San Juan;0;1;1
+13028;Campo de Criptana;0;1;1
+13036;Los Cortijos;1;2;1
+13039;Daimiel;0;1;1
+13040;Fernán Caballero;1;2;1
+13044;Fuente el Fresno;0;1;1
+13047;Herencia;0;1;1
+13049;Horcajo de los Montes;1;2;1
+13050;Las Labores;1;1;1
+13052;Malagón;0;1;1
+13060;Navas de Estena;1;2;1
+13061;Pedro Muñoz;0;1;1
+13065;Porzuna;0;1;1
+13070;Puerto Lápice;1;1;1
+13072;Retuerta del Bullaque;1;2;1
+13078;Socuéllamos;0;1;1
+13096;Villarrubia de los Ojos;0;1;1
+13097;Villarta de San Juan;0;1;1
+13901;El Robledo;1;1;1
+13903;Arenales de San Gregorio;1;1;1
+13904;Llanos del Caudillo;1;1;1
+16001;Abia de la Obispalía;1;2;0
+16002;El Acebrón;1;2;1
+16004;Albaladejo del Cuende;1;2;0
+16005;Albalate de las Nogueras;1;2;1
+16006;Albendea;1;2;1
+16007;La Alberca de Záncara;1;1;1
+16009;Alcantud;1;2;0
+16010;Alcázar del Rey;1;2;0
+16011;Alcohujate;1;2;0
+16012;Alconchel de la Estrella;1;2;0
+16015;La Almarcha;1;2;1
+16016;Almendros;1;2;0
+16018;Almonacid del Marquesado;1;2;1
+16019;Altarejos;1;2;0
+16020;Arandilla del Arroyo;1;2;0
+16022;Arcos de la Sierra;1;2;1
+16023;Chillarón de Cuenca;1;1;1
+16025;Arrancacepas;1;2;0
+16027;Barajas de Melo;0;1;1
+16030;Bascuñana de San Pedro;1;2;0
+16032;Belinchón;0;1;1
+16033;Belmonte;2;0;1
+16034;Belmontejo;1;2;0
+16035;Beteta;1;2;0
+16038;Buciegas;1;2;0
+16040;Buenache de la Sierra;1;2;0
+16041;Buendía;0;2;1
+16045;Canalejas del Arroyo;1;2;0
+16048;Cañamares;1;2;1
+16050;Cañaveras;1;2;1
+16051;Cañaveruelas;1;2;0
+16053;Cañizares;1;2;0
+16057;Carrascosa;1;2;0
+16058;Carrascosa de Haro;1;2;0
+16067;Castejón;1;2;0
+16070;Castillejo-Sierra;1;2;0
+16071;Castillo-Albaráñez;1;2;0
+16072;Castillo de Garcimuñoz;1;2;0
+16073;Cervera del Llano;1;2;1
+16078;Cuenca;2;0;1
+16079;Cueva del Hierro;1;2;0
+16083;Fresneda de Altarejos;1;2;0
+16084;Fresneda de la Sierra;1;2;0
+16085;La Frontera;1;2;0
+16086;Fuente de Pedro Naharro;0;1;1
+16087;Fuentelespino de Haro;1;2;0
+16091;Fuertescusa;1;2;0
+16094;Gascueña;1;2;0
+16099;La Hinojosa;1;2;0
+16100;Los Hinojosos;0;2;1
+16101;El Hito;1;2;0
+16103;Hontanaya;1;2;0
+16106;Horcajo de Santiago;0;1;1
+16108;Huelves;1;2;0
+16110;Huerta de la Obispalía;1;2;0
+16112;Huete;0;1;1
+16116;Lagunaseca;1;2;0
+16119;Leganiel;0;1;1
+16121;Las Majadas;1;2;0
+16122;Mariana;1;2;1
+16123;Masegosa;1;2;0
+16124;Las Mesas;0;1;1
+16128;Monreal del Llano;1;2;0
+16129;Montalbanejo;1;2;0
+16130;Montalbo;0;1;1
+16132;Mota de Altarejos;1;2;0
+16133;Mota del Cuervo;0;1;1
+16139;Olivares de Júcar;1;2;0
+16140;Olmeda de la Cuesta;1;2;0
+16143;Olmedilla de Eliz;1;2;0
+16145;Osa de la Vega;1;2;1
+16148;Palomares del Campo;1;2;0
+16149;Palomera;1;2;0
+16151;Paredes;1;2;0
+16152;La Parra de las Vegas;1;2;0
+16153;El Pedernoso;1;1;1
+16154;Las Pedroñeras;0;1;1
+16156;La Peraleja;1;2;0
+16159;Pinarejo;1;2;0
+16160;Pineda de Gigüela;1;2;0
+16162;Portalrubio de Guadamejud;1;2;0
+16163;Portilla;1;2;0
+16165;Poyatos;1;2;0
+16167;Pozorrubio de Santiago;1;2;0
+16169;El Pozuelo;1;2;0
+16170;Priego;0;1;1
+16172;Puebla de Almenara;1;2;0
+16173;El Valle de Altomira;1;2;0
+16176;Rada de Haro;1;2;0
+16181;Rozalén del Monte;1;2;0
+16185;Saceda-Trasierra;1;2;0
+16186;Saelices;1;2;1
+16188;Salmeroncillos;1;2;1
+16191;San Lorenzo de la Parrilla;1;1;1
+16193;San Pedro Palmiches;1;2;0
+16195;Santa María del Campo Rus;1;2;1
+16196;Santa María de los Llanos;1;1;1
+16197;Santa María del Val;1;2;0
+16203;Tarancón;0;1;2
+16206;Tinajas;1;2;0
+16209;Torralba;1;2;0
+16211;Torrejoncillo del Rey;1;2;0
+16212;Torrubia del Campo;1;2;1
+16213;Torrubia del Castillo;1;2;0
+16216;Tresjuncos;1;2;0
+16217;Tribaldos;1;2;0
+16218;Uclés;0;2;1
+16219;Uña;1;2;0
+16228;Valdeolivas;1;2;1
+16234;Valsalobre;1;2;0
+16236;Valverde de Júcar;1;1;1
+16240;Vellisca;1;2;0
+16242;Villaconejos de Trabaque;1;2;1
+16243;Villaescusa de Haro;0;2;1
+16245;Villalba de la Sierra;1;2;0
+16246;Villalba del Rey;0;2;1
+16247;Villalgordo del Marquesado;1;2;0
+16249;Villamayor de Santiago;0;1;1
+16250;Villanueva de Guadamejud;1;2;0
+16253;Villar de Cañas;1;2;1
+16254;Villar de Domingo García;1;2;0
+16255;Villar de la Encina;1;2;0
+16259;Villar del Infantado;1;2;0
+16263;Villar de Olalla;1;2;1
+16264;Villarejo de Fuentes;1;2;0
+16265;Villarejo de la Peñuela;1;2;0
+16266;Villarejo-Periesteban;1;2;0
+16269;Villares del Saz;1;2;1
+16270;Villarrubio;1;2;1
+16272;Villas de la Ventosa;1;2;0
+16273;Villaverde y Pasaconsol;1;2;1
+16275;Vindel;1;2;0
+16277;Zafra de Záncara;1;2;0
+16279;Zarza de Tajo;0;1;1
+16280;Zarzuela;1;2;0
+16901;Campos del Paraíso;0;2;0
+16902;Valdetórtola;1;2;0
+16903;Las Valeras;1;1;1
+16904;Fuentenava de Jábaga;1;2;0
+16905;Arcas;1;1;1
+16906;Los Valdecolmenas;1;2;0
+16909;Sotorribas;1;2;0
+16910;Villar y Velasco;1;2;0
+19001;Abánades;1;2;0
+19002;Ablanque;1;2;0
+19004;Alaminos;1;2;0
+19005;Alarilla;0;1;1
+19006;Albalate de Zorita;0;1;1
+19007;Albares;0;1;1
+19008;Albendiego;1;2;0
+19009;Alcocer;0;2;1
+19010;Alcolea de las Peñas;1;2;0
+19011;Alcolea del Pinar;1;2;0
+19015;Aldeanueva de Guadalajara;1;2;0
+19017;Algora;1;2;0
+19018;Alhóndiga;1;2;0
+19019;Alique;1;2;0
+19020;Almadrones;1;2;0
+19021;Almoguera;0;1;1
+19022;Almonacid de Zorita;0;1;1
+19023;Alocén;1;2;0
+19024;Alovera;0;1;2
+19031;Angón;1;2;0
+19032;Anguita;1;2;0
+19033;Anquela del Ducado;1;2;0
+19036;Aranzueque;0;1;1
+19037;Arbancón;1;2;0
+19038;Arbeteta;1;2;0
+19039;Argecilla;1;2;0
+19040;Armallones;1;2;0
+19041;Armuña de Tajuña;0;1;1
+19042;Arroyo de las Fraguas;1;2;0
+19043;Atanzón;1;2;0
+19044;Atienza;2;0;0
+19045;Auñón;1;2;0
+19046;Azuqueca de Henares;0;1;2
+19047;Baides;1;2;0
+19049;Bañuelos;1;2;0
+19050;Barriopedro;1;2;0
+19051;Berninches;1;2;0
+19052;La Bodera;1;2;0
+19053;Brihuega;2;0;1
+19054;Budia;1;2;0
+19055;Bujalaro;1;2;0
+19057;Bustares;1;2;0
+19058;Cabanillas del Campo;0;1;2
+19060;Campillo de Ranas;1;2;0
+19061;Campisábalos;1;2;0
+19064;Canredondo;1;2;0
+19065;Cantalojas;1;2;0
+19066;Cañizar;1;2;0
+19067;El Cardoso de la Sierra;1;2;1
+19070;Casa de Uceda;1;2;0
+19071;El Casar;0;1;2
+19073;Casas de San Galindo;1;2;0
+19074;Caspueñas;1;2;0
+19075;Castejón de Henares;1;2;0
+19078;Castilforte;1;2;0
+19080;Cendejas de Enmedio;1;2;0
+19081;Cendejas de la Torre;1;2;0
+19082;Centenera;1;1;1
+19086;Cifuentes;1;2;0
+19087;Cincovillas;1;2;0
+19088;Ciruelas;1;2;0
+19089;Ciruelos del Pinar;1;2;0
+19090;Cobeta;1;2;0
+19091;Cogollor;1;2;0
+19092;Cogolludo;0;1;1
+19095;Condemios de Abajo;1;2;0
+19096;Condemios de Arriba;1;2;0
+19097;Congostrina;1;2;0
+19098;Copernal;1;2;0
+19102;El Cubillo de Uceda;0;2;1
+19105;Chiloeches;0;1;2
+19106;Chillarón del Rey;1;2;0
+19107;Driebes;0;1;1
+19108;Durón;1;2;0
+19110;Escamilla;1;2;0
+19111;Escariche;0;2;1
+19112;Escopete;1;2;0
+19113;Espinosa de Henares;0;1;1
+19114;Esplegares;1;2;0
+19116;Estriégana;1;2;0
+19117;Fontanar;0;1;2
+19118;Fuembellida;1;2;0
+19119;Fuencemillán;1;2;0
+19120;Fuentelahiguera de Albatages;1;2;0
+19121;Fuentelencina;0;1;1
+19123;Fuentelviejo;1;2;0
+19124;Fuentenovilla;0;1;1
+19125;Gajanejos;1;2;0
+19126;Galápagos;0;1;2
+19127;Galve de Sorbe;1;2;0
+19129;Gascueña de Bornova;1;2;0
+19130;Guadalajara;2;0;2
+19132;Henche;1;2;0
+19133;Heras de Ayuso;0;1;1
+19135;Hiendelaencina;1;2;0
+19136;Hijes;1;2;0
+19138;Hita;2;0;0
+19142;Hontoba;0;1;1
+19143;Horche;0;1;2
+19145;Hortezuela de Océn;1;2;0
+19146;La Huerce;1;2;0
+19147;Huérmeces del Cerro;1;2;0
+19148;Huertahernando;1;2;0
+19150;Hueva;1;2;0
+19151;Humanes;0;1;1
+19152;Illana;0;1;1
+19153;Iniéstola;1;2;0
+19154;Las Inviernas;1;2;0
+19155;Irueste;1;2;0
+19156;Jadraque;0;1;1
+19157;Jirueque;1;2;0
+19159;Ledanca;1;2;0
+19160;Loranca de Tajuña;0;1;2
+19161;Lupiana;0;1;1
+19162;Luzaga;1;2;0
+19163;Luzón;1;2;0
+19165;Majaelrayo;1;2;0
+19166;Málaga del Fresno;0;2;1
+19167;Malaguilla;0;1;1
+19168;Mandayona;1;2;0
+19169;Mantiel;1;2;0
+19170;Maranchón;1;2;0
+19171;Marchamalo;0;1;2
+19172;Masegoso de Tajuña;1;2;0
+19173;Matarrubia;1;2;0
+19174;Matillas;1;2;1
+19175;Mazarete;1;2;0
+19176;Mazuecos;1;2;1
+19177;Medranda;1;2;0
+19179;Membrillera;1;2;0
+19181;Miedes de Atienza;1;2;0
+19182;La Mierla;1;2;0
+19184;Millana;0;1;1
+19185;La Miñosa;1;2;0
+19186;Mirabueno;1;2;0
+19187;Miralrío;1;2;0
+19189;Mohernando;1;1;1
+19191;Monasterio;1;2;0
+19192;Mondéjar;0;1;2
+19193;Montarrón;1;2;0
+19194;Moratilla de los Meleros;0;2;0
+19196;Muduex;1;2;0
+19197;Las Navas de Jadraque;1;2;0
+19198;Negredo;1;2;0
+19199;Ocentejo;1;2;0
+19200;El Olivar;1;2;0
+19201;Olmeda de Cobeta;1;2;0
+19202;La Olmeda de Jadraque;1;2;0
+19203;El Ordial;1;2;0
+19208;Pálmaces de Jadraque;1;2;0
+19210;Paredes de Sigüenza;1;2;0
+19211;Pareja;1;2;0
+19212;Pastrana;2;0;1
+19214;Peñalén;1;2;0
+19215;Peñalver;1;2;0
+19217;Peralveche;1;2;0
+19218;Pinilla de Jadraque;1;2;0
+19220;Pioz;0;1;2
+19223;Poveda de la Sierra;1;2;0
+19224;Pozo de Almoguera;1;2;0
+19225;Pozo de Guadalajara;0;1;2
+19226;Prádena de Atienza;1;2;0
+19228;Puebla de Beleña;1;2;0
+19229;Puebla de Valles;1;2;0
+19230;Quer;0;1;2
+19231;Rebollosa de Jadraque;1;2;0
+19232;El Recuenco;1;2;0
+19233;Renera;1;2;0
+19234;Retiendas;1;2;0
+19235;Riba de Saelices;1;2;0
+19238;Riofrío del Llano;1;2;0
+19239;Robledillo de Mohernando;0;1;1
+19240;Robledo de Corpes;1;2;0
+19241;Romanillos de Atienza;1;2;0
+19242;Romanones;0;2;1
+19244;Sacecorbo;1;2;0
+19245;Sacedón;0;1;1
+19246;Saelices de la Sal;1;2;0
+19247;Salmerón;1;2;0
+19248;San Andrés del Congosto;1;2;0
+19249;San Andrés del Rey;1;2;0
+19250;Santiuste;1;2;0
+19251;Saúca;1;2;0
+19252;Sayatón;1;2;0
+19254;Selas;1;2;0
+19256;Sienes;1;2;0
+19257;Sigüenza;2;0;1
+19258;Solanillos del Extremo;1;2;0
+19259;Somolinos;1;2;0
+19260;El Sotillo;1;2;0
+19261;Sotodosos;1;2;0
+19262;Tamajón;1;2;0
+19263;Taragudo;1;2;0
+19264;Taravilla;1;2;0
+19266;Tendilla;0;1;1
+19269;La Toba;1;2;0
+19270;Tordelrábano;1;2;0
+19274;Torija;0;1;2
+19278;Torrecuadradilla;1;2;0
+19279;Torre del Burgo;0;1;1
+19280;Torrejón del Rey;0;1;2
+19281;Torremocha de Jadraque;1;2;0
+19282;Torremocha del Campo;1;2;0
+19283;Torremocha del Pinar;1;2;0
+19286;Tórtola de Henares;0;1;2
+19288;Tortuero;1;2;0
+19290;Trijueque;0;1;1
+19291;Trillo;1;2;0
+19293;Uceda;0;1;2
+19294;Ujados;1;2;0
+19296;Utande;1;2;0
+19297;Valdarachas;1;2;0
+19298;Valdearenas;1;2;0
+19299;Valdeavellano;1;2;0
+19300;Valdeaveruelo;0;1;2
+19301;Valdeconcha;1;2;0
+19302;Valdegrudas;1;2;0
+19303;Valdelcubo;1;2;0
+19304;Valdenuño Fernández;0;1;1
+19305;Valdepeñas de la Sierra;1;2;0
+19306;Valderrebollo;1;2;0
+19307;Valdesotos;1;2;0
+19308;Valfermoso de Tajuña;1;2;0
+19310;Valtablado del Río;1;2;0
+19311;Valverde de los Arroyos;1;2;0
+19314;Viana de Jadraque;1;2;0
+19317;Villanueva de Alcorón;1;2;0
+19318;Villanueva de Argecilla;1;2;0
+19319;Villanueva de la Torre;0;1;2
+19321;Villares de Jadraque;1;2;0
+19322;Villaseca de Henares;1;2;0
+19323;Villaseca de Uceda;1;2;0
+19325;Viñuelas;1;2;0
+19326;Yebes;0;1;2
+19327;Yebra;0;1;1
+19329;Yélamos de Abajo;1;2;0
+19330;Yélamos de Arriba;1;2;0
+19331;Yunquera de Henares;0;1;2
+19333;Zaorejas;1;2;0
+19334;Zarzuela de Jadraque;1;2;0
+19335;Zorita de los Canes;1;2;0
+19901;Semillas;1;2;0
+28001;La Acebeda;1;2;0
+28002;Ajalvir;0;1;2
+28003;Alameda del Valle;1;2;0
+28004;El Álamo;0;1;2
+28005;Alcalá de Henares;2;0;2
+28006;Alcobendas;0;1;2
+28007;Alcorcón;0;1;2
+28008;Aldea del Fresno;0;1;2
+28009;Algete;0;1;2
+28010;Alpedrete;0;1;2
+28011;Ambite;0;1;1
+28012;Anchuelo;0;1;2
+28013;Aranjuez;2;0;2
+28014;Arganda del Rey;0;1;2
+28015;Arroyomolinos;0;1;2
+28016;El Atazar;1;2;0
+28017;Batres;2;0;2
+28018;Becerril de la Sierra;0;1;2
+28019;Belmonte de Tajo;0;1;2
+28020;Berzosa del Lozoya;1;2;0
+28021;El Berrueco;0;1;2
+28022;Boadilla del Monte;2;0;2
+28023;El Boalo;0;1;2
+28024;Braojos de la Sierra;0;2;0
+28025;Brea de Tajo;0;1;1
+28026;Brunete;0;1;2
+28027;Buitrago del Lozoya;2;0;2
+28028;Bustarviejo;0;1;2
+28029;Cabanillas de la Sierra;0;1;2
+28030;La Cabrera;0;1;2
+28031;Cadalso de los Vidrios;0;1;2
+28032;Camarma de Esteruelas;0;1;2
+28033;Campo Real;0;1;2
+28034;Canencia;0;2;0
+28035;Carabaña;0;1;2
+28036;Casarrubuelos;0;1;2
+28037;Cenicientos;0;1;1
+28038;Cercedilla;2;0;2
+28039;Cervera de Buitrago;1;2;0
+28040;Ciempozuelos;0;1;2
+28041;Cobeña;0;1;2
+28042;Colmenar del Arroyo;0;1;2
+28043;Colmenar de Oreja;2;0;2
+28044;Colmenarejo;0;1;2
+28045;Colmenar Viejo;0;1;2
+28046;Collado Mediano;0;1;2
+28047;Collado Villalba;0;1;2
+28048;Corpa;0;1;2
+28049;Coslada;0;1;2
+28050;Cubas de la Sagra;0;1;2
+28051;Chapinería;0;1;2
+28052;Chinchón;2;0;2
+28053;Daganzo de Arriba;0;1;2
+28054;El Escorial;2;0;2
+28055;Estremera;0;1;1
+28056;Fresnedillas de la Oliva;0;1;2
+28057;Fresno de Torote;0;1;2
+28058;Fuenlabrada;0;1;2
+28059;Fuente el Saz de Jarama;0;1;2
+28060;Fuentidueña de Tajo;0;1;2
+28061;Galapagar;0;1;2
+28062;Garganta de los Montes;1;2;0
+28063;Gargantilla del Lozoya y Pinilla de Buitrago;1;2;0
+28064;Gascones;1;1;1
+28065;Getafe;0;1;2
+28066;Griñón;0;1;2
+28067;Guadalix de la Sierra;0;1;2
+28068;Guadarrama;0;1;2
+28069;La Hiruela;1;2;0
+28070;Horcajo de la Sierra-Aoslos;1;2;0
+28071;Horcajuelo de la Sierra;1;2;0
+28072;Hoyo de Manzanares;0;1;2
+28073;Humanes de Madrid;0;1;2
+28074;Leganés;0;1;2
+28075;Loeches;0;1;2
+28076;Lozoya;0;2;0
+28078;Madarcos;1;2;0
+28079;Madrid;2;0;2
+28080;Majadahonda;0;1;2
+28082;Manzanares el Real;2;0;2
+28083;Meco;0;1;2
+28084;Mejorada del Campo;0;1;2
+28085;Miraflores de la Sierra;0;1;2
+28086;El Molar;0;1;2
+28087;Los Molinos;0;1;2
+28088;Montejo de la Sierra;0;2;0
+28089;Moraleja de Enmedio;0;1;2
+28090;Moralzarzal;0;1;2
+28091;Morata de Tajuña;0;1;2
+28092;Móstoles;0;1;2
+28093;Navacerrada;0;1;2
+28094;Navalafuente;0;1;2
+28095;Navalagamella;0;1;2
+28096;Navalcarnero;2;0;2
+28097;Navarredonda y San Mamés;1;2;0
+28099;Navas del Rey;0;1;2
+28100;Nuevo Baztán;2;0;2
+28101;Olmeda de las Fuentes;1;1;2
+28102;Orusco de Tajuña;0;1;2
+28104;Paracuellos de Jarama;0;1;2
+28106;Parla;0;1;2
+28107;Patones;2;0;2
+28108;Pedrezuela;0;1;2
+28109;Pelayos de la Presa;0;1;1
+28110;Perales de Tajuña;0;1;2
+28111;Pezuela de las Torres;0;1;2
+28112;Pinilla del Valle;1;2;0
+28113;Pinto;0;1;2
+28114;Piñuécar-Gandullas;1;2;0
+28115;Pozuelo de Alarcón;0;1;2
+28116;Pozuelo del Rey;0;1;2
+28117;Prádena del Rincón;1;2;0
+28118;Puebla de la Sierra;1;2;0
+28119;Quijorna;0;1;2
+28120;Rascafría;0;1;0
+28121;Redueña;0;1;2
+28122;Ribatejada;0;1;2
+28123;Rivas-Vaciamadrid;0;1;2
+28124;Robledillo de la Jara;1;2;0
+28125;Robledo de Chavela;0;1;2
+28126;Robregordo;1;2;0
+28127;Las Rozas de Madrid;0;1;2
+28128;Rozas de Puerto Real;0;1;1
+28129;San Agustín del Guadalix;0;1;2
+28130;San Fernando de Henares;2;0;2
+28131;San Lorenzo de El Escorial;0;1;2
+28132;San Martín de la Vega;0;1;2
+28133;San Martín de Valdeiglesias;0;1;2
+28134;San Sebastián de los Reyes;0;1;2
+28135;Santa María de la Alameda;0;1;0
+28136;Santorcaz;0;1;2
+28137;Los Santos de la Humosa;0;1;2
+28138;La Serna del Monte;1;2;1
+28140;Serranillos del Valle;0;1;2
+28141;Sevilla la Nueva;0;1;2
+28143;Somosierra;1;2;0
+28144;Soto del Real;0;1;2
+28145;Talamanca de Jarama;0;1;2
+28146;Tielmes;0;1;2
+28147;Titulcia;0;1;2
+28148;Torrejón de Ardoz;0;1;2
+28149;Torrejón de la Calzada;0;1;2
+28150;Torrejón de Velasco;0;1;2
+28151;Torrelaguna;2;0;2
+28152;Torrelodones;0;1;2
+28153;Torremocha de Jarama;0;1;2
+28154;Torres de la Alameda;0;1;2
+28155;Valdaracete;0;1;1
+28156;Valdeavero;0;1;2
+28157;Valdelaguna;0;1;1
+28158;Valdemanco;0;1;2
+28159;Valdemaqueda;0;1;1
+28160;Valdemorillo;0;1;2
+28161;Valdemoro;2;0;2
+28162;Valdeolmos-Alalpardo;0;1;2
+28163;Valdepiélagos;0;1;1
+28164;Valdetorres de Jarama;0;1;2
+28165;Valdilecha;0;1;2
+28166;Valverde de Alcalá;0;1;2
+28167;Velilla de San Antonio;0;1;2
+28168;El Vellón;0;1;2
+28169;Venturada;0;1;2
+28170;Villaconejos;0;1;2
+28171;Villa del Prado;0;1;2
+28172;Villalbilla;0;1;2
+28173;Villamanrique de Tajo;0;1;1
+28174;Villamanta;0;1;2
+28175;Villamantilla;0;1;1
+28176;Villanueva de la Cañada;0;1;2
+28177;Villanueva del Pardillo;0;1;2
+28178;Villanueva de Perales;0;1;2
+28179;Villar del Olmo;0;1;2
+28180;Villarejo de Salvanés;2;0;2
+28181;Villaviciosa de Odón;0;1;2
+28182;Villavieja del Lozoya;1;2;0
+28183;Zarzalejo;0;1;2
+28901;Lozoyuela-Navas-Sieteiglesias;0;1;1
+28902;Puentes Viejas;0;1;1
+28903;Tres Cantos;0;1;2
+37007;Alaraz;1;2;0
+37022;Aldeaseca de la Frontera;1;2;0
+37035;Armenteros;1;2;0
+37057;Bóveda del Río Almar;1;2;1
+37077;El Campo de Peñaranda;1;2;0
+37081;Cantalapiedra;1;2;1
+37083;Cantaracillo;1;2;0
+37108;Coca de Alba;1;2;0
+37114;Chagarcía Medianero;1;2;0
+37141;Gajates;1;2;0
+37146;Gallegos de Solmirón;1;2;0
+37162;Horcajo Medianero;1;2;0
+37174;Macotera;1;2;1
+37178;Malpartida;1;2;0
+37179;Mancera de Abajo;1;2;0
+37215;Nava de Sotrobal;1;2;0
+37228;Palaciosrubios;1;2;0
+37232;Paradinas de San Juan;1;2;0
+37235;Pedraza de Alba;1;2;1
+37236;Pedrosillo de Alba;1;2;0
+37246;Peñaranda de Bracamonte;2;0;1
+37256;Poveda de las Cintas;1;2;1
+37265;Rágama;1;2;0
+37276;Salmoral;1;2;0
+37296;Santiago de la Puebla;1;2;0
+37324;Tordillos;1;2;0
+37348;Ventosa del Río Almar;1;2;0
+37351;Villaflores;1;2;0
+37358;Villar de Gallimazo;1;2;0
+37382;Zorita de la Frontera;1;2;0
+40001;Abades;0;1;1
+40002;Adrada de Pirón;1;2;0
+40003;Adrados;1;2;0
+40004;Aguilafuente;0;2;1
+40005;Alconada de Maderuelo;1;2;0
+40006;Aldealcorvo;1;2;0
+40007;Aldealengua de Pedraza;1;2;0
+40008;Aldealengua de Santa María;1;2;0
+40009;Aldeanueva de la Serrezuela;1;2;0
+40010;Aldeanueva del Codonal;1;2;0
+40012;Aldea Real;1;2;1
+40013;Aldeasoña;1;2;0
+40014;Aldehorno;1;2;0
+40015;Aldehuela del Codonal;1;2;0
+40016;Aldeonte;1;2;0
+40017;Anaya;1;2;0
+40018;Añe;1;2;0
+40019;Arahuetes;1;2;0
+40020;Arcones;1;2;0
+40021;Arevalillo de Cega;1;2;0
+40022;Armuña;1;2;0
+40024;Ayllón;2;0;1
+40025;Barbolla;1;2;0
+40026;Basardilla;1;2;0
+40028;Bercial;1;2;0
+40029;Bercimuel;1;2;0
+40030;Bernardos;1;2;0
+40031;Bernuy de Porreros;0;1;2
+40032;Boceguillas;0;1;1
+40033;Brieva;1;2;0
+40034;Caballar;1;2;0
+40035;Cabañas de Polendos;1;2;0
+40036;Cabezuela;0;1;1
+40037;Calabazas de Fuentidueña;1;2;0
+40039;Campo de San Pedro;1;2;0
+40040;Cantalejo;0;1;1
+40041;Cantimpalos;0;1;1
+40043;Carbonero el Mayor;0;1;1
+40044;Carrascal del Río;1;2;0
+40045;Casla;1;2;0
+40046;Castillejo de Mesleón;1;2;0
+40047;Castro de Fuentidueña;1;2;0
+40048;Castrojimeno;1;2;0
+40049;Castroserna de Abajo;1;2;0
+40051;Castroserracín;1;2;0
+40052;Cedillo de la Torre;1;2;0
+40053;Cerezo de Abajo;1;2;1
+40054;Cerezo de Arriba;1;2;0
+40055;Cilleruelo de San Mamés;1;2;0
+40056;Cobos de Fuentidueña;1;2;0
+40057;Coca;2;0;1
+40058;Codorniz;1;2;0
+40059;Collado Hermoso;1;2;0
+40060;Condado de Castilnovo;1;2;0
+40061;Corral de Ayllón;1;2;0
+40062;Cubillo;1;2;0
+40063;Cuéllar;2;0;1
+40065;Chañe;1;2;1
+40068;Domingo García;1;2;0
+40069;Donhierro;1;2;0
+40070;Duruelo;1;2;0
+40071;Encinas;1;2;0
+40072;Encinillas;1;1;1
+40073;Escalona del Prado;1;2;1
+40074;Escarabajosa de Cabezas;1;2;0
+40075;Escobar de Polendos;1;2;0
+40076;El Espinar;0;1;2
+40077;Espirdo;0;1;2
+40078;Fresneda de Cuéllar;1;2;0
+40079;Fresno de Cantespino;1;2;0
+40080;Fresno de la Fuente;1;2;0
+40081;Frumales;1;2;0
+40082;Fuente de Santa Cruz;1;2;0
+40083;Fuente el Olmo de Fuentidueña;1;1;1
+40084;Fuente el Olmo de Íscar;1;2;0
+40086;Fuentepelayo;0;1;1
+40087;Fuentepiñel;1;2;0
+40088;Fuenterrebollo;1;2;0
+40089;Fuentesaúco de Fuentidueña;1;2;0
+40091;Fuentesoto;1;2;0
+40092;Fuentidueña;2;0;0
+40093;Gallegos;1;2;0
+40094;Garcillán;0;1;1
+40095;Gomezserracín;1;1;1
+40097;Grajera;1;1;1
+40099;Honrubia de la Cuesta;1;2;0
+40100;Hontalbilla;1;2;0
+40101;Hontanares de Eresma;0;1;2
+40103;Los Huertos;1;2;1
+40104;Ituero y Lama;0;1;1
+40105;Juarros de Riomoros;1;2;0
+40106;Juarros de Voltoya;1;2;0
+40107;Labajos;1;2;0
+40108;Laguna de Contreras;1;2;0
+40109;Languilla;1;2;0
+40110;Lastras de Cuéllar;1;2;0
+40111;Lastras del Pozo;1;2;0
+40112;La Lastrilla;0;1;2
+40113;La Losa;0;1;1
+40115;Maderuelo;2;0;0
+40118;Marazuela;1;2;0
+40119;Martín Miguel;1;1;1
+40120;Martín Muñoz de la Dehesa;1;2;1
+40121;Martín Muñoz de las Posadas;0;2;1
+40122;Marugán;0;2;1
+40123;Matabuena;1;2;0
+40124;Mata de Cuéllar;1;2;1
+40125;La Matilla;1;2;0
+40126;Melque de Cercos;1;2;0
+40127;Membibre de la Hoz;1;2;0
+40128;Migueláñez;1;2;0
+40129;Montejo de Arévalo;1;2;0
+40130;Montejo de la Vega de la Serrezuela;1;2;0
+40131;Monterrubio;1;2;0
+40132;Moral de Hornuez;1;2;0
+40134;Mozoncillo;1;1;1
+40135;Muñopedro;1;2;0
+40136;Muñoveros;1;2;0
+40138;Nava de la Asunción;0;1;1
+40139;Navafría;0;2;0
+40140;Navalilla;1;2;0
+40141;Navalmanzano;0;1;1
+40142;Navares de Ayuso;1;2;0
+40143;Navares de Enmedio;1;2;0
+40144;Navares de las Cuevas;1;2;0
+40145;Navas de Oro;1;1;1
+40146;Navas de San Antonio;0;2;1
+40148;Nieva;1;2;0
+40149;Olombrada;1;2;0
+40150;Orejana;1;2;0
+40151;Ortigosa de Pestaño;1;2;0
+40152;Otero de Herreros;0;1;1
+40154;Pajarejos;1;2;0
+40155;Palazuelos de Eresma;0;1;2
+40156;Pedraza;2;0;0
+40157;Pelayos del Arroyo;1;2;0
+40158;Perosillo;1;2;0
+40159;Pinarejos;1;2;1
+40160;Pinarnegrillo;1;2;0
+40161;Carabias;1;2;0
+40162;Prádena;1;2;0
+40163;Puebla de Pedraza;1;2;0
+40164;Rapariegos;1;2;0
+40165;Rebollo;1;2;0
+40166;Remondo;1;2;1
+40168;Riaguas de San Bartolomé;1;2;0
+40170;Riaza;2;0;1
+40171;Ribota;1;2;0
+40172;Riofrío de Riaza;1;2;0
+40173;Roda de Eresma;1;1;1
+40174;Sacramenia;1;2;0
+40176;Samboal;1;2;1
+40177;San Cristóbal de Cuéllar;1;2;0
+40178;San Cristóbal de la Vega;1;2;0
+40179;Sanchonuño;1;1;1
+40180;Sangarcía;1;2;0
+40181;Real Sitio de San Ildefonso;2;0;2
+40182;San Martín y Mudrián;1;2;0
+40183;San Miguel de Bernuy;1;2;0
+40184;San Pedro de Gaíllos;1;2;0
+40185;Santa María la Real de Nieva;0;2;0
+40186;Santa Marta del Cerro;1;2;0
+40188;Santiuste de Pedraza;1;2;0
+40189;Santiuste de San Juan Bautista;1;2;0
+40190;Santo Domingo de Pirón;1;2;0
+40191;Santo Tomé del Puerto;1;2;0
+40192;Sauquillo de Cabezas;1;2;0
+40193;Sebúlcor;0;2;1
+40194;Segovia;2;0;2
+40195;Sepúlveda;2;0;1
+40196;Sequera de Fresno;1;2;0
+40198;Sotillo;1;2;0
+40199;Sotosalbos;1;2;0
+40200;Tabanera la Luenga;1;2;0
+40201;Tolocirio;1;2;0
+40202;Torreadrada;1;2;0
+40203;Torrecaballeros;0;1;2
+40204;Torrecilla del Pinar;1;2;0
+40205;Torreiglesias;1;2;0
+40206;Torre Val de San Pedro;1;2;0
+40207;Trescasas;0;1;2
+40208;Turégano;0;1;1
+40210;Urueñas;1;2;0
+40211;Valdeprados;1;2;0
+40212;Valdevacas de Montejo;1;2;0
+40213;Valdevacas y Guijar;1;2;0
+40214;Valseca;1;2;0
+40215;Valtiendas;1;2;0
+40216;Valverde del Majano;0;1;1
+40218;Valle de Tabladillo;1;2;0
+40219;Vallelado;1;2;1
+40220;Valleruela de Pedraza;1;2;0
+40221;Valleruela de Sepúlveda;1;2;0
+40222;Veganzones;1;2;0
+40223;Vegas de Matute;0;2;0
+40224;Ventosilla y Tejadilla;1;2;0
+40225;Villacastín;0;1;1
+40228;Villaverde de Íscar;1;1;1
+40229;Villaverde de Montejo;1;2;0
+40230;Villeguillo;1;2;1
+40231;Yanguas de Eresma;1;2;0
+40233;Zarzuela del Monte;0;1;1
+40234;Zarzuela del Pinar;1;2;1
+40901;Ortigosa del Monte;0;1;2
+40902;Cozuelos de Fuentidueña;1;2;0
+40903;Marazoleja;1;2;0
+40904;Navas de Riofrío;1;2;0
+40905;Cuevas de Provanco;1;2;0
+40906;San Cristóbal de Segovia;0;1;2
+42003;Adradas;1;2;0
+42007;Alcubilla de Avellaneda;1;2;0
+42008;Alcubilla de las Peñas;1;2;0
+42023;Alpanseque;1;2;0
+42025;Arcos de Jalón;0;2;1
+42026;Q829608;1;2;0
+42029;Baraona;1;2;0
+42030;Barca;1;2;0
+42031;Barcones;1;2;0
+42032;Bayubas de Abajo;1;2;0
+42033;Bayubas de Arriba;1;2;0
+42035;Berlanga de Duero;2;0;1
+42043;El Burgo de Osma-Ciudad de Osma;2;0;1
+42048;Caltojar;1;2;0
+42052;Caracena;2;0;0
+42053;Carrascosa de Abajo;1;2;0
+42058;Castillejo de Robledo;1;2;0
+42059;Centenera de Andaluz;1;2;0
+42084;Fresno de Caracena;1;2;0
+42086;Fuentecambrón;1;2;0
+42097;Gormaz;1;2;0
+42103;Langa de Duero;2;0;1
+42105;Liceras;1;2;0
+42113;Medinaceli;2;0;0
+42115;Miño de Medinaceli;1;2;0
+42116;Miño de San Esteban;1;2;0
+42120;Montejo de Tiermes;1;2;0
+42145;Quintanas de Gormaz;1;2;0
+42152;Recuerda;1;2;0
+42153;Rello;2;0;0
+42155;Retortillo de Soria;1;2;0
+42157;La Riba de Escalote;1;2;0
+42162;San Esteban de Gormaz;2;0;1
+42177;Tajueco;1;2;0
+42182;Taroda;1;2;0
+42195;Valdenebro;1;2;0
+42197;Valderrodilla;1;2;0
+42200;Velamazán;1;2;0
+42206;Villanueva de Gormaz;1;2;0
+42212;Villasayas;1;2;0
+42219;Yelo;1;2;0
+45001;Ajofrín;0;1;1
+45002;Alameda de la Sagra;0;1;2
+45003;Albarreal de Tajo;0;1;1
+45004;Alcabón;0;1;1
+45005;Alcañizo;1;2;1
+45006;Alcaudete de la Jara;0;1;1
+45007;Alcolea de Tajo;1;1;1
+45008;Aldea en Cabo;0;1;1
+45009;Aldeanueva de Barbarroya;1;2;1
+45010;Aldeanueva de San Bartolomé;1;2;1
+45011;Almendral de la Cañada;0;1;1
+45012;Almonacid de Toledo;0;1;1
+45013;Almorox;0;1;1
+45014;Añover de Tajo;0;1;2
+45015;Arcicóllar;0;1;1
+45016;Argés;0;1;2
+45017;Azután;1;1;1
+45018;Barcience;0;1;1
+45019;Bargas;0;1;2
+45020;Belvís de la Jara;1;1;1
+45021;Borox;0;1;2
+45022;Buenaventura;1;1;1
+45023;Burguillos de Toledo;0;1;2
+45024;Burujón;0;1;1
+45025;Cabañas de la Sagra;0;1;2
+45026;Cabañas de Yepes;0;1;1
+45027;Cabezamesada;0;2;1
+45028;Calera y Chozas;0;1;1
+45029;Caleruela;1;2;1
+45030;La Calzada de Oropesa;1;2;1
+45031;Camarena;0;1;2
+45032;Camarenilla;0;1;1
+45033;El Campillo de la Jara;1;2;1
+45034;Camuñas;0;1;1
+45035;Cardiel de los Montes;0;1;1
+45036;Carmena;0;1;1
+45037;El Carpio de Tajo;0;1;1
+45038;Carranque;0;1;2
+45039;Carriches;0;1;1
+45040;El Casar de Escalona;0;1;1
+45041;Casarrubios del Monte;0;1;2
+45042;Casasbuenas;1;2;1
+45043;Castillo de Bayuela;0;1;1
+45045;Cazalegas;0;1;1
+45046;Cebolla;0;1;1
+45047;Cedillo del Condado;0;1;2
+45048;Los Cerralbos;0;1;1
+45049;Cervera de los Montes;1;1;1
+45050;Ciruelos;0;1;1
+45051;Cobeja;0;1;2
+45052;Cobisa;0;1;2
+45053;Consuegra;0;1;1
+45054;Corral de Almaguer;0;1;1
+45055;Cuerva;0;1;1
+45056;Chozas de Canales;0;1;2
+45057;Chueca;1;1;1
+45058;Domingo Pérez;0;1;1
+45059;Dosbarrios;0;1;1
+45060;Erustes;0;1;1
+45061;Escalona;0;1;1
+45062;Escalonilla;0;1;1
+45063;Espinoso del Rey;1;2;1
+45064;Esquivias;0;1;2
+45065;La Estrella;1;2;1
+45066;Fuensalida;0;1;2
+45067;Gálvez;0;1;1
+45068;Garciotum;1;1;1
+45069;Gerindote;0;1;1
+45070;Guadamur;0;1;1
+45071;La Guardia;0;1;1
+45072;Las Herencias;1;1;1
+45073;Herreruela de Oropesa;1;2;1
+45074;Hinojosa de San Vicente;1;2;1
+45075;Hontanar;1;2;0
+45076;Hormigos;0;1;1
+45077;Huecas;0;1;1
+45078;Huerta de Valdecarábanos;0;1;1
+45079;La Iglesuela del Tiétar;0;1;1
+45080;Illán de Vacas;1;2;1
+45081;Illescas;0;1;2
+45082;Lagartera;1;1;1
+45083;Layos;0;1;2
+45084;Lillo;0;1;1
+45085;Lominchar;0;1;2
+45086;Lucillos;0;1;1
+45087;Madridejos;0;1;1
+45088;Magán;0;1;2
+45089;Malpica de Tajo;0;1;1
+45090;Manzaneque;0;1;1
+45091;Maqueda;0;1;1
+45092;Marjaliza;1;2;1
+45093;Marrupe;1;2;1
+45094;Mascaraque;0;1;1
+45095;La Mata;0;1;1
+45096;Mazarambroz;0;1;1
+45097;Mejorada;0;1;1
+45098;Menasalbas;0;1;1
+45099;Méntrida;0;1;2
+45100;Mesegar de Tajo;1;1;1
+45101;Miguel Esteban;0;1;1
+45102;Mocejón;0;1;2
+45104;Montearagón;0;1;1
+45105;Montesclaros;1;2;1
+45106;Mora;0;1;1
+45107;Nambroca;0;1;2
+45108;La Nava de Ricomalillo;1;2;1
+45109;Navahermosa;0;1;1
+45110;Navalcán;0;1;1
+45111;Navalmoralejo;1;2;0
+45112;Los Navalmorales;0;1;1
+45113;Los Navalucillos;0;2;1
+45114;Navamorcuende;0;2;1
+45115;Noblejas;0;1;2
+45116;Noez;0;1;1
+45117;Nombela;0;1;1
+45118;Novés;0;1;1
+45119;Numancia de la Sagra;0;1;2
+45120;Nuño Gómez;1;1;1
+45121;Ocaña;2;0;2
+45122;Olías del Rey;0;1;2
+45123;Ontígola;0;1;2
+45124;Orgaz;2;0;1
+45125;Oropesa;0;1;1
+45126;Otero;0;1;1
+45127;Palomeque;0;1;2
+45128;Pantoja;0;1;2
+45129;Paredes de Escalona;1;2;0
+45130;Parrillas;1;2;1
+45131;Pelahustán;0;1;1
+45132;Pepino;1;1;1
+45133;Polán;0;1;1
+45134;Portillo de Toledo;0;1;1
+45135;La Puebla de Almoradiel;0;1;1
+45136;La Puebla de Montalbán;2;0;2
+45137;La Pueblanueva;0;1;1
+45138;El Puente del Arzobispo;1;1;1
+45140;Pulgar;0;1;1
+45141;Quero;0;1;1
+45142;Quintanar de la Orden;0;1;1
+45143;Quismondo;0;1;1
+45144;El Real de San Vicente;0;1;1
+45145;Recas;0;1;2
+45146;Retamoso de la Jara;1;2;0
+45147;Rielves;0;1;1
+45148;Robledo del Mazo;1;2;0
+45149;El Romeral;0;2;1
+45150;San Bartolomé de las Abiertas;0;1;1
+45151;San Martín de Montalbán;0;1;1
+45152;San Martín de Pusa;1;1;1
+45153;San Pablo de los Montes;0;1;1
+45154;San Román de los Montes;0;1;1
+45155;Santa Ana de Pusa;1;2;1
+45156;Santa Cruz de la Zarza;0;1;1
+45157;Santa Cruz del Retamar;0;1;1
+45158;Santa Olalla;0;1;1
+45159;Sartajada;1;1;1
+45160;Segurilla;0;1;1
+45161;Seseña;0;1;2
+45162;Sevilleja de la Jara;1;2;0
+45163;Sonseca;0;1;2
+45164;Sotillo de las Palomas;1;2;1
+45165;Talavera de la Reina;2;0;2
+45166;Tembleque;2;0;1
+45167;El Toboso;0;1;1
+45168;Toledo;2;0;2
+45169;Torralba de Oropesa;1;1;1
+45170;Torrecilla de la Jara;1;2;1
+45171;La Torre de Esteban Hambrán;0;1;1
+45172;Torrico;1;1;1
+45173;Torrijos;0;1;2
+45174;Totanés;1;1;1
+45175;Turleque;0;1;1
+45176;Ugena;0;1;2
+45177;Urda;0;1;1
+45179;Valdeverdeja;1;1;1
+45180;Valmojado;0;1;2
+45181;Velada;0;1;1
+45182;Las Ventas con Peña Aguilera;0;1;1
+45183;Las Ventas de Retamosa;0;1;2
+45184;Las Ventas de San Julián;1;1;1
+45185;Villacañas;0;1;1
+45186;La Villa de Don Fadrique;0;1;1
+45187;Villafranca de los Caballeros;0;1;1
+45188;Villaluenga de la Sagra;0;1;2
+45189;Villamiel de Toledo;0;1;1
+45190;Villaminaya;0;1;1
+45191;Villamuelas;0;1;1
+45192;Villanueva de Alcardete;0;1;1
+45193;Villanueva de Bogas;0;1;1
+45194;Villarejo de Montalbán;1;2;1
+45195;Villarrubia de Santiago;0;1;1
+45196;Villaseca de la Sagra;0;1;2
+45197;Villasequilla;0;1;1
+45198;Villatobas;0;1;1
+45199;El Viso de San Juan;0;1;2
+45200;Los Yébenes;0;1;1
+45201;Yeles;0;1;2
+45202;Yepes;0;1;2
+45203;Yuncler;0;1;2
+45204;Yunclillos;0;1;1
+45205;Yuncos;0;1;2
+45901;Santo Domingo-Caudilla;0;1;1
+47002;Aguasal;1;2;0
+47005;Alcazarén;1;1;1
+47006;Aldea de San Miguel;1;2;1
+47007;Aldeamayor de San Martín;0;1;1
+47008;Almenara de Adaja;1;2;0
+47011;Ataquines;1;2;1
+47012;Bahabón;1;2;0
+47020;Bobadilla del Campo;1;2;0
+47021;Bocigas;1;2;0
+47022;Bocos de Duero;1;2;0
+47025;Brahojos de Medina;1;2;0
+47030;Campaspero;1;2;1
+47031;El Campillo;1;2;0
+47032;Camporredondo;1;2;0
+47033;Canalejas de Peñafiel;1;2;0
+47035;Carpio;1;2;1
+47038;Castrillo de Duero;1;2;0
+47049;Cervillego de la Cruz;1;2;0
+47053;Cogeces de Íscar;1;2;1
+47054;Cogeces del Monte;1;2;0
+47056;Corrales de Duero;1;2;0
+47059;Curiel de Duero;1;2;0
+47063;Fompedraza;1;2;0
+47065;Fresno el Viejo;1;2;1
+47067;Fuente el Sol;1;2;0
+47068;Fuente-Olmedo;1;2;0
+47074;Hornillos de Eresma;1;2;1
+47075;Íscar;0;1;1
+47077;Langayo;1;2;0
+47078;Lomoviejo;1;2;0
+47079;Llano de Olmedo;1;2;0
+47080;Manzanillo;1;2;0
+47082;Matapozuelos;1;1;1
+47085;Medina del Campo;2;0;1
+47087;Megeces;1;2;1
+47090;Mojados;1;1;1
+47093;Montemayor de Pililla;1;2;0
+47095;Moraleja de las Panaderas;1;2;0
+47100;Muriel de Zapardiel;1;2;0
+47102;Nueva Villa de las Torres;1;2;0
+47103;Olivares de Duero;1;2;1
+47104;Olmedo;0;1;1
+47106;Olmos de Peñafiel;1;2;0
+47110;La Parrilla;1;2;0
+47111;La Pedraja de Portillo;1;2;1
+47112;Pedrajas de San Esteban;0;1;1
+47114;Peñafiel;2;0;1
+47116;Pesquera de Duero;1;2;0
+47118;Piñel de Abajo;1;2;0
+47119;Piñel de Arriba;1;2;0
+47122;Portillo;1;1;1
+47123;Pozal de Gallinas;1;1;1
+47124;Pozaldez;1;2;1
+47126;Puras;1;2;0
+47127;Quintanilla de Arriba;1;2;1
+47129;Quintanilla de Onésimo;1;2;1
+47131;Rábano;1;2;0
+47132;Ramiro;1;2;0
+47137;Roturas;1;2;0
+47138;Rubí de Bracamonte;1;2;0
+47141;Salvador de Zapardiel;1;2;0
+47143;San Llorente;1;2;0
+47145;San Miguel del Arroyo;1;2;0
+47147;San Pablo de la Moraleja;1;2;0
+47154;Santibáñez de Valcorba;1;2;0
+47156;San Vicente del Palacio;1;2;1
+47157;Sardón de Duero;1;1;1
+47170;Torre de Peñafiel;1;2;0
+47172;Torrescárcela;1;2;0
+47173;Traspinedo;1;1;1
+47175;Tudela de Duero;0;1;1
+47179;Valbuena de Duero;1;2;0
+47180;Valdearcos de la Vega;1;2;0
+47182;Valdestillas;1;1;1
+47189;Velascálvaro;1;2;0
+47192;Ventosa de la Cuesta;1;2;0
+47194;Viloria;1;2;1
+47228;Villaverde de Medina;1;1;1
+47232;La Zarza;1;2;0
