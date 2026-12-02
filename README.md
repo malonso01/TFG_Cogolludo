@@ -23,7 +23,6 @@ Se sigue un enfoque **ELT**: Python extrae y carga los datos tal cual (`raw_*`);
 | `data/processed/` | Datos procesados (exportados desde PostgreSQL) |
 | `notebooks/` | K-Means (`kmeans_v2.ipynb`) |
 | `docs/er/` | Diagramas entidad-relación (A: base, B: tablas nuevas) en `.png`, `.svg` y `.mmd` |
-| `airflow/dags/` | Esbozo de orquestación (opcional, no necesario para reproducir) |
 
 ## Fuentes de datos
 
