@@ -8,3 +8,18 @@ data/raw/municipio/demografia/demografia_adrh.csv
 
 # Excel del SEPE (se re-descargan con descargar_paro_sepe.py)
 data/raw/municipio/paro/
+
+# Presupuestos Hacienda en bruto (pesados; enlace a D:\TFG_presupuestos)
+data/raw/presupuestos/
+*.mdb
+*.accdb
+*.zip
+
+# Respuestas JSON en bruto de Google Places (limites de uso de Google) y contador de llamadas
+data/raw/resenas/google_*.json
+data/raw/resenas/llamadas.json
+
+# Claves y credenciales: nunca al repo
+.env
+*.key
+*secret*

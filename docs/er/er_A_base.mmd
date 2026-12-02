@@ -1,0 +1,132 @@
+erDiagram
+    municipios_final {
+        string codigo_ine PK
+        string municipio
+        string provincia
+        int habitantes
+        float distancia_cogolludo_km
+        int renta_neta_media_persona
+    }
+    raw_municipios {
+        string codigo_ine
+        string nombre
+        int habitantes
+    }
+    raw_padron {
+        string codigo_ine PK
+        int anio PK
+        int poblacion
+    }
+    raw_demografia {
+        string codigo_ine
+        float edad_media
+        float pct_65_mas
+    }
+    raw_geografia {
+        string codigo_ine
+        float altitud_m
+        float superficie_km2
+    }
+    raw_renta {
+        string codigo_ine
+        int anyo
+        int renta_neta_media_persona
+    }
+    raw_paro {
+        string codigo_ine PK
+        int anio PK
+        int mes PK
+        float paro_total
+        float contratos_total
+    }
+    raw_trends {
+        string codigo_ine PK
+        date mes PK
+        int interes
+    }
+    raw_trends_relativo {
+        string codigo_ine PK
+        float interes_relativo_a_cogolludo
+        boolean serie_fiable
+    }
+    bic_unificado {
+        string codigo_ine
+        string denominacion
+        string figura
+        string tipo
+    }
+    raw_estaciones {
+        string indicativo
+        string nombre
+        int altitud
+    }
+    municipio_estacion {
+        string codigo_ine
+        string indicativo
+        float distancia_km
+        int orden
+    }
+    clima_diario_limpio {
+        string indicativo PK
+        date fecha PK
+        float prec
+        float tmed
+    }
+    clima_municipio_diario {
+        string codigo_ine PK
+        date fecha PK
+        float prec
+        float tmed
+    }
+    clima_municipio_mensual {
+        string codigo_ine PK
+        date mes PK
+        float prec_total
+        float tmed_media
+    }
+    v_comparables {
+        string codigo_ine
+        string tramo_bic
+        string tramo_habitantes
+    }
+    v_kmeans_ampliada {
+        string codigo_ine
+        float densidad_hab_km2
+        float var_pob_2015_2025_pct
+    }
+    v_paro_anual {
+        string codigo_ine
+        int anio
+        float paro_medio
+    }
+    v_paro_municipio {
+        string codigo_ine
+        float paro_2025
+        float var_paro_2022_2025_pct
+    }
+    v_clima_municipio_mensual_fiable {
+        string codigo_ine
+        date mes
+        float prec_total
+    }
+
+    raw_municipios ||--|| municipios_final : "origen"
+    municipios_final ||--o{ raw_padron : "codigo_ine"
+    municipios_final ||--o| raw_demografia : "codigo_ine"
+    municipios_final ||--o| raw_geografia : "codigo_ine"
+    municipios_final ||--o{ raw_renta : "codigo_ine"
+    municipios_final ||--o{ raw_paro : "codigo_ine"
+    municipios_final ||--o{ raw_trends : "codigo_ine"
+    municipios_final ||--o| raw_trends_relativo : "codigo_ine"
+    municipios_final ||--o{ bic_unificado : "codigo_ine"
+    municipios_final ||--o{ municipio_estacion : "codigo_ine"
+    raw_estaciones ||--o{ municipio_estacion : "indicativo"
+    raw_estaciones ||--o{ clima_diario_limpio : "indicativo"
+    clima_diario_limpio }o--o{ clima_municipio_diario : "agrega estaciones"
+    municipios_final ||--o{ clima_municipio_diario : "codigo_ine"
+    clima_municipio_diario ||--o{ clima_municipio_mensual : "agrega"
+    municipios_final ||--o{ v_comparables : "vista"
+    municipios_final ||--o{ v_kmeans_ampliada : "vista"
+    raw_paro ||--o{ v_paro_anual : "vista"
+    raw_paro ||--o{ v_paro_municipio : "vista"
+    clima_municipio_mensual ||--o{ v_clima_municipio_mensual_fiable : "vista"

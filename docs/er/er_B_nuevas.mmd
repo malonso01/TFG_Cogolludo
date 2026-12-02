@@ -1,0 +1,73 @@
+erDiagram
+    municipios_final {
+        string codigo_ine PK
+        string municipio
+        string provincia
+        int habitantes
+        float distancia_cogolludo_km
+        int renta_neta_media_persona
+    }
+    raw_paro_completo["raw_paro_completo (nueva)"] {
+        string codigo_ine PK
+        int anio PK
+        int mes PK
+        boolean imputado
+    }
+    raw_presupuesto_eco["raw_presupuesto_eco (nueva)"] {
+        string codigo_ine PK
+        int anio PK
+        string tipo PK
+        string cuenta PK
+        float reconocido
+    }
+    raw_presupuesto_fun["raw_presupuesto_fun (nueva)"] {
+        string codigo_ine PK
+        int anio PK
+        string programa PK
+        float importe
+    }
+    raw_presupuesto_cap["raw_presupuesto_cap (nueva, con imputados)"] {
+        string codigo_ine PK
+        int anio PK
+        string tipo PK
+        string cuenta PK
+        boolean imputado
+    }
+    raw_dirce["raw_dirce (nueva)"] {
+        string codigo_ine PK
+        string grupo PK
+        int anio PK
+        int empresas
+    }
+    raw_osm_oferta["raw_osm_oferta (nueva)"] {
+        string codigo_ine PK
+        string categoria PK
+        int n
+    }
+    raw_resenas_sitios["raw_resenas_sitios (nueva)"] {
+        string id_sitio PK
+        string codigo_ine
+        float valoracion
+        boolean en_municipio
+    }
+    raw_resenas_textos["raw_resenas_textos (nueva)"] {
+        string id_sitio
+        int nota
+        string texto
+    }
+    raw_trafico["raw_trafico (nueva, solo Cogolludo)"] {
+        string estacion PK
+        int anio PK
+        string periodo PK
+        string tipo_dia PK
+        int imd
+    }
+
+    municipios_final ||--o{ raw_paro_completo : "codigo_ine"
+    municipios_final ||--o{ raw_presupuesto_eco : "codigo_ine"
+    municipios_final ||--o{ raw_presupuesto_fun : "codigo_ine"
+    municipios_final ||--o{ raw_presupuesto_cap : "codigo_ine"
+    municipios_final ||--o{ raw_dirce : "codigo_ine"
+    municipios_final ||--o{ raw_osm_oferta : "codigo_ine"
+    municipios_final ||--o{ raw_resenas_sitios : "codigo_ine"
+    raw_resenas_sitios ||--o{ raw_resenas_textos : "id_sitio"

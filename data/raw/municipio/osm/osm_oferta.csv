@@ -1,0 +1,139 @@
+codigo_ine;municipio;categoria;n;fecha_consulta;metodo
+05114;Madrigal de las Altas Torres;alojamiento;2;2026-12-01;ine
+05114;Madrigal de las Altas Torres;restaurantes;2;2026-12-01;ine
+05114;Madrigal de las Altas Torres;bares;0;2026-12-01;ine
+05114;Madrigal de las Altas Torres;atracciones;4;2026-12-01;ine
+05114;Madrigal de las Altas Torres;patrimonio;33;2026-12-01;ine
+05114;Madrigal de las Altas Torres;comercio;2;2026-12-01;ine
+05132;Mombeltrán;alojamiento;7;2026-12-01;ine
+05132;Mombeltrán;restaurantes;5;2026-12-01;ine
+05132;Mombeltrán;bares;7;2026-12-01;ine
+05132;Mombeltrán;atracciones;3;2026-12-01;ine
+05132;Mombeltrán;patrimonio;3;2026-12-01;ine
+05132;Mombeltrán;comercio;9;2026-12-01;ine
+05186;Piedrahíta;alojamiento;2;2026-12-01;ine
+05186;Piedrahíta;restaurantes;7;2026-12-01;ine
+05186;Piedrahíta;bares;6;2026-12-01;ine
+05186;Piedrahíta;atracciones;0;2026-12-01;ine
+05186;Piedrahíta;patrimonio;2;2026-12-01;ine
+05186;Piedrahíta;comercio;2;2026-12-01;ine
+16033;Belmonte;alojamiento;13;2026-12-01;nombre
+16033;Belmonte;restaurantes;16;2026-12-01;nombre
+16033;Belmonte;bares;15;2026-12-01;nombre
+16033;Belmonte;atracciones;21;2026-12-01;nombre
+16033;Belmonte;patrimonio;17;2026-12-01;nombre
+16033;Belmonte;comercio;50;2026-12-01;nombre
+16112;Huete;alojamiento;7;2026-12-01;ine
+16112;Huete;restaurantes;7;2026-12-01;ine
+16112;Huete;bares;4;2026-12-01;ine
+16112;Huete;atracciones;10;2026-12-01;ine
+16112;Huete;patrimonio;16;2026-12-01;ine
+16112;Huete;comercio;4;2026-12-01;ine
+19053;Brihuega;alojamiento;5;2026-12-01;ine
+19053;Brihuega;restaurantes;6;2026-12-01;ine
+19053;Brihuega;bares;1;2026-12-01;ine
+19053;Brihuega;atracciones;10;2026-12-01;ine
+19053;Brihuega;patrimonio;13;2026-12-01;ine
+19053;Brihuega;comercio;5;2026-12-01;ine
+19092;Cogolludo;alojamiento;0;2026-12-01;ine
+19092;Cogolludo;restaurantes;4;2026-12-01;ine
+19092;Cogolludo;bares;0;2026-12-01;ine
+19092;Cogolludo;atracciones;2;2026-12-01;ine
+19092;Cogolludo;patrimonio;6;2026-12-01;ine
+19092;Cogolludo;comercio;7;2026-12-01;ine
+19212;Pastrana;alojamiento;4;2026-12-01;ine
+19212;Pastrana;restaurantes;9;2026-12-01;ine
+19212;Pastrana;bares;2;2026-12-01;ine
+19212;Pastrana;atracciones;9;2026-12-01;ine
+19212;Pastrana;patrimonio;13;2026-12-01;ine
+19212;Pastrana;comercio;7;2026-12-01;ine
+19257;Sigüenza;alojamiento;45;2026-12-01;ine
+19257;Sigüenza;restaurantes;29;2026-12-01;ine
+19257;Sigüenza;bares;17;2026-12-01;ine
+19257;Sigüenza;atracciones;20;2026-12-01;ine
+19257;Sigüenza;patrimonio;33;2026-12-01;ine
+19257;Sigüenza;comercio;56;2026-12-01;ine
+28027;Buitrago del Lozoya;alojamiento;3;2026-12-01;ine
+28027;Buitrago del Lozoya;restaurantes;10;2026-12-01;ine
+28027;Buitrago del Lozoya;bares;8;2026-12-01;ine
+28027;Buitrago del Lozoya;atracciones;3;2026-12-01;ine
+28027;Buitrago del Lozoya;patrimonio;7;2026-12-01;ine
+28027;Buitrago del Lozoya;comercio;24;2026-12-01;ine
+28031;Cadalso de los Vidrios;alojamiento;2;2026-12-01;ine
+28031;Cadalso de los Vidrios;restaurantes;2;2026-12-01;ine
+28031;Cadalso de los Vidrios;bares;1;2026-12-01;ine
+28031;Cadalso de los Vidrios;atracciones;0;2026-12-01;ine
+28031;Cadalso de los Vidrios;patrimonio;2;2026-12-01;ine
+28031;Cadalso de los Vidrios;comercio;3;2026-12-01;ine
+40057;Coca;alojamiento;2;2026-12-01;ine
+40057;Coca;restaurantes;4;2026-12-01;ine
+40057;Coca;bares;3;2026-12-01;ine
+40057;Coca;atracciones;14;2026-12-01;ine
+40057;Coca;patrimonio;9;2026-12-01;ine
+40057;Coca;comercio;7;2026-12-01;ine
+40195;Sepúlveda;alojamiento;12;2026-12-01;nombre
+40195;Sepúlveda;restaurantes;11;2026-12-01;nombre
+40195;Sepúlveda;bares;5;2026-12-01;nombre
+40195;Sepúlveda;atracciones;33;2026-12-01;nombre
+40195;Sepúlveda;patrimonio;41;2026-12-01;nombre
+40195;Sepúlveda;comercio;3;2026-12-01;nombre
+40024;Ayllón;alojamiento;4;2026-12-01;ine
+40024;Ayllón;restaurantes;6;2026-12-01;ine
+40024;Ayllón;bares;2;2026-12-01;ine
+40024;Ayllón;atracciones;4;2026-12-01;ine
+40024;Ayllón;patrimonio;21;2026-12-01;ine
+40024;Ayllón;comercio;12;2026-12-01;ine
+42035;Berlanga de Duero;alojamiento;13;2026-12-01;ine
+42035;Berlanga de Duero;restaurantes;2;2026-12-01;ine
+42035;Berlanga de Duero;bares;2;2026-12-01;ine
+42035;Berlanga de Duero;atracciones;6;2026-12-01;ine
+42035;Berlanga de Duero;patrimonio;26;2026-12-01;ine
+42035;Berlanga de Duero;comercio;6;2026-12-01;ine
+42113;Medinaceli;alojamiento;10;2026-12-01;ine
+42113;Medinaceli;restaurantes;13;2026-12-01;ine
+42113;Medinaceli;bares;4;2026-12-01;ine
+42113;Medinaceli;atracciones;6;2026-12-01;ine
+42113;Medinaceli;patrimonio;13;2026-12-01;ine
+42113;Medinaceli;comercio;11;2026-12-01;ine
+42162;San Esteban de Gormaz;alojamiento;9;2026-12-01;ine
+42162;San Esteban de Gormaz;restaurantes;4;2026-12-01;ine
+42162;San Esteban de Gormaz;bares;6;2026-12-01;ine
+42162;San Esteban de Gormaz;atracciones;7;2026-12-01;ine
+42162;San Esteban de Gormaz;patrimonio;23;2026-12-01;ine
+42162;San Esteban de Gormaz;comercio;12;2026-12-01;ine
+42025;Arcos de Jalón;alojamiento;2;2026-12-01;ine
+42025;Arcos de Jalón;restaurantes;2;2026-12-01;ine
+42025;Arcos de Jalón;bares;1;2026-12-01;ine
+42025;Arcos de Jalón;atracciones;1;2026-12-01;ine
+42025;Arcos de Jalón;patrimonio;8;2026-12-01;ine
+42025;Arcos de Jalón;comercio;0;2026-12-01;ine
+45091;Maqueda;alojamiento;0;2026-12-01;ine
+45091;Maqueda;restaurantes;3;2026-12-01;ine
+45091;Maqueda;bares;0;2026-12-01;ine
+45091;Maqueda;atracciones;0;2026-12-01;ine
+45091;Maqueda;patrimonio;7;2026-12-01;ine
+45091;Maqueda;comercio;2;2026-12-01;ine
+45125;Oropesa;alojamiento;6;2026-12-01;ine
+45125;Oropesa;restaurantes;4;2026-12-01;ine
+45125;Oropesa;bares;2;2026-12-01;ine
+45125;Oropesa;atracciones;14;2026-12-01;ine
+45125;Oropesa;patrimonio;14;2026-12-01;ine
+45125;Oropesa;comercio;16;2026-12-01;ine
+45166;Tembleque;alojamiento;4;2026-12-01;ine
+45166;Tembleque;restaurantes;8;2026-12-01;ine
+45166;Tembleque;bares;5;2026-12-01;ine
+45166;Tembleque;atracciones;3;2026-12-01;ine
+45166;Tembleque;patrimonio;4;2026-12-01;ine
+45166;Tembleque;comercio;4;2026-12-01;ine
+47104;Olmedo;alojamiento;7;2026-12-01;ine
+47104;Olmedo;restaurantes;9;2026-12-01;ine
+47104;Olmedo;bares;12;2026-12-01;ine
+47104;Olmedo;atracciones;0;2026-12-01;ine
+47104;Olmedo;patrimonio;13;2026-12-01;ine
+47104;Olmedo;comercio;11;2026-12-01;ine
+47124;Pozaldez;alojamiento;0;2026-12-01;ine
+47124;Pozaldez;restaurantes;0;2026-12-01;ine
+47124;Pozaldez;bares;0;2026-12-01;ine
+47124;Pozaldez;atracciones;0;2026-12-01;ine
+47124;Pozaldez;patrimonio;2;2026-12-01;ine
+47124;Pozaldez;comercio;0;2026-12-01;ine
